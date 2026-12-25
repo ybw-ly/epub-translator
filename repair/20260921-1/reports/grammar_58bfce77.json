@@ -1,0 +1,742 @@
+[
+ {
+  "p": "P1",
+  "type": "标点误用",
+  "quote": "“才不是。”他停下脚步，转身说道：“斐兹法克斯斯法斯斯斐兹。",
+  "why": "提示语在引语中间，其后应用逗号，误用冒号",
+  "fix": "“才不是。”他停下脚步，转身说道，“斐兹法克斯斯法斯斯斐兹。",
+  "bid": 719,
+  "zh": "“才不是。”他停下脚步，转身说道：“斐兹法克斯斯法斯斯斐兹。法特苏法斯斯。我相信，这是一条讯息。一个召唤，为了一桩重大的行动。既然你是我认识的唯一一个忍受着被叫作斐兹的人，我相信这是给你的。至于它是什么意思，我怎么会知道？我是个弄臣，不是解梦人。日安。”他又转身离开我，但这一次他没有继续沿小径走，而是踏出小径，走进一丛鹿角漆树里。我急忙跟上去，但等我走到他离开小径的地方时，他已经不见了。我站定不动，朝开阔的、洒满阳光的树林里张望，以为该看见某丛灌木还在因他经过而摇晃，或者瞥见他那身小丑服。但毫无他的踪影。",
+  "en": "\"Hardly.\" He paused long enough to turn and say, \"Fitz fixes feists fits. Fat suffices. It's a message, I believe. A calling for a significant act. As you are the only one l know who endures being called Fitz, I believe it's for you. As for what it means, how should I know? I'm a fool, not an interpreter of dreams. Good day.\" Again he turned away from me, but this time instead of continuing up the path, he stepped off it, into a clump of buckbrush. I hurried after him, but when I got to where he had left the path, he was gone. I stood still, peering into the open, sun-dappled woods, thinking I should see a bush still swaying from his passage, or catch a glimpse of his motley jacket. But there was no sign of him."
+ },
+ {
+  "p": "P3",
+  "type": "语序不当",
+  "quote": "斯林克栖息在他的肩膀上，他面前摊开着一卷新的卷轴",
+  "why": "分句主语不一致，后句主语“他”应置于状语前",
+  "fix": "斯林克栖息在他的肩膀上，他面前摊开着一卷新的卷轴",
+  "bid": 721,
+  "zh": "不是那天晚上，而是第二天晚上，切德叫了我。我满心好奇，飞奔上楼。但当我到达顶端时，我停住了，知道我的问题必须等待。因为切德坐在石桌旁，斯林克栖息在他的肩膀上，他面前摊开着一卷新的卷轴，只展开了一半。一杯葡萄酒压住一端，他弯曲的手指沿着某种清单慢慢向下移动。我经过时瞥了一眼。那是一份村庄和日期的清单。",
+  "en": "Not that night, but the next, Chade called me. Burning with curiosity, I raced up the stairs. But when I reached the top, I halted, knowing that my questions would have to wait. For there sat Chade at the stone table, Slink perched atop his shoulders, and a new scroll half-unwound on the table before him. A glass of wine weighted one end as his crooked finger traveled slowly down some sort of listing. I glanced at it as I passed. It was a list of villages and dates."
+ },
+ {
+  "p": "P5",
+  "type": "不合逻辑",
+  "quote": "但只在你背对着的时候。你会怎么处理？",
+  "why": "“但只在你背对着的时候”与前文“从你身后走上来”重复且逻辑混乱",
+  "fix": "但只在你背对着的时候。你会怎么处理？",
+  "bid": 723,
+  "zh": "“我的孩子，”他轻声说道，没有从卷轴上抬起头。“如果某个恶棍从你身后走上来，敲你的头，你会怎么做？但只在你背对着的时候。你会怎么处理？”",
+  "en": "\"My boy,\" he said softly, without looking up from the scroll. \"What would you do if some ruffian walked up behind you and rapped you on the head? But only when your back was turned. How would you handle it?\""
+ },
+ {
+  "p": "P7",
+  "type": "搭配不当",
+  "quote": "而那些才是我们想伤害的。",
+  "why": "“伤害”与“劫掠者”搭配不当，应为“打击”或“对付”",
+  "fix": "而那些才是我们想打击的。",
+  "bid": 725,
+  "zh": "“嗯。是的。好吧，我们试过了。但无论我们多么若无其事，外岛人似乎总能知道我们在引诱他们，从不攻击。嗯，实际上，我们设法骗过了一两个普通劫掠者。但从来骗不过红船劫掠者。而那些才是我们想伤害的。”",
+  "en": "\"Hm. Yes. Well, we tried that. But no matter how nonchalant we are, the Outislanders always seem to know when we are baiting them and never attack. Well, actually, we've managed to fool one or two of the ordinary raiders. But never the Red-Ship Raiders. And those are the ones we want to hurt.\""
+ },
+ {
+  "p": "P8",
+  "type": "成分赘余",
+  "quote": "他们在破坏，而他们实际带走的东西似乎几乎是附带的。",
+  "why": "“在破坏”与前文“不只是偷窃，并在偷窃过程中破坏”重复",
+  "fix": "他们实际带走的东西似乎几乎是附带的。",
+  "bid": 727,
+  "zh": "“因为他们是伤害我们最严重的人。你看，孩子，我们已经习惯了被劫掠。你几乎可以说我们已经适应了。多种一英亩地，多织一匹布，多养一头牛。我们的农民和镇民总是试图多存一点，当某人的谷仓被烧毁或仓库在劫掠的混乱中被点燃时，每个人都会出来重新竖起梁柱。但红船劫掠者不只是偷窃，并在偷窃过程中破坏。他们在破坏，而他们实际带走的东西似乎几乎是附带的。”切德停顿了一下，盯着墙壁，仿佛能看穿它。",
+  "en": "\"Because they are the ones that are hurting us the worst. You see, boy, we are used to being raided. You could almost say that we've adapted to it. Plant an extra acre, weave another bolt of cloth, raise an extra steer. Our farmers and townsfolk always try to put a bit extra by, and when someone's barn gets burned or a warehouse is torched in the confusion of a raid, everyone turns out to raise the beams again. But the Red-Ship Raiders aren't just stealing, and destroying in the process of stealing. They're destroying, and what they actually carry off with them seems almost incidental.\" Chade paused and stared at a wall as if seeing through it."
+ },
+ {
+  "p": "P9",
+  "type": "成分赘余",
+  "quote": "烧毁田里还立着的谷物和干草",
+  "why": "“还立着的”与“田里”语义重复，且修饰“谷物和干草”不当",
+  "fix": "烧毁田里未收割的谷物和干草",
+  "bid": 728,
+  "zh": "“这毫无道理，”他困惑地继续说道，更像是对自己而不是对我。“或者至少我无法解开其中的道理。就像杀死一头每年都产好牛犊的母牛。红船劫掠者烧毁田里还立着的谷物和干草。他们宰杀带不走的牲畜。三周前，在托姆斯比，他们放火烧了磨坊，并砍开了那里的谷物和面粉袋子。",
+  "en": "\"It makes no sense,\" he continued bemusedly, more to himself than to me. \"Or at least no sense that I can unravel. It's like killing a cow that bears a good calf every year. Red-Ship Raiders torch the grain and hay still standing in the fields. They slaughter the stock they can't carry off. Three weeks ago, in Tomsby, they set fire to the mill and slashed open the sacks of grain and flour there."
+ },
+ {
+  "p": "P10",
+  "type": "搭配不当",
+  "quote": "他们没有努力夺取和守住领土；他们从未对我们表达过任何不满。",
+  "why": "“表达不满”与“夺取和守住领土”逻辑不连贯，应为“提出过任何要求”或“宣战”",
+  "fix": "他们没有努力夺取和守住领土；他们从未对我们宣战。",
+  "bid": 729,
+  "zh": "这对他们有什么好处？他们为什么冒着生命危险仅仅为了破坏？他们没有努力夺取和守住领土；他们从未对我们表达过任何不满。小偷你可以防备，但这些是随机的杀手和破坏者。托姆斯比不会重建；幸存下来的人既没有意愿也没有资源。他们搬走了，一些人去了其他城镇的亲戚那里，另一些人成了我们城市里的乞丐。这是我们太常看到的一种模式。”",
+  "en": "Where's the profit in that for them? Why do they risk their lives simply to destroy? They've made no effort to take and hold territory; they have no grievance against us that they've ever uttered. A thief you can guard against, but these are random killers and destroyers. Tornsby won't be rebuilt; the folk that survived have neither the will nor the resources. They've moved on, some to family in other towns, others to be beggars in our cities. It's a pattern we're seeing too often.\""
+ },
+ {
+  "p": "P11",
+  "type": "成分赘余",
+  "quote": "然后摇了摇头以清醒头脑",
+  "why": "“清醒头脑”搭配不当，应为“清醒一下头脑”或“摇摇头以清醒”",
+  "fix": "然后摇了摇头以清醒一下头脑",
+  "bid": 730,
+  "zh": "他叹了口气，然后摇了摇头以清醒头脑。当他抬起头时，他完全专注于我。这是切德的一个诀窍。他可以把一个问题完全搁置一旁，你会发誓他已经忘记了。现在他宣布，仿佛这是他唯一关心的事，“维里蒂去内特贝与凯尔瓦领主理论时，你将陪同他。”",
+  "en": "He sighed, and then shook his head to clear it. When he looked up, he focused on me totally. It was a knack Chade had. He could set aside a problem so completely you would swear he had forgotten it. Now he announced, as if it were his only care, \"You'll be accompanying Verity when he goes to reason with Lord Kelvar at Neatbay.\""
+ },
+ {
+  "p": "P13",
+  "type": "成分残缺",
+  "quote": "因此也没有奇瓦利的处理人的天才。",
+  "why": "“奇瓦利的处理人”表意不明，应为“处理奇瓦利事务”",
+  "fix": "因此也没有处理奇瓦利事务的天才。",
+  "bid": 734,
+  "zh": "切德哼了一声。“好像维里蒂会在意谁组成他的随从似的。他对细节没有耐心；因此也没有奇瓦利的处理人的天才。然而维里蒂是个好士兵，从长远来看，也许那才是我们需要的。不，你说得对。维里蒂还不知道你为什么去……暂时。舒鲁德会告诉他你受过间谍训练。目前就这些。他和我已经商量过了。你准备好开始回报他为你所做的一切了吗？你准备好开始为家族服务了吗？”",
+  "en": "Chade snorted. \"As if Verity paid any attention as to who makes up his retinue. He has no patience with the details; and hence none of Chivalry's genius for handling people. Yet Verity is a good soldier, and in the long run, perhaps that will be what we need. No, you are right. Verity has no inkling as to why you are going ... yet. Shrewd will tell him you are trained as a spy. And that is all, for now. He and I have consulted together upon this. Are you ready to begin repaying all he has done for you? Are you ready to begin your service for the family?\""
+ },
+ {
+  "p": "P16",
+  "type": "搭配不当",
+  "quote": "却像肌肉抽搐般咧了咧嘴",
+  "why": "“像肌肉抽搐般”修饰“咧了咧嘴”不当，应为“像肌肉抽搐一样”",
+  "fix": "却像肌肉抽搐一样咧了咧嘴",
+  "bid": 737,
+  "zh": "“我什么时候才算准备好？”我试图微笑，却像肌肉抽搐般咧了咧嘴。我想抹去那笑容，却做不到。一阵奇异的战栗穿过我全身。",
+  "en": "\"Would I ever be ready?\" I tried to smile, and grinned like a muscle spasm. I tried to wipe it away, and couldn't. A strange quiver passed through me."
+ },
+ {
+  "p": "P17",
+  "type": "成分赘余",
+  "quote": "还要照应其他诸如此类的小事",
+  "why": "“其他”与“诸如此类”语义重复",
+  "fix": "还要照应诸如此类的小事",
+  "bid": 738,
+  "zh": "“大概永远也不会。”切德沉默下来，随后认定我已经接受了这项任务。“你会以一名侍从的身份随行，服侍一位同行的年迈贵妇，她是去尼特贝探亲的。这差事对你来说不会太辛苦。她年事已高，身体也不好。百里香夫人乘坐一顶封闭的轿子。你骑马跟在旁边，留意别让她颠簸得太厉害，她若讨水就递给她，还要照应其他诸如此类的小事。”",
+  "en": "\"Probably not.\" Chade fell silent, and then decided that I had accepted the mission. \"You'll go as an attendant for an elderly noblewoman who is also going along, to visit relatives in Neatbay. It will not be too heavy a task for you. She is very elderly and her health is not good. Lady Thyme travels in a closed litter. You will ride beside it, to see she is not jolted too much, to bring her water if she asks for it, and to see to any other such small requests.\""
+ },
+ {
+  "p": "P19",
+  "type": "搭配不当",
+  "quote": "他是仅仅疏忽，还是已经堕落成了叛国？",
+  "why": "“堕落成了叛国”搭配不当，应为“堕落成了叛国者”或“已经叛国”",
+  "fix": "他是仅仅疏忽，还是已经叛国？",
+  "bid": 742,
+  "zh": "“去听，去查。在睿智和我看来，那些红船劫掠者对我们的战略和兵力了解得未免太清楚了。凯尔瓦最近一直不情愿拨款给守望岛塔楼配备足够的人手。他已经疏忽了两次，而肖克斯公爵领地的沿海村庄也两次为他的疏忽付出了代价。他是仅仅疏忽，还是已经堕落成了叛国？凯尔瓦是否在与敌人勾结以谋私利？我们想让你去打探一番，看看能发现什么。如果你查到的只是清白，或者你只有强烈的怀疑，就把消息带回来给我们。但如果你发现了叛国行径，并且确信无疑，那我们就不能让他多活一天。”",
+  "en": "\"To listen and learn. It seems to both Shrewd and me that these Red-Ship Raiders are too well acquainted with our strategies and strengths. Kelvar has recently begrudged the funds to staff the Watch Island Tower properly. Twice he has neglected it, and twice have the coast villages of Shoaks Duchy paid for his negligence. Has he gone beyond negligence to treachery? Does Kelvar confer with the enemy to his profit? We want you to sniff about and see what you can discover. If all you find is innocence, or if you have but strong suspicions, bring news back to us. But if you discover treachery, and you are certain of it, then we cannot be rid of him too soon.\""
+ },
+ {
+  "p": "P21",
+  "type": "成分赘余",
+  "quote": "里面是一个用极细的纸包成的纸包",
+  "why": "“纸包成的纸包”重复",
+  "fix": "里面是一个用极细的纸包成的包",
+  "bid": 744,
+  "zh": "“我准备了一种粉末，放在菜里尝不出味道，溶在酒里看不出颜色。我们相信你的机敏和谨慎，知道该怎么用。”他从桌上一个陶碟上揭起盖子。里面是一个用极细的纸包成的纸包，比费德伦给我看过的任何纸都更薄更细。奇怪，我第一个念头竟是：我的文书师傅要是能用上这样的纸，该有多欢喜。纸包里是最细的白粉。它附着在纸上，飘浮在空气中。切德用一块布掩住口鼻，小心地量出一份，倒进一张卷起的油纸里。他把它递给我，我便将死亡接在了摊开的手掌上。",
+  "en": "\"I have prepared a powder, tasteless in a dish, colorless in a wine. We trust to your ingenuity and discretion in applying it.\" He lifted a cover from an earthenware dish on the table. Within it was a packet made of very fine paper, thinner and finer than anything Fedwren had ever shown me. Odd, how my first thought was how much my scribe master would love to work with paper like that. Within the packet was the finest of white powders. It clung to the paper and floated in the air. Chade shielded his mouth and nose with a cloth as he tapped a careful measure of it into a twist of oiled paper. He held it out to me, and I took death upon my open palm."
+ },
+ {
+  "p": "P23",
+  "type": "搭配不当",
+  "quote": "惟瑞人如其名。",
+  "why": "“人如其名”与“惟瑞”名字含义不匹配，应为“惟瑞人如其名，很谨慎”或类似",
+  "fix": "惟瑞人如其名，很谨慎。",
+  "bid": 748,
+  "zh": "切德想了想。“惟瑞人如其名。他没法一边给一个人下毒，一边若无其事地同他共坐一桌。不，在这件事上，隐秘比坦诚对我们更有用。”他直视着我的眼睛。“你将独自行动，除了你自己的判断，没有别的谋士。”",
+  "en": "Chade considered. \"Verity is as good as his name. He could not sit at table with a man he was poisoning and conceal it. No, in this endeavor, stealth will serve us better than truth.\" He looked me directly in the eyes. \"You will work alone, with no counsel other than your own.\""
+ },
+ {
+  "p": "P25",
+  "type": "结构混乱",
+  "quote": "事情就那么发生了，而不是去决定该不该做。",
+  "why": "“事情就那么发生了”与“而不是去决定该不该做”句式杂糅",
+  "fix": "事情就那么发生了，而不是先决定该不该做。",
+  "bid": 753,
+  "zh": "“我比你现在的年纪还大一岁的时候，”他终于开口了，“事情就那么发生了，而不是去决定该不该做。这对你来说够了吗？”",
+  "en": "\"I was a year older than you are,\" he said at last. \"And it was simply the doing of it, not the deciding if it should be done. Is that enough for you?\""
+ },
+ {
+  "p": "P4",
+  "type": "结构混乱",
+  "quote": "伯里奇前一晚把我的行装准备监督得如此彻底",
+  "why": "把\"准备\"和\"监督\"两个动词硬拼在一起",
+  "fix": "伯里奇前一晚如此彻底地监督我准备行装",
+  "bid": 761,
+  "zh": "月亮还未让出对天空的统治权，我就猛地惊醒了，惊讶自己竟然睡着了。伯里奇前一晚把我的行装准备监督得如此彻底，要是由我自己来办，我吞下早晨的粥后一分钟就会出发。",
+  "en": "I jerked awake before the moon had surrendered her reign over the sky, amazed that I had slept at all. Burrich had supervised my travel preparations so thoroughly the night before that, had it been left to me, I would have departed a minute after I had swallowed my morning porridge."
+ },
+ {
+  "p": "P6",
+  "type": "成分残缺",
+  "quote": "但为了避免影响过于军事化",
+  "why": "\"影响\"前缺\"造成\"或\"显得\"",
+  "fix": "但为了避免显得过于军事化",
+  "bid": 763,
+  "zh": "于是维里蒂带着一种显然令他身上的军人气质感到恼火的排场出行。他精选的部队既佩戴他的颜色，也佩戴远见者公鹿徽章，骑行在正规部队前面。在我年轻的眼中，这已经够气派了。但为了避免影响过于军事化，维里蒂还带了贵族同伴，以便在一天结束时提供交谈和消遣。鹰和猎犬及它们的驯养人，乐师和吟游诗人，一个演木偶戏的，为领主和夫人们跑腿取送东西的人，照管他们衣物、发型和烹制喜爱菜肴的人；驮畜；全都跟在骑乘精良的贵族们后面，构成了我们队伍的尾巴。",
+  "en": "So Verity traveled with a pomp that clearly irritated the soldier in him. His picked troop of men wore his colors as well as the Farseer buck badges, and rode ahead of the regular troops. To my young eyes, that was impressive enough. But to keep the impact from being too martial, Verity brought with him noble companions to provide conversation and diversion at the end of the day. Hawks and hounds with their handlers, musicians and bards, one puppeteer, those who fetched and carried for the lords and ladies, those who saw to their garments and hair and the cooking of favorite dishes; baggage beasts; all trailed behind the well-mounted nobles, and made the tail of our procession."
+ },
+ {
+  "p": "P10",
+  "type": "搭配不当",
+  "quote": "内心的不安翻了十倍",
+  "why": "\"不安\"不能用\"翻倍\"计量",
+  "fix": "内心的不安陡增十倍",
+  "bid": 769,
+  "zh": "听到这话，我识趣地闭上了嘴，尽管内心的不安翻了十倍。这趟本该欢快热闹的同行之旅，算是彻底泡汤了。终于，我听见号角声响起，远远望见维里蒂的旗帜在我们前方升起。扬起的尘土向后飘来，告诉我前卫队已经出发了。漫长的几分钟过去，我们前面的马匹才动了起来。汉兹牵动了驮轿的马，我则轻声吆喝着苏蒂。她急切地迈开步子，骡子则无奈地跟了上来。",
+  "en": "At this, I had the sense to be quiet, though my dismay increased tenfold. So much for a merry and companionable ride. Eventually I heard the homs cry out and saw Verity's pennant lifted far ahead of us. Dust drifting back told me that our foreguard had begun the journey. Long minutes passed before the horses in front of us moved. Hands started the litter horses and I chirruped to Sooty. She stepped out eagerly and the mule followed resignedly."
+ },
+ {
+  "p": "P11",
+  "type": "搭配不当",
+  "quote": "海景令人屏息",
+  "why": "\"屏息\"是人的动作，海景不能令人屏息",
+  "fix": "海景令人叹为观止",
+  "bid": 770,
+  "zh": "那一天我记忆犹新。我记得前面那么多人扬起的尘土浓密地悬在空气中，记得我和汉兹压低声音交谈，记得我们第一次放声大笑时，百里香夫人斥道：“别吵了！”我还记得碧蓝的天空从一座山丘拱向另一座山丘，我们沿着海岸公路缓缓起伏前行。从山顶望去，海景令人屏息，山谷中弥漫着浓郁而令人昏昏欲睡的花香。还有那些牧羊女，一字排开站在石墙上，在我们经过时咯咯笑着、指指点点、面红耳赤。她们身后，毛茸茸的羊群点缀着山坡，我和汉兹低声惊叹她们把鲜艳的裙子拢到一侧系起来，露出膝盖和小腿迎着阳光与风。苏蒂对我们缓慢的步伐感到烦躁无聊，而可怜的汉兹则不停地用膝盖顶他那匹老马的肋部，催它跟上。",
+  "en": "I well recall that day. I remember the dust hanging thick in the air from all those who preceded us, and how Hands and I conversed in lowered voices, for the first time we laughed aloud, Lady Thyme scolded, \"Stop that noise!\" I also remember bright blue skies arching from hill to hill as we followed the gentle undulations of the coast road. There were breathtaking views of the sea from the hilltops, and flower-scented air thick and drowsy in the vales. There were also the shepherdesses, all in a row atop a stone wall to giggle and point and blush at us while we passed. Their fleecy charges dotted the hillside behind them, and Hands and I exclaimed softly at the way they had bundled their bright skirts to one side and knotted them up, leaving their knees and legs bare to the sun and wind. Sooty was restive and bored with our slow pace, while poor Hands was constantly nudging his old pony in the ribs to make it keep up."
+ },
+ {
+  "p": "P11",
+  "type": "搭配不当",
+  "quote": "苏蒂对我们缓慢的步伐感到烦躁无聊",
+  "why": "\"烦躁无聊\"生硬堆叠，且动物难言\"无聊\"",
+  "fix": "苏蒂对我们缓慢的步伐感到烦躁",
+  "bid": 770,
+  "zh": "那一天我记忆犹新。我记得前面那么多人扬起的尘土浓密地悬在空气中，记得我和汉兹压低声音交谈，记得我们第一次放声大笑时，百里香夫人斥道：“别吵了！”我还记得碧蓝的天空从一座山丘拱向另一座山丘，我们沿着海岸公路缓缓起伏前行。从山顶望去，海景令人屏息，山谷中弥漫着浓郁而令人昏昏欲睡的花香。还有那些牧羊女，一字排开站在石墙上，在我们经过时咯咯笑着、指指点点、面红耳赤。她们身后，毛茸茸的羊群点缀着山坡，我和汉兹低声惊叹她们把鲜艳的裙子拢到一侧系起来，露出膝盖和小腿迎着阳光与风。苏蒂对我们缓慢的步伐感到烦躁无聊，而可怜的汉兹则不停地用膝盖顶他那匹老马的肋部，催它跟上。",
+  "en": "I well recall that day. I remember the dust hanging thick in the air from all those who preceded us, and how Hands and I conversed in lowered voices, for the first time we laughed aloud, Lady Thyme scolded, \"Stop that noise!\" I also remember bright blue skies arching from hill to hill as we followed the gentle undulations of the coast road. There were breathtaking views of the sea from the hilltops, and flower-scented air thick and drowsy in the vales. There were also the shepherdesses, all in a row atop a stone wall to giggle and point and blush at us while we passed. Their fleecy charges dotted the hillside behind them, and Hands and I exclaimed softly at the way they had bundled their bright skirts to one side and knotted them up, leaving their knees and legs bare to the sun and wind. Sooty was restive and bored with our slow pace, while poor Hands was constantly nudging his old pony in the ribs to make it keep up."
+ },
+ {
+  "p": "P13",
+  "type": "搭配不当",
+  "quote": "她沉重地倚着我，踉跄前行",
+  "why": "倚着人难以\"踉跄前行\"，动作矛盾",
+  "fix": "她沉重地倚着我，步履蹒跚",
+  "bid": 772,
+  "zh": "太阳还挂在地平线上的时候，我们就停了下来。我和汉兹搭起了百里香夫人的小帐篷，她则在驮轿里吃着她自己周到备好的柳条篮里的冷肉、奶酪和葡萄酒。我和汉兹吃得更差，只有士兵的口粮——硬面包、更硬的奶酪和干肉。我正吃着，百里香夫人命令我把她从驮轿护送到帐篷里。她出来时裹得严严实实，蒙着面纱，仿佛要面对一场暴风雪。她的华服颜色各异、新旧不一，但每一件都曾价格不菲、剪裁精良。此刻，她沉重地倚着我，踉跄前行，我闻到一股令人作呕的混合气味——尘土、霉味和香水，底下还透着一股尿骚味。到了门口，她尖刻地把我打发走，并警告我说她有一把刀，如果我想进去以任何方式打扰她，她就会用上它。“而且我用刀可是很在行的，年轻人！”她威胁我道。",
+  "en": "We halted when the sun was still above the horizon. Hands and I erected Lady Thyme's small pavilion while she dined within her litter from a wicker basket of cold meat, cheese, and wine that she had thoughtfully provided for herself. Hands and I fared more poorly, on soldier's rations of hard bread and harder cheese and dried meat. In the midst of my meal, Lady Thyme demanded that I escort her from the litter to her pavilion. She emerged draped and veiled as if for a blizzard. Her finery was of varying colors and degrees of age, but all had been both expensive and well cut at one time. Now, as she leaned heavily on me and tottered along, I smelled a repulsive conglomeration of dust and mildew and perfume, with an underlying scent of urine. She tartly dismissed me at the door and warned me that she had a knife and would use it if I attempted to enter and bother her in any way. \"And well do I know how to use it, young man!\" she threatened me."
+ },
+ {
+  "p": "P16",
+  "type": "结构混乱",
+  "quote": "我在鸟鸣声和百里香夫人帐篷外一只满溢的便壶散发出的冲天臭气中醒来",
+  "why": "\"在鸟鸣声和臭气中醒来\"两套感官硬拼",
+  "fix": "我在鸟鸣声中醒来，又闻到百里香夫人帐篷外一只满溢的便壶散发出的冲天臭气",
+  "bid": 775,
+  "zh": "黎明时分，我在鸟鸣声和百里香夫人帐篷外一只满溢的便壶散发出的冲天臭气中醒来。虽然我的胃早已被清理马厩和狗舍锻炼得足够坚强，但我还是得强迫自己才把它倒掉、洗净，再送回去给她。那时她已经在帐篷门口唠叨个不停，说我还没给她送水，不管热的凉的都没有，也没给她煮粥，粥的食材她都已经摆好了。汉兹已经不见了踪影，去和队伍共用篝火和口粮了，留下我独自对付我这个暴君。等我用托盘给她端上早餐——她向我保证说摆得乱七八糟——又洗了碗碟和锅子，全部归还给她之后，队伍其余的人已经差不多准备出发了。但她非要等到自己安全地进了驮轿，才肯让人拆帐篷。我们手忙脚乱地收拾好，我终于上了马，肚子里却连一口早饭都没有。",
+  "en": "I awoke at dawn to the twittering of birds and the overwhelming stench of a brimming chamber pot outside Lady Thyme's pavilion. Though my stomach had been hardened by cleaning stables and kennels, it was all I could force myself to do to dump it and cleanse it before returning it to her. By then she was harping at me through the tent door that I had not yet brought her water, hot or cold, nor cooked her porridge, whose ingredients she had set out. Hands had disappeared, to share the troop's fire and rations, leaving me to deal with my tyrant. By the time I had served her on a tray that she assured me was slovenly arranged, and cleaned the dishes and pot and returned all to her, the rest of the procession was almost ready to leave. But she would not allow her pavilion to be struck until she was safely within her litter. We accomplished that packing in frantic haste and I found myself finally on my horse without a crumb of breakfast inside me."
+ },
+ {
+  "p": "P16",
+  "type": "成分赘余",
+  "quote": "等我用托盘给她端上早餐——她向我保证说摆得乱七八糟——又洗了碗碟和锅子，全部归还给她之后",
+  "why": "\"全部归还给她\"与\"洗了碗碟和锅子\"重复",
+  "fix": "等我用托盘给她端上早餐——她向我保证说摆得乱七八糟——又洗了碗碟和锅子之后",
+  "bid": 775,
+  "zh": "黎明时分，我在鸟鸣声和百里香夫人帐篷外一只满溢的便壶散发出的冲天臭气中醒来。虽然我的胃早已被清理马厩和狗舍锻炼得足够坚强，但我还是得强迫自己才把它倒掉、洗净，再送回去给她。那时她已经在帐篷门口唠叨个不停，说我还没给她送水，不管热的凉的都没有，也没给她煮粥，粥的食材她都已经摆好了。汉兹已经不见了踪影，去和队伍共用篝火和口粮了，留下我独自对付我这个暴君。等我用托盘给她端上早餐——她向我保证说摆得乱七八糟——又洗了碗碟和锅子，全部归还给她之后，队伍其余的人已经差不多准备出发了。但她非要等到自己安全地进了驮轿，才肯让人拆帐篷。我们手忙脚乱地收拾好，我终于上了马，肚子里却连一口早饭都没有。",
+  "en": "I awoke at dawn to the twittering of birds and the overwhelming stench of a brimming chamber pot outside Lady Thyme's pavilion. Though my stomach had been hardened by cleaning stables and kennels, it was all I could force myself to do to dump it and cleanse it before returning it to her. By then she was harping at me through the tent door that I had not yet brought her water, hot or cold, nor cooked her porridge, whose ingredients she had set out. Hands had disappeared, to share the troop's fire and rations, leaving me to deal with my tyrant. By the time I had served her on a tray that she assured me was slovenly arranged, and cleaned the dishes and pot and returned all to her, the rest of the procession was almost ready to leave. But she would not allow her pavilion to be struck until she was safely within her litter. We accomplished that packing in frantic haste and I found myself finally on my horse without a crumb of breakfast inside me."
+ },
+ {
+  "p": "P23",
+  "type": "成分赘余",
+  "quote": "她抱怨个不停，其中几乎没有几件是我能解决的",
+  "why": "\"几乎没有几件\"双重否定赘余",
+  "fix": "她抱怨个不停，其中几乎没有我能解决的",
+  "bid": 783,
+  "zh": "随着旅程推进，百里香夫人变得更加专横。到第四天，她抱怨个不停，其中几乎没有几件是我能解决的。她的驮轿晃得太厉害，让她不舒服。我从溪里打来的水太冷，从我自己的水袋里倒出来的又太热。我们前面的马匹和人扬起的尘土太多；她确信他们是故意的。还有，叫他们别唱那些粗俗的歌。有她缠着，我根本没时间去想杀不杀凯尔瓦领主的事，就算我想过也顾不上。",
+  "en": "As our journey wore on, Lady Thyme became more tyrannical. By the fourth day she had a constant stream of complaints, few of which I could do anything about. Her litter swayed too much; it was making her ill. The water I brought from a stream was too cold, that from my own water bags too warm. The men and horses ahead of us were raising too much dust; they were doing it on purpose, she was sure. And tell them to stop singing those rude songs. With her to deal with I had no time to think about killing or not killing Lord Kelvar, even if I had wanted to."
+ },
+ {
+  "p": "P24",
+  "type": "搭配不当",
+  "quote": "尼特贝湛蓝的海水在我们面前豁然展开",
+  "why": "\"海水\"不能\"展开\"",
+  "fix": "尼特贝湛蓝的海面在我们面前豁然展开",
+  "bid": 784,
+  "zh": "第五天一早，我们看见了尼特贝升起的炊烟。到中午，我们已经能辨认出较大的建筑和镇子悬崖上的尼特贝瞭望塔。尼特贝的地势比巴克基普平缓得多。我们的路蜿蜒穿过一片宽阔的山谷。尼特贝湛蓝的海水在我们面前豁然展开。海滩是沙质的，他们的渔船队全是浅吃水的平底船，或是像海鸥一样乘风破浪的小平底渔船。尼特贝没有巴克基普那样的深水锚地，所以不像我们那里是航运和贸易港口，但在我看来，它仍然会是个宜居的好地方。",
+  "en": "Early on the fifth day we saw the rising smoke of Neatbay. By noon we could pick out the larger buildings and the Neatbay watchtower on the cliffs above the town. Neatbay was a much gentler piece of land than Buckkeep. Our road wound down through a wide valley. The blue waters of Neatbay itself opened wide before us. The beaches were sandy, and their fishing fleet was all shallow draft vessels with flat bottoms, or spunky little dories that rode the waves like gulls. Neatbay didn't have the deep anchorage that Buckkeep did, so it was not the shipping and trading port that we were, but all the same it seemed to me it would have been a fine place to live."
+ },
+ {
+  "p": "P10",
+  "type": "指代不明",
+  "quote": "我一看见肚子就咕咕叫",
+  "why": "“肚子”指谁的肚子不明，应为“我”的",
+  "fix": "我一看见就肚子咕咕叫",
+  "bid": 795,
+  "zh": "我装模作样地用手在他身上摸了一遍，掀起他的嘴唇检查牙龈，然后用手掌稳稳地按了按他的肚子。做完这些，我挠了挠他耳后，然后对惟真的侍从说：“他没什么毛病，只是不饿。给他一碗凉水，等等看。他想吃的时候会让我们知道的。还有，趁这些东西在这大热天里还没坏，赶紧收走，免得他吃了反而真病了。”我指的是一个盘子，里面已经堆满了给惟真准备的点心碎块。那些东西没一样适合狗吃，可我饿得就算自己吃那些剩渣也不介意；事实上，我一看见肚子就咕咕叫。“不知道我要是找到厨房，他们会不会有新鲜牛骨头给他？现在他最想要的，是那种更像玩具而不是食物的东西……”",
+  "en": "I made a show of running my hands over him and lifting his lips to examine his gums and then pressing my hand down firmly on his belly. I finished all this by scratching behind his ears and then told Verity's man, \"There's nothing wrong with him, he just isn't hungry. Let's give him a bowl of cold water and wait. When he wants to eat, he'll let us know. And let's take away all this before it spoils in this heat and he eats it anyway and becomes really sick.\" I referred to a dish already overfilled with scraps of pastries from a tray that had been set for Verity. None of it was fit for the dog, but I was so hungry I wouldn't have minded dining off the scraps myself; in fact my stomach growled at the sight of it. \"I wonder if I found the kitchens, if they would have a fresh beef bone for him? Something that's more toy than food is what he would welcome most now ...."
+ },
+ {
+  "p": "P22",
+  "type": "语序不当",
+  "quote": "还要让我那件新最好的衬衫",
+  "why": "“新最好的”语序不当，应为“最好的新衬衫”",
+  "fix": "还要让我那件最好的新衬衫",
+  "bid": 810,
+  "zh": "有人在我洗澡时伺候着，这感觉非常奇怪；有人监督我穿衣，就更奇怪了。查里姆坚持要把我短上衣的接缝拉直，还要让我那件新最好的衬衫上过大的袖子垂到最长、最恼人的程度。我的头发已经长得够长，里面打了结，他飞快而疼痛地把它们扯开。对一个习惯自己穿衣的男孩来说，这番打扮和检查似乎没完没了。",
+  "en": "It seemed very strange to have someone waiting on me while I washed, and stranger still to have someone supervise my dressing. Charim insisted on straightening the seams on my jerkin and seeing the oversized sleeves on my new best shirt hung to their fullest and most annoying length. My hair had regrown long enough to have snarls in it and these he tugged quickly and painfully out. To a boy accustomed to dressing himself, the primping and inspection seemed endless."
+ },
+ {
+  "p": "P22",
+  "type": "搭配不当",
+  "quote": "上过大的袖子垂到最长、最恼人的程度",
+  "why": "“上过大的袖子”搭配不当，应为“上面过大的袖子”",
+  "fix": "上面过大的袖子垂到最长、最恼人的程度",
+  "bid": 810,
+  "zh": "有人在我洗澡时伺候着，这感觉非常奇怪；有人监督我穿衣，就更奇怪了。查里姆坚持要把我短上衣的接缝拉直，还要让我那件新最好的衬衫上过大的袖子垂到最长、最恼人的程度。我的头发已经长得够长，里面打了结，他飞快而疼痛地把它们扯开。对一个习惯自己穿衣的男孩来说，这番打扮和检查似乎没完没了。",
+  "en": "It seemed very strange to have someone waiting on me while I washed, and stranger still to have someone supervise my dressing. Charim insisted on straightening the seams on my jerkin and seeing the oversized sleeves on my new best shirt hung to their fullest and most annoying length. My hair had regrown long enough to have snarls in it and these he tugged quickly and painfully out. To a boy accustomed to dressing himself, the primping and inspection seemed endless."
+ },
+ {
+  "p": "P5",
+  "type": "搭配不当",
+  "quote": "她把它安置在膝上时对它咕咕哝哝地亲昵",
+  "why": "“对……亲昵”搭配不当",
+  "fix": "对它咕咕哝哝地亲热",
+  "bid": 818,
+  "zh": "我怀疑凯尔瓦的格蕾丝夫人比我大不了几岁，可她打扮得活像喜鹊窝。我从未见过如此俗气地炫耀花费、又如此缺乏品味的行头。她在一连串夸张的姿势和手势中落座，让我想起求偶的鸟。她的香气像波浪般向我扑来，那味道闻起来也与其说是花香，不如说是钱币味。她还带了一只小狗，是只毛发丝滑、眼睛大大的小猎犬。她把它安置在膝上时对它咕咕哝哝地亲昵，那小东西便依偎着她，把下巴搁在桌沿上。而她的眼睛始终盯着维里蒂王子，想看看他是否注意到了她、是否被打动了。至于我，则看着凯尔瓦看她向王子卖弄风情，心里暗想：我们维持瞭望塔驻守的难题，一大半就出在这里。",
+  "en": "I doubt if Kelvar's Lady Grace was much more than a hand of years older than I, and she was decked out like a magpie's nest. Never had I seen accoutrements before that spoke so garishly of expense and so little of taste. She took her seat in a flurry of flourishes and gestures that reminded me of a courting bird. Her scent rolled over me like a wave, and it, too, smelled of coin more than flowers. She had brought a little dog with her, a feist that was all silky hair and big eyes. She cooed over him as she settled him on her lap, and the little beast cuddled against her and set his chin on the edge of the table. And all the time her eyes were on Prince Verity, trying to see if he marked her and was impressed. For my part, I watched Kelvar watch her perform her flirtations for the Prince, and I thought to myself, There is more than half our problems with keeping the watchtowers manned."
+ },
+ {
+  "p": "P5",
+  "type": "成分赘余",
+  "quote": "她把它安置在膝上时对它咕咕哝哝地亲昵",
+  "why": "“咕咕哝哝”与“亲昵”语义重复",
+  "fix": "她把它安置在膝上，对它咕咕哝哝地亲热",
+  "bid": 818,
+  "zh": "我怀疑凯尔瓦的格蕾丝夫人比我大不了几岁，可她打扮得活像喜鹊窝。我从未见过如此俗气地炫耀花费、又如此缺乏品味的行头。她在一连串夸张的姿势和手势中落座，让我想起求偶的鸟。她的香气像波浪般向我扑来，那味道闻起来也与其说是花香，不如说是钱币味。她还带了一只小狗，是只毛发丝滑、眼睛大大的小猎犬。她把它安置在膝上时对它咕咕哝哝地亲昵，那小东西便依偎着她，把下巴搁在桌沿上。而她的眼睛始终盯着维里蒂王子，想看看他是否注意到了她、是否被打动了。至于我，则看着凯尔瓦看她向王子卖弄风情，心里暗想：我们维持瞭望塔驻守的难题，一大半就出在这里。",
+  "en": "I doubt if Kelvar's Lady Grace was much more than a hand of years older than I, and she was decked out like a magpie's nest. Never had I seen accoutrements before that spoke so garishly of expense and so little of taste. She took her seat in a flurry of flourishes and gestures that reminded me of a courting bird. Her scent rolled over me like a wave, and it, too, smelled of coin more than flowers. She had brought a little dog with her, a feist that was all silky hair and big eyes. She cooed over him as she settled him on her lap, and the little beast cuddled against her and set his chin on the edge of the table. And all the time her eyes were on Prince Verity, trying to see if he marked her and was impressed. For my part, I watched Kelvar watch her perform her flirtations for the Prince, and I thought to myself, There is more than half our problems with keeping the watchtowers manned."
+ },
+ {
+  "p": "P6",
+  "type": "结构混乱",
+  "quote": "这真是一场令人印象深刻的好食材被以时尚烹饪之名糟蹋的展示",
+  "why": "“令人印象深刻”与“被糟蹋”杂糅",
+  "fix": "这真是一场好食材被以时尚烹饪之名糟蹋的令人印象深刻的展示",
+  "bid": 819,
+  "zh": "这顿晚餐对我来说是种折磨。我饿极了，但礼节不允许我表现出来。我按照受过的教导进食，维里蒂拿起勺子时我才拿起勺子，他一对某道菜露出不感兴趣的神色，我便立刻把这道菜撤到一旁。我渴望一大盘热腾腾的肉，配上蘸肉汁的面包，可端上来的却是调味古怪的肉丁、异国风味的果酱、苍白的面包，以及煮得毫无血色再加以调味的蔬菜。这真是一场令人印象深刻的好食材被以时尚烹饪之名糟蹋的展示。我看得出维里蒂的胃口和我一样寡淡，心想是否所有人都能看出王子并不满意。",
+  "en": "Dinner was a trial to me. I was ravenous, but manners forbade that I show it. I ate as I had been instructed, picking up my spoon when Verity did, and setting aside a course as soon as he showed disinterest in it. I longed for a good platter of hot meat with bread to sop up the juices, but what we were offered were tidbits of meat oddly spiced, exotic fruit compotes, pale breads, and vegetables cooked to pallor and then seasoned. It was an impressive display of good food abused in the name of fashionable cooking. I could see that Verity's appetite was as slack as mine and wondered if all could see that the Prince was not impressed."
+ },
+ {
+  "p": "P10",
+  "type": "结构混乱",
+  "quote": "她打了一次哈欠，抬手去掩已来不及",
+  "why": "“抬手去掩”与“已来不及”硬拼",
+  "fix": "她打了一次哈欠，抬手去掩，却已来不及",
+  "bid": 823,
+  "zh": "格蕾丝坐在那里，沐浴在王子的存在中，一脸陶醉。她的手常常不由自主地去摸一下耳环，又摸一下手镯。她还不习惯戴这么多首饰。我猜她出身寒微，被自己的地位吓住了。一名吟游诗人唱着《三叶草间的美丽玫瑰》，眼睛盯着她的脸，换来她双颊绯红。但随着夜晚渐深，我也越来越疲倦，我能看出格蕾丝夫人正在撑不住了。她打了一次哈欠，抬手去掩已来不及。她的小狗已在她膝上睡着，偶尔在它那小小的梦境中抽搐、呜咽。她越困，就越让我想起一个孩子；她搂着狗就像搂着个娃娃，头向后靠在椅角上。她两次差点点头睡着。我看见她偷偷掐自己手腕上的皮肉，想让自己清醒过来。当凯尔瓦召吟游诗人和诗人上前，为今晚的表演赏赐他们时，她明显松了口气。她挽起丈夫的手臂随他回卧房，却始终没有放下那只紧紧搂在臂弯里的小狗。",
+  "en": "Grace sat basking in the Prince's presence. Her hands often strayed to touch first an earring, then a bracelet. She was not accustomed to wearing so much jewelry. My suspicion was that she had come of simple stock and was awed by her own position. One minstrel sang \"Fair Rose Amidst the Clover,\" his eyes on her face, and was rewarded with her flushed cheeks. But as the evening wore on, and I grew weary, I could tell that Lady Grace was fading. She yawned once, lifting a hand too late to cover it. Her little dog had gone to sleep in her lap, and twitched and yipped occasionally in his small-brained dreams. As she grew sleepier she reminded me of a child; she cuddled her dog as if it were a doll, and leaned her head back into the corner of her chair. Twice she started to nod off. I saw her surreptitiously pinching the skin on her wrists in an effort to wake herself up. She was visibly relieved when Kelvar summoned the minstrels and poet forward to reward them for their evening. She took her lord's arm to follow him off to their bedchamber while never relinquishing the dog she snugged in her arm."
+ },
+ {
+  "p": "P10",
+  "type": "搭配不当",
+  "quote": "她越困，就越让我想起一个孩子",
+  "why": "“越困”与“越让我想起”不搭配",
+  "fix": "她越困，就越显得像个孩子",
+  "bid": 823,
+  "zh": "格蕾丝坐在那里，沐浴在王子的存在中，一脸陶醉。她的手常常不由自主地去摸一下耳环，又摸一下手镯。她还不习惯戴这么多首饰。我猜她出身寒微，被自己的地位吓住了。一名吟游诗人唱着《三叶草间的美丽玫瑰》，眼睛盯着她的脸，换来她双颊绯红。但随着夜晚渐深，我也越来越疲倦，我能看出格蕾丝夫人正在撑不住了。她打了一次哈欠，抬手去掩已来不及。她的小狗已在她膝上睡着，偶尔在它那小小的梦境中抽搐、呜咽。她越困，就越让我想起一个孩子；她搂着狗就像搂着个娃娃，头向后靠在椅角上。她两次差点点头睡着。我看见她偷偷掐自己手腕上的皮肉，想让自己清醒过来。当凯尔瓦召吟游诗人和诗人上前，为今晚的表演赏赐他们时，她明显松了口气。她挽起丈夫的手臂随他回卧房，却始终没有放下那只紧紧搂在臂弯里的小狗。",
+  "en": "Grace sat basking in the Prince's presence. Her hands often strayed to touch first an earring, then a bracelet. She was not accustomed to wearing so much jewelry. My suspicion was that she had come of simple stock and was awed by her own position. One minstrel sang \"Fair Rose Amidst the Clover,\" his eyes on her face, and was rewarded with her flushed cheeks. But as the evening wore on, and I grew weary, I could tell that Lady Grace was fading. She yawned once, lifting a hand too late to cover it. Her little dog had gone to sleep in her lap, and twitched and yipped occasionally in his small-brained dreams. As she grew sleepier she reminded me of a child; she cuddled her dog as if it were a doll, and leaned her head back into the corner of her chair. Twice she started to nod off. I saw her surreptitiously pinching the skin on her wrists in an effort to wake herself up. She was visibly relieved when Kelvar summoned the minstrels and poet forward to reward them for their evening. She took her lord's arm to follow him off to their bedchamber while never relinquishing the dog she snugged in her arm."
+ },
+ {
+  "p": "P12",
+  "type": "结构混乱",
+  "quote": "凯尔瓦把金钱、时间和心思从职责上挪开，用来迷住她",
+  "why": "“从职责上挪开”与“用来迷住她”杂糅",
+  "fix": "凯尔瓦把金钱、时间和心思从职责上挪开，转而用来迷住她",
+  "bid": 826,
+  "zh": "于是我像向切德汇报那样向他汇报，把偷听到的一切尽可能原话复述，并注明是谁说的、对谁说的。最后我加上了自己对这些内容之意义的推测。“凯尔瓦是个娶了年轻妻子的人，而那妻子很容易被财富和礼物打动，”我总结道。“她对自己身份所附带的责任毫无概念，更不用说他的了。凯尔瓦把金钱、时间和心思从职责上挪开，用来迷住她。若非这样说有失恭敬，我会猜想他作为男人的能力正在衰退，于是用礼物来替代，以满足他年轻的新娘。”",
+  "en": "And so I reported to him as I did to Chade, recounting all I had overheard, in as close to the words as I could manage, and noting who had spoken and to whom. At the last I added my own suppositions about the significance of it all. \"Kelvar is a man who has taken a young wife, one who is easily impressed with wealth and gifts,\" I summarized. \"She has no idea of the responsibilities of her own position, let alone his. Kelvar diverts money, time, and thought from his duties to enthralling her. Were it not disrespectful to say so, I would imagine that his manhood is failing him, and he seeks to satisfy his young bride with gifts as a substitute.\""
+ },
+ {
+  "p": "P14",
+  "type": "结构混乱",
+  "quote": "而且要以一种既保全凯尔瓦自尊、又纠正并确认他与谢姆希勋爵之间地位的方式来做",
+  "why": "“纠正并确认……地位”搭配不当",
+  "fix": "而且要以一种既保全凯尔瓦自尊、又纠正并确认他与谢姆希勋爵之间关系的方式来做",
+  "bid": 828,
+  "zh": "他在床上沉重地翻了个身，然后突然背对着我。“把灯灭了，查里姆。”查里姆立刻照办，快得让我一个人站在黑暗里，只好摸索着跌跌撞撞出了卧房，回到自己的铺位上。躺下时我琢磨着，维里蒂看问题太不全面了。他可以强迫凯尔瓦驻守塔楼，没错。但他无法强迫他驻守得好，或以此为荣。那是外交的事。而且他难道没留意道路工程、堡垒维护和匪盗问题吗？这一切现在都需要补救。而且要以一种既保全凯尔瓦自尊、又纠正并确认他与谢姆希勋爵之间地位的方式来做。还得有人去教导格蕾丝夫人明白她的责任。问题真多。但我的头一碰到枕头，就睡着了。",
+  "en": "He shifted heavily in the bed, then abruptly turned his back to me. \"Put out the light, Charim.\" And Charim did, so promptly that I was left standing in the dark and had to blunder my way out of the chamber and back to my own pallet. As I lay down I pondered that Verity saw so little of the whole. He could force Kelvar to man the tower, yes. But he couldn't force him to man it well, or take pride in it. That was a matter for diplomacy. And had he no heed for the roadwork and maintenance on the fortifications and the highwaymen problem? All that needed to be remedied now. And in such a way that Kelvar's pride was kept intact, and that his position with Lord Shemshy was both corrected and affirmed. And someone had to undertake to teach Lady brace her responsibilities. So many problems. But as soon as my head touched the pillow, I slept."
+ },
+ {
+  "p": "P15",
+  "type": "结构混乱",
+  "quote": "这可以当作想象力的产物而不予理会",
+  "why": "“当作……产物”与“不予理会”杂糅",
+  "fix": "这可以当作想象力的产物，不予理会",
+  "bid": 831,
+  "zh": "弄臣是在 shrewd 国王统治的第十七个年头来到巴克基普的。这是关于弄臣为数不多确凿的事实之一。据说他是宾敦商人的礼物，但弄臣的来历只能推测。各种故事应运而生。一种说法是弄臣是红船劫掠者的俘虏，宾敦商人把他从他们手中夺了过来。另一种说法是弄臣被发现时还是个婴儿，漂在一艘小船里，头顶有鲨鱼皮做的阳伞遮阳，身下垫着石楠和薰衣草铺成的床。这可以当作想象力的产物而不予理会。在弄臣来到 shrewd 国王的宫廷之前，我们对他的生平并无真正的了解。",
+  "en": "THE FOOL CAME To Buckkeep in the seventeenth year of King Shrewd's reign. This is one of the few facts that are known about the Fool. Said to be a gift from the Bingtown traders, the origin of the Fool can only be surmised. Various stories have arisen. One is that the Fool was a captive of the Red-Ship Raiders, and that the Bingtown traders seized the Fool from them. Another is that the Fool was found as a babe, adrift in a small boat, shielded from the sun by a parasol of sharkskin and cushioned from the thwarts by a bed of heather and lavender. This can be dismissed as a creation of fancy. We have no real knowledge of the Fool's life before his arrival at King Shrewd's court."
+ },
+ {
+  "p": "P19",
+  "type": "结构混乱",
+  "quote": "并把他那些最为晦涩的话语加以扭曲，使之成为预言",
+  "why": "“把……加以扭曲”句式杂糅",
+  "fix": "并扭曲他那些最为晦涩的话语，使之成为预言",
+  "bid": 835,
+  "zh": "关于他的预知能力，以及那令人恼火的含糊形式，究竟是一种种族天赋还是个人才能的体现，人们并无共识。有些人相信他事先知晓一切，甚至认为只要有人、在任何地方谈论他，他都会知道。另一些人则说，那不过是因为他极爱说“我早就警告过你！”，并把他那些最为晦涩的话语加以扭曲，使之成为预言。也许有时确实如此，但在许多有充分见证的事例中，他确实预言了后来发生的事，尽管方式晦涩。",
+  "en": "In the matter of his prescience and the annoyingly vague forms that it takes, there is no consensus as to whether it is a racial or individual talent being manifested. Some believe he knows all in advance, and even that he will always know if anyone, anywhere, speaks about him. Others say it is only his great love of saying, \"I warned you so!\" and that he takes his most obscure sayings and twists them to have been prophecies. Perhaps sometimes this has been so, but in many well-witnessed cases, he has predicted, however obscurely, events that later came to pass."
+ },
+ {
+  "p": "P20",
+  "type": "结构混乱",
+  "quote": "但肚子战胜了头脑",
+  "why": "“肚子”与“头脑”对比生硬，搭配不当",
+  "fix": "但饥饿战胜了理智",
+  "bid": 836,
+  "zh": "午夜刚过，饥饿便把我唤醒。我躺在床上，听着自己的肚子咕咕作响。我闭上眼睛，但饥饿足以让我感到恶心。我起身，摸索着走到那张曾放着惟真那盘糕点的桌子旁，但仆人已经把它收走了。我内心挣扎了一番，但肚子战胜了头脑。",
+  "en": "Hunger woke me shortly after midnight. I lay awake, listening to my belly growl. I closed my eyes, but my hunger was enough to make me nauseated. I got up and felt my way to the table where Verity's tray of pastries had been, but servants had cleared it away. I debated with myself, but my stomach won out over my head."
+ },
+ {
+  "p": "P14",
+  "type": "指代不明",
+  "quote": "我想帮你。它不相信我。",
+  "why": "“它”指代不明，前文是“她”",
+  "fix": "她不相信我。",
+  "bid": 858,
+  "zh": "她看着我牢牢抓住她的小宠物，脸上交织着敬畏与恐惧。我想帮你。它不相信我。我撬开它的上下颌，把两根手指伸进它的喉咙。小狗呕得更厉害了，前爪疯狂地抓挠着我。它的爪子也该剪了。我用指尖摸到了那根骨头。我拨弄了几下，感觉它动了。但它横卡在这小畜生的喉咙里。狗发出一声窒息的嚎叫，在我怀里拼命挣扎。我放开了它。“好吧。没有点帮助，它是弄不掉那东西的，”我说道。",
+  "en": "She watched, her face a mixture of awe and horror, as I gripped her little pet firmly. I'm trying to help. He didn't believe me. I prized his jaws open and forced my two fingers down his gullet. The feist gagged even more fiercely and pawed at me frantically with his front paws. His claws needed cutting, too. With the tips of my fingers I could feel the bone. I twiddled my fingers against it and felt it move. But it was wedged sideways in the little beast's throat. The dog gave a strangled howl and struggled frantically in my arms. I let him go. \"Well. He's not going to get rid of that without some help,\" I observed."
+ },
+ {
+  "p": "P20",
+  "type": "指代不明",
+  "quote": "可它堵住了他的喉咙",
+  "why": "“它”指代不明，应为骨头",
+  "fix": "可那根骨头堵住了他的喉咙",
+  "bid": 866,
+  "zh": "把黄油弄下来倒是容易的部分。可它堵住了他的喉咙，他的恐慌加剧了，一波波恐惧冲击着我的自控力。我没时间温柔行事，只能强行掰开他的嘴，把钩子伸进他的喉咙。我希望不会钩破他的皮肉。但就算钩破了，反正他也活不成了。他在我手下扭动、哀叫，还尿了他女主人一身，我转动着伸在他喉咙里的工具。钩子卡住了骨头，我均匀而用力地往外拉。",
+  "en": "Getting the butter down was the easy part. It blocked his throat, though, and his panic increased, pounding at my self-control with his waves of terror. I had no time to be gentle as I forced his jaws open and then put the hook down his throat. I hoped I wouldn't snag his flesh. But if I did, well, he would die anyway. I turned the tool in his throat as he wiggled and yelped and pissed all over his mistress. The hook caught on the bone and I pulled, evenly and firmly."
+ },
+ {
+  "p": "P20",
+  "type": "不合逻辑",
+  "quote": "反正他也活不成了",
+  "why": "与后文救活矛盾",
+  "fix": "反正他也可能活不成了",
+  "bid": 866,
+  "zh": "把黄油弄下来倒是容易的部分。可它堵住了他的喉咙，他的恐慌加剧了，一波波恐惧冲击着我的自控力。我没时间温柔行事，只能强行掰开他的嘴，把钩子伸进他的喉咙。我希望不会钩破他的皮肉。但就算钩破了，反正他也活不成了。他在我手下扭动、哀叫，还尿了他女主人一身，我转动着伸在他喉咙里的工具。钩子卡住了骨头，我均匀而用力地往外拉。",
+  "en": "Getting the butter down was the easy part. It blocked his throat, though, and his panic increased, pounding at my self-control with his waves of terror. I had no time to be gentle as I forced his jaws open and then put the hook down his throat. I hoped I wouldn't snag his flesh. But if I did, well, he would die anyway. I turned the tool in his throat as he wiggled and yelped and pissed all over his mistress. The hook caught on the bone and I pulled, evenly and firmly."
+ },
+ {
+  "p": "P2",
+  "type": "成分残缺",
+  "quote": "不是作为格蕾丝夫人学来的",
+  "why": "缺中心语，语义不完整",
+  "fix": "不是她做格蕾丝夫人时学来的",
+  "bid": 876,
+  "zh": "这一个字的问句让我看透了她的底细。那口音和语调不是作为格蕾丝夫人学来的。",
+  "en": "That single-word question told me volumes about her. The accent and inflection hadn't been learned as Lady Grace."
+ },
+ {
+  "p": "P3",
+  "type": "结构混乱",
+  "quote": "她在我认出她时的那份欣喜",
+  "why": "句式杂糅，介词结构混乱",
+  "fix": "我认出她时她流露的那份欣喜",
+  "bid": 879,
+  "zh": "她的问题太直白了。不管凯尔瓦是在哪里找到她的，她在此之前既非出身高贵，也非富有。她在我认出她时的那份欣喜，她独自裹着毯子把狗带到厨房这个熟悉的慰藉之地，都说明她是个被抬举得太快、远远超出原先身份的平民女子。她孤独、不安，也不懂别人对她有什么期望。更糟的是，她知道自己无知，这份自知啃噬着她，用恐惧败坏了她的乐趣。如果她不在青春和美貌消逝之前学会如何做一位公爵夫人，等待她的只有长年的孤独与嘲笑。她需要一个导师，一个像查德那样隐秘的导师。她需要我现在就能给她的建议。但我必须小心行事，因为她不会接受一个狗小子的建议。只有一个平民女子才可能接受，而她现在唯一清楚知道的就是自己不再是平民女子，而是公爵夫人了。",
+  "en": "Her question was too blunt. Wherever Kelvar had found her, she hadn't been highborn, or wealthy before this. Her delight when I recognized her, the way she had brought her dog down to the familiar comfort of a kitchen, by herself, wrapped in her blanket, told of a common girl elevated too quickly and too far above her previous station. She was lonely, and uncertain, and uneducated as to what was expected of her. Worse, she knew that she was ignorant, and that knowledge ate at her and soured her pleasures with fear. If she did not learn how to be a duchess before her youth and beauty faded, only years of loneliness and ridicule could await her. She needed a mentor, someone secret, like Chade. She needed the advice I could give her, right now. But I had to go carefully, for she would not accept advice from a dog boy. Only a common girl might do that, and the only thing she knew about herself right now was that she was no longer a common girl, but a duchess."
+ },
+ {
+  "p": "P3",
+  "type": "搭配不当",
+  "quote": "用恐惧败坏了她的乐趣",
+  "why": "恐惧与败坏乐趣搭配不当",
+  "fix": "用恐惧侵蚀着她的乐趣",
+  "bid": 879,
+  "zh": "她的问题太直白了。不管凯尔瓦是在哪里找到她的，她在此之前既非出身高贵，也非富有。她在我认出她时的那份欣喜，她独自裹着毯子把狗带到厨房这个熟悉的慰藉之地，都说明她是个被抬举得太快、远远超出原先身份的平民女子。她孤独、不安，也不懂别人对她有什么期望。更糟的是，她知道自己无知，这份自知啃噬着她，用恐惧败坏了她的乐趣。如果她不在青春和美貌消逝之前学会如何做一位公爵夫人，等待她的只有长年的孤独与嘲笑。她需要一个导师，一个像查德那样隐秘的导师。她需要我现在就能给她的建议。但我必须小心行事，因为她不会接受一个狗小子的建议。只有一个平民女子才可能接受，而她现在唯一清楚知道的就是自己不再是平民女子，而是公爵夫人了。",
+  "en": "Her question was too blunt. Wherever Kelvar had found her, she hadn't been highborn, or wealthy before this. Her delight when I recognized her, the way she had brought her dog down to the familiar comfort of a kitchen, by herself, wrapped in her blanket, told of a common girl elevated too quickly and too far above her previous station. She was lonely, and uncertain, and uneducated as to what was expected of her. Worse, she knew that she was ignorant, and that knowledge ate at her and soured her pleasures with fear. If she did not learn how to be a duchess before her youth and beauty faded, only years of loneliness and ridicule could await her. She needed a mentor, someone secret, like Chade. She needed the advice I could give her, right now. But I had to go carefully, for she would not accept advice from a dog boy. Only a common girl might do that, and the only thing she knew about herself right now was that she was no longer a common girl, but a duchess."
+ },
+ {
+  "p": "P5",
+  "type": "搭配不当",
+  "quote": "我感觉到她内心那股炽热的渴望",
+  "why": "渴望与炽热搭配不当",
+  "fix": "我感觉到她内心那股强烈的渴望",
+  "bid": 881,
+  "zh": "这话说得笨拙，远没有我原本希望的那样巧妙。但它正合她的心意。我能看出她在想象自己笔直而高贵地站在候任国王面前，用她的牺牲让他惊叹。我感觉到她内心那股炽热的渴望——想要出人头地，想要被她出身之地的人们钦佩地谈论。也许她曾经是个挤奶女工或厨房丫头，而在那些认识她的人眼里，她至今仍是那样。这件事会让他们看到，她如今不只是在名义上成了公爵夫人。谢姆希大人和他的随从会把她的义举传回肖克斯公爵领。吟游诗人会在歌谣里颂扬她的话。而她的丈夫这一次也会对她刮目相看。让他把她看作一个关心土地和百姓的人，而不是他用头衔诱捕来的漂亮小玩意儿。我几乎能看见这些念头在她脑中列队走过。她的眼神变得遥远，脸上挂着一抹恍惚的微笑。",
+  "en": "It was awkward, not near as cleverly spoken as I had hoped to make it. But it caught her fancy. I could see her imagining herself standing straight and noble before the King-in-Waiting and astonishing him with her sacrifice. I sensed in her the burning desire to distinguish herself, to be spoken of admiringly by the people she had come from. Perhaps she had once been a milkmaid or a kitchen wench, and was still perceived as such by those who knew her. This would show them she was now a duchess in more than name. Lord Shemshy and his entourage would carry word of her deed back to Shoaks Duchy. Minstrels would celebrate her words in song. And her husband for once would be surprised by her. Let him see her as someone who cared for the land and folk, rather than the pretty little thing he had snared with his title. Almost I could see the thoughts parade through her mind. Her eyes had gone distant and she wore an abstract smile."
+ },
+ {
+  "p": "P7",
+  "type": "搭配不当",
+  "quote": "她会穿一件笔直而素净的白衣",
+  "why": "笔直不能修饰衣服",
+  "fix": "她会穿一件素净的白衣",
+  "bid": 883,
+  "zh": "我回到自己的床上。我从厨房顺了一整条新鲜面包，把它分给了放我重新进入维里蒂寝室的守卫。在海卫堡某个遥远的地方，有人嘶哑地报出了时辰。我没太在意。我钻回被窝，肚子满足，心里则期待着格雷斯夫人明天会上演的好戏。迷迷糊糊睡去时，我暗自打赌，她会穿一件笔直而素净的白衣，头发会披散下来。",
+  "en": "I made my way back up to my bed. I had pilfered a loaf of fresh bread from the kitchen and this I offered to the guards who readmitted me to Verity's bedchamber. In some distant part of Bayguard someone brayed out the hour. I didn't pay much attention. I burrowed back into my bedding, my belly satisfied and my spirit anticipating the spectacle that Lady Grace would present tomorrow. As I dozed off I was wagering with myself that she would wear something straight and simple and white, and that her hair would be unbound."
+ },
+ {
+  "p": "P9",
+  "type": "成分赘余",
+  "quote": "口信没说清楚。也许她病了。菲茨。信使只说",
+  "why": "菲茨为称呼语，位置突兀",
+  "fix": "口信没说清楚，也许她病了。菲茨，信使只说",
+  "bid": 888,
+  "zh": "“哎呀，我不知道。口信没说清楚。也许她病了。菲茨。信使只说她要求你立刻过去。我想你到了那里就会知道。”",
+  "en": "\"Why, I don't know. The message wasn't specific. Perhaps she's taken ill. Fitz. The runner said only that she required you immediately. I suppose you'll find out when you get there.\""
+ },
+ {
+  "p": "P13",
+  "type": "搭配不当",
+  "quote": "我走进那间闷热房间的半明半暗之中",
+  "why": "走进半明半暗搭配不当",
+  "fix": "我走进那间闷热房间，置身半明半暗之中",
+  "bid": 892,
+  "zh": "我深吸一口气，抬起门闩。我走进那间闷热房间的半明半暗之中，屏住呼吸，抵挡着扑鼻而来的各种气味。我心想，死尸的臭气恐怕也不过如此。",
+  "en": "I took a deep breath and lifted the latch. I went into the semidarkness of the stuffy room, holding my breath against the various smells that assaulted my nostrils. Death stench could hardly be worse than this, I thought to myself."
+ },
+ {
+  "p": "P18",
+  "type": "结构混乱",
+  "quote": "我怀疑那个穿破旧长袍的老人是否也是一种伪装",
+  "why": "怀疑与是否句式杂糅",
+  "fix": "我怀疑那个穿破旧长袍的老人也是一种伪装",
+  "bid": 900,
+  "zh": "我悄悄回到房间，轻轻关上门。切德插上门闩，从闪烁的残烛上点燃了一支新蜡烛。他在旁边桌上展开一张小地图。我注意到他一身旅行装束——斗篷、靴子、皮上衣和裤子全是黑色的。他突然看起来像换了个人，非常健壮，精力充沛。我怀疑那个穿破旧长袍的老人是否也是一种伪装。他抬头看了我一眼，有那么一瞬间，我敢发誓我面对的是士兵惟真。他没给我时间沉思。",
+  "en": "I reentered the room quietly, shutting the door softly behind me. Chade shot the bolt and kindled a fresh candle from the glimmering stump. He spread a small map on the table beside it. I noticed he was dressed for traveling-cloak, boots, jerkin, and trousers all of black. He looked a different man, suddenly, very fit and energetic. I wondered if the old man in the worn robe was also a pose. He glanced up at me, and for a moment I would have sworn it was Verity the soldier I was facing. He gave me no time to muse."
+ },
+ {
+  "p": "P19",
+  "type": "语序不当",
+  "quote": "红船劫掠者袭击了这里，铸炉镇",
+  "why": "同位语后置生硬",
+  "fix": "红船劫掠者袭击了铸炉镇这里",
+  "bid": 901,
+  "zh": "“这里的事只能看惟真和凯尔瓦之间怎么发展了。你和我另有任务。我今晚收到消息。红船劫掠者袭击了这里，铸炉镇。离公鹿堡这么近，这不仅仅是侮辱，而是真正的威胁。而且是在惟真去尼特湾的时候干的。别告诉我他们不知道他在这里，不在公鹿堡。但这还不是全部。他们抓了人质，拖回了船上。他们还传话到公鹿堡，给 shrewd 国王本人。",
+  "en": "\"Things will have to go here however they will go between Verity and Kelvar. You and I have business elsewhere. I received a message tonight. Red-Ship Raiders have struck, here, at Forge. So close to Buckkeep that it's more than just an insult; it's a real threat. And done while Verity is at Neatbay. Don't tell me they didn't know he was here, away from Buckkeep. But that's not all. They've taken hostages, dragged them back to their ships. And they've sent words to Buckkeep, to King Shrewd himself."
+ },
+ {
+  "p": "P19",
+  "type": "指代不明",
+  "quote": "别告诉我他们不知道他在这里",
+  "why": "他指代不明，应为惟真",
+  "fix": "别告诉我他们不知道惟真在这里",
+  "bid": 901,
+  "zh": "“这里的事只能看惟真和凯尔瓦之间怎么发展了。你和我另有任务。我今晚收到消息。红船劫掠者袭击了这里，铸炉镇。离公鹿堡这么近，这不仅仅是侮辱，而是真正的威胁。而且是在惟真去尼特湾的时候干的。别告诉我他们不知道他在这里，不在公鹿堡。但这还不是全部。他们抓了人质，拖回了船上。他们还传话到公鹿堡，给 shrewd 国王本人。",
+  "en": "\"Things will have to go here however they will go between Verity and Kelvar. You and I have business elsewhere. I received a message tonight. Red-Ship Raiders have struck, here, at Forge. So close to Buckkeep that it's more than just an insult; it's a real threat. And done while Verity is at Neatbay. Don't tell me they didn't know he was here, away from Buckkeep. But that's not all. They've taken hostages, dragged them back to their ships. And they've sent words to Buckkeep, to King Shrewd himself."
+ },
+ {
+  "p": "P19",
+  "type": "搭配不当",
+  "quote": "给 shrewd 国王本人",
+  "why": "中英混排且搭配不当",
+  "fix": "给舒德国王本人",
+  "bid": 901,
+  "zh": "“这里的事只能看惟真和凯尔瓦之间怎么发展了。你和我另有任务。我今晚收到消息。红船劫掠者袭击了这里，铸炉镇。离公鹿堡这么近，这不仅仅是侮辱，而是真正的威胁。而且是在惟真去尼特湾的时候干的。别告诉我他们不知道他在这里，不在公鹿堡。但这还不是全部。他们抓了人质，拖回了船上。他们还传话到公鹿堡，给 shrewd 国王本人。",
+  "en": "\"Things will have to go here however they will go between Verity and Kelvar. You and I have business elsewhere. I received a message tonight. Red-Ship Raiders have struck, here, at Forge. So close to Buckkeep that it's more than just an insult; it's a real threat. And done while Verity is at Neatbay. Don't tell me they didn't know he was here, away from Buckkeep. But that's not all. They've taken hostages, dragged them back to their ships. And they've sent words to Buckkeep, to King Shrewd himself."
+ },
+ {
+  "p": "P21",
+  "type": "搭配不当",
+  "quote": "尽管骑了很长的路，还在发抖",
+  "why": "尽管与还在搭配不当",
+  "fix": "尽管骑了很长的路，却还在发抖",
+  "bid": 906,
+  "zh": "“表面上，我也看不出。但那个把消息带给 Shrewd 的人，尽管骑了很长的路，还在发抖。他无法解释，甚至说不清他认为该不该付黄金。他只能一遍又一遍地重复，那艘船的船长在发出最后通牒时是如何微笑的，以及其他的劫掠者听到他的话时是如何笑个不停的。",
+  "en": "\"On the surface, neither do I. But the man who carried the message to Shrewd was still shaking, despite his long ride. He couldn't explain it, not even say if he thought the gold should be paid or not. All he could do was repeat, over and over, how the ship's captain had smiled as he delivered the ultimatum, and how the other raiders had laughed and laughed at his words."
+ },
+ {
+  "p": "P21",
+  "type": "搭配不当",
+  "quote": "以及其他的劫掠者听到他的话时是如何笑个不停的",
+  "why": "以及连接不当，句子结构混乱",
+  "fix": "以及其他的劫掠者听到他的话时是如何笑个不停的",
+  "bid": 906,
+  "zh": "“表面上，我也看不出。但那个把消息带给 Shrewd 的人，尽管骑了很长的路，还在发抖。他无法解释，甚至说不清他认为该不该付黄金。他只能一遍又一遍地重复，那艘船的船长在发出最后通牒时是如何微笑的，以及其他的劫掠者听到他的话时是如何笑个不停的。",
+  "en": "\"On the surface, neither do I. But the man who carried the message to Shrewd was still shaking, despite his long ride. He couldn't explain it, not even say if he thought the gold should be paid or not. All he could do was repeat, over and over, how the ship's captain had smiled as he delivered the ultimatum, and how the other raiders had laughed and laughed at his words."
+ },
+ {
+  "p": "P22",
+  "type": "搭配不当",
+  "quote": "这是我们来的路",
+  "why": "来的路搭配不当",
+  "fix": "这是我们来的那条路",
+  "bid": 907,
+  "zh": "“所以，我们去看看，你和我。现在。在国王做出任何官方回应之前，在惟真甚至知道之前。现在注意。这是我们来的路。看到它如何沿着海岸的曲线延伸吗？而这是我们走的路线。更直，但更陡，有些地方是沼泽，所以从来没有马车用过。但对骑马的人来说更快。这里，有一条小船等着我们；穿过海湾会省下很多英里和时间。我们在这里靠岸，然后继续去铸炉镇。”",
+  "en": "\"So, we go to see, you and I. Now. Before the King makes any official response, before Verity even knows. Now attend. This is the road we came by. See how it follows the curve of the coast? And this is the trail we go by. Straighter, but much steeper and boggy in places, so that it has never been used by wagons. But faster for men on horseback. Here, a small boat awaits us; crossing the bay will cut a lot of miles and time from our journey. We'll beach here, and then on up to Forge.\""
+ },
+ {
+  "p": "P24",
+  "type": "结构混乱",
+  "quote": "由带来这个消息的人安排",
+  "why": "被动句缺主语，结构混乱",
+  "fix": "由带来这个消息的人来安排",
+  "bid": 910,
+  "zh": "“已经安排好了。由带来这个消息的人安排。外面有一匹海湾马，三只白蹄。是给我的。信使还会给百里香夫人安排一个曾孙女，船也在等着。走吧。”",
+  "en": "\"That's been arranged. By the one who brought this message. There's a bay outside with three white feet. He's for me. The messenger will also provide a great-granddaughter for Lady Thyme, and the boat is waiting. Let's go."
+ },
+ {
+  "p": "P25",
+  "type": "搭配不当",
+  "quote": "可能比一位大王的高参知道得还多",
+  "why": "高参搭配不当",
+  "fix": "可能比一位国王的高参知道得还多",
+  "bid": 913,
+  "zh": "\"我想，这是个合理的问题。不。我来这里是为了在镇上听，听女人们的闲谈，就像你在城堡里听一样。做软帽的和卖纽扣的，可能比一位大王的高参知道得还多，甚至自己都不知道自己知道。好了。我们上路吗？\"",
+  "en": "\"A fair question, I suppose. No. I was here to listen in the town, to women's talk, as you were to listen in the keep. Bonnet makers and button sellers may know more than a high king's adviser, without even knowing they know it. Now. Do we ride?\""
+ },
+ {
+  "p": "P9",
+  "type": "结构混乱",
+  "quote": "维里蒂在那儿责备一个人没看好自己的塔楼，而维里蒂自己又正逢公鹿堡镇遭袭",
+  "why": "“正逢……遭袭”句式杂糅，主语与事件搭配不当",
+  "fix": "而维里蒂自己又正赶上公鹿堡镇遭袭",
+  "bid": 922,
+  "zh": "\"运气。你父亲也有同样的运气。你那套厨房外交也许足以扭转局面，如果事情就到此为止的话。我听到的那点闲话也印证了这一点。好吧。在这之前，凯尔瓦是个好公爵，听起来发生的一切不过是一个年轻新娘冲昏了他的头。\"他突然叹了口气。\"不过，情况还是很糟：维里蒂在那儿责备一个人没看好自己的塔楼，而维里蒂自己又正逢公鹿堡镇遭袭。该死！我们不知道的事太多了。劫掠者是怎么绕过我们的塔楼而不被发现的？他们怎么知道维里蒂不在公鹿堡，而在尼特贝？还是说他们知道？那是他们的运气吗？还有那份奇怪的最后通牒是什么意思？是威胁，还是嘲弄？\"有一阵子我们默默骑行。",
+  "en": "\"Luck. Same luck your father had. Your kitchen diplomacy may be enough to turn the situation around, if that is all there is to it. The little gossip I heard agreed. Well. Kelvar was a good duke before this, and it sounds like all that happened was a young bride going to his head.\" He sighed suddenly. \"Still, it's bad, with Verity there to rebuke a man for not minding his towers, and Verity himself with a raid on a Buckkeep Town. Damn! There's so much we don't know. How did the Raiders get past our towers without being spotted? How did they know that Verity was away from Buckkeep at Neatbay? Or did they know? Was it luck for them? And what does that strange ultimatum mean? Is it a threat, or a mockery?\" For a moment we rode silently."
+ },
+ {
+  "p": "P10",
+  "type": "成分赘余",
+  "quote": "那会合 shrewd 的胃口",
+  "why": "“合……胃口”前加“会”后缺谓语中心，应为“合……胃口”",
+  "fix": "那会合shrewd的胃口",
+  "bid": 923,
+  "zh": "\"我真希望我知道 shrewd 在采取什么行动。他派信使给我时，还没决定。我们到福吉时，也许会发现一切都已经解决了。我也真希望我确切知道他通过精技传给了维里蒂什么消息。据说在旧日，当有更多人受训掌握精技时，一个人只要沉默着倾听一会儿，就能知道他的首领在想什么。但那也许不过是传说。如今没多少人被传授精技了。我想是赏金王决定的。让精技更保密，更像一种精英工具，它就更宝贵。当时的逻辑就是这样。我一直不太理解。要是他们这么说好弓手或领航员呢？不过，我想那层神秘的光环也许能让一位首领在手下面前更有地位……或者对像 shrewd 现在这样的人来说，他会乐于让下属们琢磨，他是不是真能不靠他们开口就拾取他们的心思。是的，那会合 shrewd 的胃口，一定会的。\"",
+  "en": "\"I wish I knew what action Shrewd was taking. When he sent me the messenger, he had not yet decided. We may get to Forge to find that all's been settled already. And I wish I knew exactly what message he Skilled to Verity. They say that in the old days, when more men trained in the Skill, a man could tell what his leader was thinking about just by being silent and listening for a while. But that may be no more than a legend. Not many are taught the Skill, anymore. I think it was King Bounty who decided that. Keep the Skill more secret, more of an elite tool, and it becomes more valuable. That was the logic then. I never much understood it. What if they said that of good bowmen, or navigators? Still, I suppose the aura of mystery might give a leader more status with his men ... or for a man like Shrewd, now, he'd enjoy having his underlings wondering if he can actually pick up what they were thinking without their uttering a word. Yes, that would appeal to Shrewd, that would.\""
+ },
+ {
+  "p": "P20",
+  "type": "指代不明",
+  "quote": "“好些了，”他说",
+  "why": "前文是“我”回答，此处应为“我说”",
+  "fix": "“好些了，”我说",
+  "bid": 937,
+  "zh": "“好些了，”他说，用他那熟悉的鹰隼般的目光看了我一眼。让我宽慰的是，他似乎完全恢复了。他把我的碗碟推到一边，把地图滑到我面前。“傍晚时分，”他说，“我们就会到这里。这次上岸会比上船时更凶险。运气好的话，我们需要风的时候就会有风。运气不好，我们就会错过最好的潮水，水流会更强。最后可能得我们坐小艇，把马游水上岸。我希望不会，但以防万一，还是做好准备。一旦上岸——”",
+  "en": "\"Better,\" he said, and looked at me with his familiar hawk's glance. To my relief, he seemed totally recovered. He pushed my dishes to one side and slid the map before me. \"By evening,\" he said, \"we'll be here. It'll be a nastier landing than the loading was. If we're lucky, we'll get wind when we need it. If not, we'll miss the best of the tide, and the current will be stronger. We may end up swimming the horses to shore while we ride in the dory. I hope not, but be prepared for it, just in case. Once we land-\""
+ },
+ {
+  "p": "P21",
+  "type": "成分赘余",
+  "quote": "那 unmistakable 的籽和油的甜腻气息",
+  "why": "中英混排，且“unmistakable”多余",
+  "fix": "那 unmistakable 的籽和油的甜腻气息",
+  "bid": 938,
+  "zh": "“你身上有卡里斯籽的味道。”我说出了口，自己都不敢相信。但我确实在他呼吸里捕捉到了那 unmistakable 的籽和油的甜腻气息。我在春庆节上吃过卡里斯籽饼，那时人人都会吃，我知道哪怕只在饼面上撒一点籽，也能带来那种晕乎乎的精力。人人都那样庆祝春之边缘。一年一次，能有多大害处？但我也知道，伯里奇曾警告过我，绝不要买任何闻起来有卡里斯籽味道的马。他还进一步警告说，要是有人被发现把卡里斯籽油掺进我们任何一匹马的饲料里，他会亲手杀了他。徒手杀了他。",
+  "en": "\"You smell of carris seed.\" I said it, not believing my own words. But I had caught the unmistakable sweet taint of the seed and oil on his breath. I'd had carris-seed cakes, at Springfest, when everyone does, and I knew the giddy energy that even a sprinkling of the seed on a cake's top could bring. Everyone celebrated Spring's Edge that way. Once a year, what could it hurt? But I knew, too, that Burrich had warned me never to buy a horse that smelled of carris seed at all. And warned me further that if anyone were ever caught putting carris seed oil on any of our horses' grain, he'd kill him. With his bare hands."
+ },
+ {
+  "p": "P2",
+  "type": "搭配不当",
+  "quote": "一艘比深度更宽的岛际商船",
+  "why": "“比深度更宽”搭配不当，应为“比吃水更宽”",
+  "fix": "一艘宽度大于吃水的岛际商船",
+  "bid": 945,
+  "zh": "马匹被安置在前方，甲板上用绳索临时围了个圈。稻草垫在甲板上，隔开马蹄和粪便。一个面色阴沉的船员正在修补一块被苏蒂在登船时踢松的栏杆。他似乎不愿多谈，而马匹也如预期般平静舒适。我在甲板上短暂地转了一圈。我们乘的是一艘整洁的小船，一艘比深度更宽的岛际商船。它吃水浅，可以溯河而上或直接靠上海滩而不受损，但在深水中的航行表现就差强人意了。它侧着身子前行，这里一沉，那里一倾，像个背着大包小包的农妇在拥挤的集市中穿行。我们似乎就是唯一的货物。一个水手给了我几个苹果，让我分给马匹，但没怎么说话。所以我把果子分完后，就在它们旁边的稻草上安顿下来，听从了切德的建议，休息一下。",
+  "en": "The horses were forward, in a makeshift rope enclosure on deck. Straw cushioned the deck from their hooves and droppings. A sour faced mate was mending a bit of railing that Sooty had kicked loose in the boarding. He didn't seem disposed to talk, and the horses were as calm and comfortable as could be expected. I roved the deck briefly. We were on a tidy little craft, an inter-island trader wider than she was deep. Her shallow draft let her go up rivers or right onto beaches without damage, but her passage over deeper water left a lot to be desired. She sidled along, with here a dip and there a curtsy, like a bundle-laden farm wife making her way through a crowded market. We seemed to be the sole cargo. A deckhand gave me a couple of apples to share with the horses, but little talk. So after I had parceled out the fruit, I settled myself near them on their straw and took Chade's advice about resting."
+ },
+ {
+  "p": "P2",
+  "type": "搭配不当",
+  "quote": "它侧着身子前行，这里一沉，那里一倾",
+  "why": "“侧着身子前行”与“一沉一倾”搭配不当",
+  "fix": "它侧着身子前行，这里一沉，那里一倾",
+  "bid": 945,
+  "zh": "马匹被安置在前方，甲板上用绳索临时围了个圈。稻草垫在甲板上，隔开马蹄和粪便。一个面色阴沉的船员正在修补一块被苏蒂在登船时踢松的栏杆。他似乎不愿多谈，而马匹也如预期般平静舒适。我在甲板上短暂地转了一圈。我们乘的是一艘整洁的小船，一艘比深度更宽的岛际商船。它吃水浅，可以溯河而上或直接靠上海滩而不受损，但在深水中的航行表现就差强人意了。它侧着身子前行，这里一沉，那里一倾，像个背着大包小包的农妇在拥挤的集市中穿行。我们似乎就是唯一的货物。一个水手给了我几个苹果，让我分给马匹，但没怎么说话。所以我把果子分完后，就在它们旁边的稻草上安顿下来，听从了切德的建议，休息一下。",
+  "en": "The horses were forward, in a makeshift rope enclosure on deck. Straw cushioned the deck from their hooves and droppings. A sour faced mate was mending a bit of railing that Sooty had kicked loose in the boarding. He didn't seem disposed to talk, and the horses were as calm and comfortable as could be expected. I roved the deck briefly. We were on a tidy little craft, an inter-island trader wider than she was deep. Her shallow draft let her go up rivers or right onto beaches without damage, but her passage over deeper water left a lot to be desired. She sidled along, with here a dip and there a curtsy, like a bundle-laden farm wife making her way through a crowded market. We seemed to be the sole cargo. A deckhand gave me a couple of apples to share with the horses, but little talk. So after I had parceled out the fruit, I settled myself near them on their straw and took Chade's advice about resting."
+ },
+ {
+  "p": "P3",
+  "type": "搭配不当",
+  "quote": "对水上黑夜的漆黑有所准备",
+  "why": "“水上黑夜的漆黑”搭配不当",
+  "fix": "对水上黑夜的漆黑有所准备",
+  "bid": 946,
+  "zh": "风对我们很友好，船长把我们带得比我想象中更靠近那些隐约耸立的悬崖，但从船上卸下马匹仍然不是件愉快的事。切德所有的说教和警告都没能让我对水上黑夜的漆黑有所准备。甲板上的灯笼显得可怜巴巴，它们投下的阴影让我更加困惑，微弱的灯光也帮不上什么忙。最后，一个水手用船上的小划艇把切德送上了岸。我带着不情愿的马匹跳入水中，因为我知道苏蒂会抗拒牵引绳，很可能会把小划艇弄翻。我紧贴着苏蒂，鼓励她，相信她的本能会带我们游向岸上那盏昏暗的灯笼。我给切德的马系了一根长绳，因为我不想让它在水中挣扎时离我们太近。海水冰冷，夜色漆黑，如果我还有一点理智，就该希望自己身在别处，但男孩身上总有一种东西，会把平凡艰难和不快的事变成个人的挑战和冒险。",
+  "en": "The winds were kind to us, and the captain took us in closer to the looming cliffs than I'd have thought possible, but unloading the horses from the vessel was still an unpleasant task. All of Chade's lecturing and warnings had not prepared me for the blackness of night on the water. The lanterns on the deck seemed pathetic efforts, confusing me more with the shadows they threw than aiding me with their feeble light. In the end, a deckhand rowed Chade to shore in the ship's dory. I went overboard with the reluctant horses, for I knew Sooty would fight a lead rope and probably swamp the dory. I clung to Sooty and encouraged her, trusting her common sense to take us toward the dim lantern on shore. I had a long line on Chade's horse, for I didn't want his thrashing too close to us in the water. The sea was cold, the night was black, and if I'd had any sense, I'd have wished myself elsewhere, but there is something in a boy that takes the mundanely difficult and unpleasant and turns it into a personal challenge and an adventure."
+ },
+ {
+  "p": "P4",
+  "type": "成分赘余",
+  "quote": "声音因颤抖而发抖",
+  "why": "“颤抖”与“发抖”语义重复",
+  "fix": "声音因寒冷而颤抖",
+  "bid": 947,
+  "zh": "我从水里出来时浑身滴水，冻得发抖，却兴奋不已。我牵着苏蒂的缰绳，把切德的马也引上岸。等我把两匹马都控制住时，切德已经提着灯笼站在我身边，得意地大笑。划艇的人已经离开，正往大船划去。切德把我的干衣服递给我，但套在湿透的衣服外面几乎没什么用。“路在哪儿？”我问道，声音因颤抖而发抖。",
+  "en": "I came out of the water dripping, chilled, and completely exhilarated. I kept Sooty's reins and coaxed Chade's horse in. By the time I had them both under control, Chade was beside me, lantern in hand, laughing exultantly. The dory man was already away and pulling for the ship. Chade gave me my dry things, but they did little good pulled on over my dripping clothes. \"Where's the path?\" I asked, my voice shaking with my shivering."
+ },
+ {
+  "p": "P6",
+  "type": "结构混乱",
+  "quote": "把我拽得失去平衡，差点把苏蒂拽得跪倒在地，因为她正使劲往另一个方向走",
+  "why": "“因为”因果连词位置不当，导致结构混乱",
+  "fix": "把我拽得失去平衡，差点把苏蒂拽得跪倒在地，因为苏蒂正使劲往另一个方向走",
+  "bid": 949,
+  "zh": "情况比他说的稍好一点，但也好不到哪去。路又窄又陡，脚下的碎石很松。切德提着灯笼走在前面。我牵着两匹马一前一后跟着。有一处，切德的栗色马闹了起来，往后拽，把我拽得失去平衡，差点把苏蒂拽得跪倒在地，因为她正使劲往另一个方向走。我的心一直悬在嗓子眼，直到我们爬上悬崖顶。",
+  "en": "It was a little better than he had reported, but not much. It was narrow and steep and the gravel on it was loose underfoot. Chade went before with the lantern. I followed, with the horses in tandem. At one point Chade's bay acted up, tugging back, throwing me off balance and nearly driving Sooty to her knees in her efforts to go in the other direction. My heart was in my mouth until we reached the top of the cliffs."
+ },
+ {
+  "p": "P7",
+  "type": "搭配不当",
+  "quote": "航行的月亮",
+  "why": "“航行的月亮”搭配不当",
+  "fix": "移动的月亮",
+  "bid": 950,
+  "zh": "然后，夜色和开阔的山坡在航行的月亮和头顶散布的繁星下展现在我们面前，挑战的精神再次攫住了我。我想这可能是切德的态度使然。卡里斯籽让他的眼睛又大又亮，即使在灯笼光下也如此，他的精力虽然反常，却极具感染力。连马匹似乎也受了影响，喷着鼻息，甩着脑袋。切德和我疯狂地笑着调整马具，然后上马。切德抬头看了看星星，又环顾了面前向下倾斜的山坡。他漫不经心地轻蔑地把灯笼扔到一边。",
+  "en": "Then the night and the open hillside spread out before us under the sailing moon and the stars scattered wide overhead, and the spirit of the challenge caught me up again. I suppose it could have been Chade's attitude. The carris seed made his eyes wide and bright, even by lantern light, and his energy, unnatural though it was, was infectious. Even the horses seemed affected, snorting and tossing their heads. Chade and I laughed dementedly as we adjusted harness and then mounted. Chade glanced up to the stars and then around the hillside that sloped down before us. With careless disdain he tossed our lantern to one side."
+ },
+ {
+  "p": "P9",
+  "type": "搭配不当",
+  "quote": "我的精神在那信念的浪尖上高高飞扬",
+  "why": "“精神在浪尖上飞扬”搭配不当",
+  "fix": "我的精神在那信念的浪尖上高高飞扬",
+  "bid": 952,
+  "zh": "切德领路，我跟随。那一夜，我明白了伯里奇对我而言一直意味着的另一块拼图。因为把判断权交给别人，对他们说“你领路，我跟随，我完全相信你不会把我引向死亡或伤害”，这其中有一种非常奇特的安宁。那一夜，当我们催马疾驰，切德仅凭夜空指引方向时，我完全没有想过如果我们偏离方向，或者马匹因意外的滑倒而受伤，会有什么后果。我对自己的行为没有一丝责任感。突然间，一切都变得轻松而清晰。我只是做切德让我做的事，相信他会让一切顺利。我的精神在那信念的浪尖上高高飞扬，夜里某个时候我想到：这就是伯里奇从奇瓦尔里那里得到的东西，也是他如此深切怀念的东西。",
+  "en": "Chade led and I followed. That night I grasped another piece of the puzzle that Burrich had always been to me. For there is a very strange peace in giving over your judgment to someone else, to saying to them, \"You lead and I will follow, and I will trust entirely that you will not lead me to death or harm.\" That night, as we pushed the horses hard, and Chade steered us solely by the night sky, I gave no thought to what might befall us if we went astray from our bearing, or if a horse were injured by an unexpected slip. I felt no sense of accountability for my actions. Suddenly everything was easy and clear. I simply did whatever Chade told me to do, and trusted to him to have it turn out right. My spirit rode high on the crest of that wave of faith, and sometime during the night it occurred to me: This was what Burrich had gotten from Chivalry, and what he missed so badly."
+ },
+ {
+  "p": "P12",
+  "type": "搭配不当",
+  "quote": "我与其说是看到不如说是感觉到他在微笑",
+  "why": "“与其说是看到不如说是感觉到”搭配不当",
+  "fix": "我与其说是看到不如说是感觉到他在微笑",
+  "bid": 955,
+  "zh": "那个峡谷我看不见，只是星光下昏暗景色中一道更暗的划痕。我纳闷他怎么知道它在那里。大约半小时后，他朝我们左边指了指，那里有一处高地上亮着一盏孤灯。“今晚伍尔科特有人没睡，”他评论道。“大概是面包师，在让清晨的面包发酵。”他在马鞍上半转过身，我与其说是看到不如说是感觉到他在微笑。“我出生在离这里不到一英里的地方。来吧，孩子，我们走。我不喜欢想到劫掠者离伍尔科特这么近。”",
+  "en": "The ravine was invisible to me, a darker slash in the dimness of the starlit landscape. I wondered how he could have known it was there. It was perhaps half an hour later that he gestured off to our left, where on a rise of land a single light twinkled. \"Someone's up tonight in Woolcot,\" he observed. \"Probably the baker, putting early morning rolls to rise.\" He half turned in his saddle and I felt more than saw his smile. \"I was born less than a mile from here. Come, boy, let's ride. I don't like to think of raiders so close to Woolcot.\""
+ },
+ {
+  "p": "P14",
+  "type": "搭配不当",
+  "quote": "烧黑的露天建筑升起的缕缕烟雾",
+  "why": "“烧黑的露天建筑”搭配不当",
+  "fix": "烧黑的露天建筑升起的缕缕烟雾",
+  "bid": 957,
+  "zh": "黎明将天空染成灰色时，我又闻到了海的气息。时间还早，我们翻过一道山脊，俯瞰着福吉小村。从某些方面来说，这是个贫穷的地方；只有特定潮汐时锚地才好用。其余时间船只只能停在更远处，让小艇在船和岸之间来回穿梭。福吉能在地图上留名，几乎全靠铁矿。我没想到会看到一座熙熙攘攘的城市。但我也没准备好看到那些烧黑的露天建筑升起的缕缕烟雾。某处有头没挤奶的牛在哞哞叫。几艘被凿沉的船就停在岸边不远处，桅杆像枯树一样竖着。",
+  "en": "Dawn was graying the sky before I smelled the sea again. And it was still early when we crested a rise and looked down on the little village of Forge. It was a poor place in some ways; the anchorage was good only on certain tides. The rest of the time the ships had to anchor farther out and let small craft ply back and forth between them and shore. About all that Forge had to keep it on the map was iron ore. I had not expected to see a bustling city. But neither was I prepared for the rising tendrils of smoke from blackened open-roofed buildings. Somewhere an unmilked cow was lowing. A few scuttled boats were just off the shore, their masts sticking up like dead trees."
+ },
+ {
+  "p": "P18",
+  "type": "搭配不当",
+  "quote": "一切家常而安稳的东西都被永远打碎，践踏在泥里",
+  "why": "“打碎”与“践踏”搭配不当",
+  "fix": "一切家常而安稳的东西都被永远打碎，践踏在泥里",
+  "bid": 962,
+  "zh": "前一夜降了很重的露水。镇子里升起一股恶臭，是烧焦的湿屋子的味道。这里那里还有几处仍在冒烟。有些屋子前面，家当被散落在街上，但我不知道是住户们曾试图抢救些财物，还是劫掠者开始往外搬东西后又改了主意。一只没了盖的盐箱、几码绿色毛料、一只鞋、一把破椅子：这些散落之物无声却有力地诉说着，一切家常而安稳的东西都被永远打碎，践踏在泥里。一种阴森的恐怖攫住了我。",
+  "en": "Dew had settled heavily the night before. There was a rising stench in the town, of burned wet homes. Here and there a few still smoldered. In front of some, possessions were strewn out into the street, but I did not know if the inhabitants had tried to save some of their goods, or if the raiders had begun to carry things off and then changed their minds. A saltbox without a lid, several yards of green woolen goods, a shoe, a broken chair: the litter spoke mutely but eloquently of all that was homely and safe broken forever and trampled in the mud. A grim horror settled on me."
+ },
+ {
+  "p": "P20",
+  "type": "搭配不当",
+  "quote": "一边拽着两边的壶柄",
+  "why": "“拽着两边的壶柄”搭配不当",
+  "fix": "一边拽着两边的壶柄",
+  "bid": 968,
+  "zh": "很难解释我生命中的下一刻发生了什么。那么多事同时发生了。我抬眼望去，看见一群人，男女老少都有，待在一座烧毁的店铺残骸里。他们一边在里面翻找，一边彼此嘟囔着。他们浑身脏乱，却似乎毫不在意。我正看着，两个女人同时捡起同一只水壶，一只大水壶，接着便动手互相扇打起来，各自想把对方赶走，好独占这战利品。她们让我想起两只为一块奶酪皮打架的乌鸦。她们一边尖叫一边扇打，一边拽着两边的壶柄，一边用恶毒的字眼对骂。其他人对她们毫不在意，继续翻捡自己的东西。",
+  "en": "It is difficult to explain what happened to me in the next moment of my life. So much occurred, all at once. I lifted my eyes to see a group of people, all ages and sexes, within the burned-out shell of some kind of store. They were muttering among themselves as they scavenged in it. They were bedraggled, but seemed unconcerned by it. As I watched, two women picked up the same kettle at once, a large kettle, and then proceeded to slap at one another, each attempting to drive off the other and claim the loot. They reminded me of a couple of crows fighting over a cheese rind. They squawked and slapped and called one another vile names as they tugged at the opposing handles. The other folk paid them no mind, but went on with their own looting."
+ },
+ {
+  "p": "P22",
+  "type": "搭配不当",
+  "quote": "对颜色、对光的强弱都无词可用",
+  "why": "“对颜色、对光的强弱都无词可用”搭配不当",
+  "fix": "对颜色、对光的强弱都无词可用",
+  "bid": 972,
+  "zh": "在切德指出来之前，我既没看见也没听见他们。我本会直接骑马经过。而那一刻发生在我身上的另一件重大之事，是我意识到自己与所认识的每个人都不同。想象一个能看见东西的孩子，在一个盲人村庄里长大，那里甚至没人怀疑有这种感官存在的可能。那孩子对颜色、对光的强弱都无词可用。其他人也完全无法理解那孩子感知世界的方式。那一刻，我们骑在马上，盯着那些人，情形正是如此。因为切德带着痛苦的声音大声纳闷道：“他们怎么了？他们中了什么邪？”",
+  "en": "I hadn't seen or heard them until Chade pointed them out. I would have ridden right past them. And the other momentous thing that happened to me at that point was that I realized I was different from everyone else I knew. Imagine a seeing child growing up in a blind village, where no one else even suspects the possibility of such a sense. The child would have no words for colors, or for degrees of light. The others would have no conception of the way in which the child perceived the world. So it was in that moment as we sat our horses and stared at the folk. For Chade wondered out loud, misery in his voice, \"What is wrong with them? What's gotten into them?\""
+ },
+ {
+  "p": "P24",
+  "type": "搭配不当",
+  "quote": "所有他们延伸到家人与邻里、到宠物与牲畜，甚至到海里的鱼、天上的鸟的亲缘之线",
+  "why": "“延伸到……的亲缘之线”搭配不当",
+  "fix": "所有他们延伸到家人与邻里、到宠物与牲畜，甚至到海里的鱼、天上的鸟的亲缘之线",
+  "bid": 975,
+  "zh": "我这一生，在不知不觉中，一直依赖那些情感的线来让我知道其他活物在附近。狗、马，甚至鸡都有，人也有。所以我会在伯里奇进门之前就抬头看向门口，或者知道马厩里又多了一只刚出生的小狗，几乎被稻草埋住。所以我会在切德打开楼梯门时醒来。因为我能感觉到人。而那种感觉总是最先提醒我，让我知道该用眼睛、耳朵和鼻子去弄清楚他们在做什么。",
+  "en": "All my life, without knowing it, I had depended on those threads of feelings to let me know when other live things were about. Dogs, horses, even chickens had them, as well as humans. And so I would look up at the door before Burrich entered it, or know there was one more newborn puppy in the stall, nearly buried under the straw. So I would wake when Chade opened the staircase. Because I could feel people. And that sense was the one that always alerted me first, that let me know to use my eyes and ears and nose as well, to see what they were about."
+ }
+]

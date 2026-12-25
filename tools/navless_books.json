@@ -1,0 +1,3668 @@
+{
+  "scanned": 1444,
+  "with_nav": 834,
+  "no_nav": 610,
+  "unknown": 0,
+  "books": [
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\其他\\Black Medicine The Dark Art of Death (N. Mashiro) (Z-Library).pdf",
+      "name": "Black Medicine The Dark Art of Death (N. Mashiro) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 47521916
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\其他\\The Rime of the Ancient Mariner (Samuel Taylor Coleridge, Gustave Doré) (Z-Library).pdf",
+      "name": "The Rime of the Ancient Mariner (Samuel Taylor Coleridge, Gustave Doré) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 14362964
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\奇幻科幻小说\\布兰登·桑德森\\飓光志（卷三）渡誓 (Oathbringer 中文版).azw3",
+      "name": "飓光志（卷三）渡誓 (Oathbringer 中文版).azw3",
+      "ext": ".azw3",
+      "size": 22281737
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\奇幻科幻小说\\罗宾·霍布（Robin Hobb）\\Assassin's Fate.mobi",
+      "name": "Assassin's Fate.mobi",
+      "ext": ".mobi",
+      "size": 1510963
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\奇幻科幻小说\\罗宾·霍布（Robin Hobb）\\Blood of Dragons.mobi",
+      "name": "Blood of Dragons.mobi",
+      "ext": ".mobi",
+      "size": 721999
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\学术论文与资料\\10.1515_revce-2017-0059.pdf",
+      "name": "10.1515_revce-2017-0059.pdf",
+      "ext": ".pdf",
+      "size": 5225075
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\学术论文与资料\\44037877.pdf",
+      "name": "44037877.pdf",
+      "ext": ".pdf",
+      "size": 2197960
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\学术论文与资料\\Characterization_of_carbon_nanotubes_by.pdf",
+      "name": "Characterization_of_carbon_nanotubes_by.pdf",
+      "ext": ".pdf",
+      "size": 1682702
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\学术论文与资料\\trieschnigg2009.pdf",
+      "name": "trieschnigg2009.pdf",
+      "ext": ".pdf",
+      "size": 121352
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\德语学习\\当代大学德语 学生用书 一 (梁敏，（德）聂黎曦（MichaelNerlich）主编) (Z-Library).pdf",
+      "name": "当代大学德语 学生用书 一 (梁敏，（德）聂黎曦（MichaelNerlich）主编) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 39104626
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\德语学习\\德福作文高分突破 (德福作文高分突破) (Z-Library).pdf",
+      "name": "德福作文高分突破 (德福作文高分突破) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 20598713
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\德语学习\\德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library).pdf",
+      "name": "德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 141545066
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\数学\\实变函数与泛函分析基础（第四版）学习指导与习题解答 (胡善文) (Z-Library).pdf",
+      "name": "实变函数与泛函分析基础（第四版）学习指导与习题解答 (胡善文) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 28577426
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\数学\\数学分析原理 (Walter Rudin) (Z-Library).pdf",
+      "name": "数学分析原理 (Walter Rudin) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\星球大战系列\\星球大战 索龙三部曲 3 最终指令 (（美）蒂莫西·扎恩著；朱学恒译, 扎恩 蒂莫西 (Zahn, Timothy)) (Z-Library).pdf",
+      "name": "星球大战 索龙三部曲 3 最终指令 (（美）蒂莫西·扎恩著；朱学恒译, 扎恩 蒂莫西 (Zahn, Timothy)) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 109213285
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\物理与工程\\化学反应器的流动模型 (韩其勇编著) (Z-Library).pdf",
+      "name": "化学反应器的流动模型 (韩其勇编著) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 1918008
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\物理与工程\\水平突变管内流动形态的数值模拟.pdf.pdf",
+      "name": "水平突变管内流动形态的数值模拟.pdf.pdf",
+      "ext": ".pdf",
+      "size": 995929
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\物理与工程\\非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library).pdf",
+      "name": "非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 39041558
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Anatomy How to Draw Heads (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "Anatomy How to Draw Heads (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 15308448
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Anatomy how to draw the Upper body by Mitch Leeuwe (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "Anatomy how to draw the Upper body by Mitch Leeuwe (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 24479189
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Dynamic Characters (3Dtotal.com Ltd) (Z-Library) (1).pdf",
+      "name": "Dynamic Characters (3Dtotal.com Ltd) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 43520546
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Dynamic Characters (3Dtotal.com Ltd) (Z-Library).pdf",
+      "name": "Dynamic Characters (3Dtotal.com Ltd) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 43520546
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\How to Draw Backgrounds (Mitch Leeuwe) (Z-Library) (1).pdf",
+      "name": "How to Draw Backgrounds (Mitch Leeuwe) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 35423384
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\How to Draw Backgrounds (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "How to Draw Backgrounds (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 35423384
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\How to Draw in Perspective (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "How to Draw in Perspective (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 28535162
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\ImagineFX Presents Sketchbooks (ImagineFX) (Z-Library).pdf",
+      "name": "ImagineFX Presents Sketchbooks (ImagineFX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 66739918
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\ImagineFX Presents Sketchbooks Vol. 2 (Rob Carney, Claire Howlett) (Z-Library).pdf",
+      "name": "ImagineFX Presents Sketchbooks Vol. 2 (Rob Carney, Claire Howlett) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 47070646
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\ImagineFX – Christmas 2015 (Imagine FX) (Z-Library).pdf",
+      "name": "ImagineFX – Christmas 2015 (Imagine FX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 53787083
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Mitch’ Sketchbook - Volume 6 (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "Mitch’ Sketchbook - Volume 6 (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 55228649
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\Sketching from the Imagination Characters (Even Mehl Amundsen) (Z-Library).pdf",
+      "name": "Sketching from the Imagination Characters (Even Mehl Amundsen) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 27434496
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\The Ultimate Sketchbook Collection - Third Edition, 2021 (ImagineFX) (Z-Library).pdf",
+      "name": "The Ultimate Sketchbook Collection - Third Edition, 2021 (ImagineFX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 102932170
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library).pdf",
+      "name": "全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 78460526
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library).pdf",
+      "name": "科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 168352968
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\美术绘画教程\\科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library)_dup.pdf",
+      "name": "科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library)_dup.pdf",
+      "ext": ".pdf",
+      "size": 168352968
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\Bioshock Art Book Breaking the Mold (Take-Two Interactive Software) (Z-Library).pdf",
+      "name": "Bioshock Art Book Breaking the Mold (Take-Two Interactive Software) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 76757728
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\Blade Runner Sketchbook (David Scroggy) (Z-Library).pdf",
+      "name": "Blade Runner Sketchbook (David Scroggy) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 41814377
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\Kim Jung Gi 2013 Sketch Collection (Kim Jung Gi [김정기]) (Z-Library).pdf",
+      "name": "Kim Jung Gi 2013 Sketch Collection (Kim Jung Gi [김정기]) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 118411019
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\The Art of Dishonored 2 (Bethesda Studios) (Z-Library).pdf",
+      "name": "The Art of Dishonored 2 (Bethesda Studios) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 68156584
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\The Art of Final Fantasy IX Artbook (Dan Birlew) (Z-Library).pdf",
+      "name": "The Art of Final Fantasy IX Artbook (Dan Birlew) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 14067076
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\The Art of Ghost in the Shell (David S. Cohen) (Z-Library).pdf",
+      "name": "The Art of Ghost in the Shell (David S. Cohen) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 108298823
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\THE ARTWORK OF BERSERK (Miura Kentarou) (Z-Library).pdf",
+      "name": "THE ARTWORK OF BERSERK (Miura Kentarou) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 85611039
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\The Ultimate Sketchbook Collection - Third Edition, 2021 (ImagineFX) (Z-Library).pdf",
+      "name": "The Ultimate Sketchbook Collection - Third Edition, 2021 (ImagineFX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 102932170
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\艺术设定集与画集\\《赛博朋克 2077》官方艺术设定集 (CD PROJEKT RED) (Z-Library).pdf",
+      "name": "《赛博朋克 2077》官方艺术设定集 (CD PROJEKT RED) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 36404909
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\英语学习\\学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library).pdf",
+      "name": "学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 22552749
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\英语学习\\跟讀學文法：用母語人士的方法學英文，不用想、直接說，就是正確的文法！(附慢速、正常速朗讀音檔QR碼連結) (外文列車) (Z-Library).pdf",
+      "name": "跟讀學文法：用母語人士的方法學英文，不用想、直接說，就是正確的文法！(附慢速、正常速朗讀音檔QR碼連結) (外文列車) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 24773800
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\龙与地下城跑团\\龙与地下城 5e-银月城的理发师 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 5e-银月城的理发师 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 5987886
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\龙与地下城跑团\\龙与地下城 [中文模组]黑暗风暴骑士 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 [中文模组]黑暗风暴骑士 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 760213
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\龙与地下城跑团\\龙与地下城 死亡魔方 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 死亡魔方 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 6175960
+    },
+    {
+      "path": "<DRIVE>\\02-Books\\电子书\\龙与地下城跑团\\龙与地下城3R扩展规则大全.pdf",
+      "name": "龙与地下城3R扩展规则大全.pdf",
+      "ext": ".pdf",
+      "size": 323236
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\Friendly Coloring - 친절한 컬러링.pdf",
+      "name": "Friendly Coloring - 친절한 컬러링.pdf",
+      "ext": ".pdf",
+      "size": 170750740
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\上色：选对位置用对色_扫描版_【韩】朴理卢（rinotuna）.pdf",
+      "name": "上色：选对位置用对色_扫描版_【韩】朴理卢（rinotuna）.pdf",
+      "ext": ".pdf",
+      "size": 52699551
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\光与色 - 漫画颜色好看的秘密.pdf",
+      "name": "光与色 - 漫画颜色好看的秘密.pdf",
+      "ext": ".pdf",
+      "size": 280753462
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\漫画小白入坑指南_扫描版_【韩】朴理卢（rinotuna）.pdf",
+      "name": "漫画小白入坑指南_扫描版_【韩】朴理卢（rinotuna）.pdf",
+      "ext": ".pdf",
+      "size": 43903559
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\辅助线_扫描版_【韩】朴理卢（rinotuna）_【韩】朴理卢（rinotuna）.pdf",
+      "name": "辅助线_扫描版_【韩】朴理卢（rinotuna）_【韩】朴理卢（rinotuna）.pdf",
+      "ext": ".pdf",
+      "size": 48332354
+    },
+    {
+      "path": "<DRIVE>\\看书\\shu\\Rinotuna - The Friendly Series Books\\친절한 빛과 색 (Kind light and color).pdf",
+      "name": "친절한 빛과 색 (Kind light and color).pdf",
+      "ext": ".pdf",
+      "size": 159580635
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\01[中文模组]3E单人-无尽的修行-武僧试炼.pdf",
+      "name": "01[中文模组]3E单人-无尽的修行-武僧试炼.pdf",
+      "ext": ".pdf",
+      "size": 6627880
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\01[中文模组]影之墓穴.pdf",
+      "name": "01[中文模组]影之墓穴.pdf",
+      "ext": ".pdf",
+      "size": 631239
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\01[中文模组]最佳计划序章.pdf",
+      "name": "01[中文模组]最佳计划序章.pdf",
+      "ext": ".pdf",
+      "size": 1022429
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\03[中文模组]Dry_Spell_ch.pdf",
+      "name": "03[中文模组]Dry_Spell_ch.pdf",
+      "ext": ".pdf",
+      "size": 366456
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\03[中文模组]凝寒低语.pdf",
+      "name": "03[中文模组]凝寒低语.pdf",
+      "ext": ".pdf",
+      "size": 3947909
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\04[中文模组]哀嚎洞穴.pdf",
+      "name": "04[中文模组]哀嚎洞穴.pdf",
+      "ext": ".pdf",
+      "size": 1047927
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\08[中文模组]野性逆袭.pdf",
+      "name": "08[中文模组]野性逆袭.pdf",
+      "ext": ".pdf",
+      "size": 391964
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\1级[中文模组]谋杀小径.pdf",
+      "name": "1级[中文模组]谋杀小径.pdf",
+      "ext": ".pdf",
+      "size": 1070058
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]乱世妖星.pdf",
+      "name": "[中文模组]乱世妖星.pdf",
+      "ext": ".pdf",
+      "size": 4560093
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]仙炊奇缘.pdf",
+      "name": "[中文模组]仙炊奇缘.pdf",
+      "ext": ".pdf",
+      "size": 592101
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]作战基地 (1).pdf",
+      "name": "[中文模组]作战基地 (1).pdf",
+      "ext": ".pdf",
+      "size": 311254
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]作战基地.pdf",
+      "name": "[中文模组]作战基地.pdf",
+      "ext": ".pdf",
+      "size": 311254
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]冰封业火.pdf",
+      "name": "[中文模组]冰封业火.pdf",
+      "ext": ".pdf",
+      "size": 2049336
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]十镇冬日.pdf",
+      "name": "[中文模组]十镇冬日.pdf",
+      "ext": ".pdf",
+      "size": 2368201
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]恐惧之船.pdf",
+      "name": "[中文模组]恐惧之船.pdf",
+      "ext": ".pdf",
+      "size": 1873581
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]拂晓攻击.pdf",
+      "name": "[中文模组]拂晓攻击.pdf",
+      "ext": ".pdf",
+      "size": 2695588
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]暗无天日.pdf",
+      "name": "[中文模组]暗无天日.pdf",
+      "ext": ".pdf",
+      "size": 2306856
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]最后的谜题.pdf",
+      "name": "[中文模组]最后的谜题.pdf",
+      "ext": ".pdf",
+      "size": 1212111
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]极域冰原.pdf",
+      "name": "[中文模组]极域冰原.pdf",
+      "ext": ".pdf",
+      "size": 2065027
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]玄秘的护符.pdf",
+      "name": "[中文模组]玄秘的护符.pdf",
+      "ext": ".pdf",
+      "size": 2251516
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]羽落凡尘.pdf",
+      "name": "[中文模组]羽落凡尘.pdf",
+      "ext": ".pdf",
+      "size": 1481432
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]诡骗塔.pdf",
+      "name": "[中文模组]诡骗塔.pdf",
+      "ext": ".pdf",
+      "size": 480860
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]银骷髅的传说.pdf",
+      "name": "[中文模组]银骷髅的传说.pdf",
+      "ext": ".pdf",
+      "size": 3919483
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]阴影中的利刃.pdf",
+      "name": "[中文模组]阴影中的利刃.pdf",
+      "ext": ".pdf",
+      "size": 608319
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]雪夜怪谈.pdf",
+      "name": "[中文模组]雪夜怪谈.pdf",
+      "ext": ".pdf",
+      "size": 1074721
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[中文模组]黑暗风暴骑士.pdf",
+      "name": "[中文模组]黑暗风暴骑士.pdf",
+      "ext": ".pdf",
+      "size": 760213
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\[日文模组]白骨国度.pdf",
+      "name": "[日文模组]白骨国度.pdf",
+      "ext": ".pdf",
+      "size": 15420002
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\adventure - ravenloft - web of illusion (lvl 7-9).pdf",
+      "name": "adventure - ravenloft - web of illusion (lvl 7-9).pdf",
+      "ext": ".pdf",
+      "size": 25489366
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\CPR 短模组 - Homecoming回家 ver3.0 汉化版.pdf",
+      "name": "CPR 短模组 - Homecoming回家 ver3.0 汉化版.pdf",
+      "ext": ".pdf",
+      "size": 3327616
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\回音站监狱大扫除（无沙盒附加材料）.pdf",
+      "name": "回音站监狱大扫除（无沙盒附加材料）.pdf",
+      "ext": ".pdf",
+      "size": 3761643
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\回音站监狱大扫除（无沙盒附加材料）_1.pdf",
+      "name": "回音站监狱大扫除（无沙盒附加材料）_1.pdf",
+      "ext": ".pdf",
+      "size": 3761643
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《乱世妖星》（Black Egg）中文版.pdf",
+      "name": "模组《乱世妖星》（Black Egg）中文版.pdf",
+      "ext": ".pdf",
+      "size": 4560093
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《冰封业火》（Glacial Inferno）中文版.pdf",
+      "name": "模组《冰封业火》（Glacial Inferno）中文版.pdf",
+      "ext": ".pdf",
+      "size": 2049336
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《暗无天日》（Sunless Citadel）中文版.pdf",
+      "name": "模组《暗无天日》（Sunless Citadel）中文版.pdf",
+      "ext": ".pdf",
+      "size": 2306856
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《歌剧院一夜》试阅20260423.pdf",
+      "name": "模组《歌剧院一夜》试阅20260423.pdf",
+      "ext": ".pdf",
+      "size": 2518916
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《羽落凡尘》（Fallen Angel）中文版.pdf",
+      "name": "模组《羽落凡尘》（Fallen Angel）中文版.pdf",
+      "ext": ".pdf",
+      "size": 1481432
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\模组《雪夜怪谈》（Icy Grave）中文版.pdf",
+      "name": "模组《雪夜怪谈》（Icy Grave）中文版.pdf",
+      "ext": ".pdf",
+      "size": 1074721
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（1级模组）D&amp;D 3.5 Edition 遗迹.pdf",
+      "name": "（1级模组）D&amp;D 3.5 Edition 遗迹.pdf",
+      "ext": ".pdf",
+      "size": 335691
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（1级模组）The_Wizards_Amulet（玄秘的护符）_chs-PWD_密码cnfantasy.pdf",
+      "name": "（1级模组）The_Wizards_Amulet（玄秘的护符）_chs-PWD_密码cnfantasy.pdf",
+      "ext": ".pdf",
+      "size": 1498352
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（1级模组）影之墓穴.pdf",
+      "name": "（1级模组）影之墓穴.pdf",
+      "ext": ".pdf",
+      "size": 631239
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（3级模组）牌局.pdf",
+      "name": "（3级模组）牌局.pdf",
+      "ext": ".pdf",
+      "size": 467846
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（4级模组）Bad_Light_ch.pdf",
+      "name": "（4级模组）Bad_Light_ch.pdf",
+      "ext": ".pdf",
+      "size": 416313
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG模组\\（5级模组）梦语者.pdf",
+      "name": "（5级模组）梦语者.pdf",
+      "ext": ".pdf",
+      "size": 2812237
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\(赛博朋克红)文化瓦斯-喀迈拉之城.pdf",
+      "name": "(赛博朋克红)文化瓦斯-喀迈拉之城.pdf",
+      "ext": ".pdf",
+      "size": 8451660
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\001.pdf",
+      "name": "001.pdf",
+      "ext": ".pdf",
+      "size": 12251151
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\002.pdf",
+      "name": "002.pdf",
+      "ext": ".pdf",
+      "size": 6466954
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\003.pdf",
+      "name": "003.pdf",
+      "ext": ".pdf",
+      "size": 7732451
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\004.pdf",
+      "name": "004.pdf",
+      "ext": ".pdf",
+      "size": 4611913
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\005.pdf",
+      "name": "005.pdf",
+      "ext": ".pdf",
+      "size": 5411569
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\006.pdf",
+      "name": "006.pdf",
+      "ext": ".pdf",
+      "size": 5310613
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\007.pdf",
+      "name": "007.pdf",
+      "ext": ".pdf",
+      "size": 6974110
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\008.pdf",
+      "name": "008.pdf",
+      "ext": ".pdf",
+      "size": 5574541
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\009.pdf",
+      "name": "009.pdf",
+      "ext": ".pdf",
+      "size": 5407836
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\010.pdf",
+      "name": "010.pdf",
+      "ext": ".pdf",
+      "size": 5744638
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\011.pdf",
+      "name": "011.pdf",
+      "ext": ".pdf",
+      "size": 6692290
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\012.pdf",
+      "name": "012.pdf",
+      "ext": ".pdf",
+      "size": 5468355
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\013.pdf",
+      "name": "013.pdf",
+      "ext": ".pdf",
+      "size": 4016048
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\014.pdf",
+      "name": "014.pdf",
+      "ext": ".pdf",
+      "size": 4502074
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\015.pdf",
+      "name": "015.pdf",
+      "ext": ".pdf",
+      "size": 3856527
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\016.pdf",
+      "name": "016.pdf",
+      "ext": ".pdf",
+      "size": 6553925
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\017.pdf",
+      "name": "017.pdf",
+      "ext": ".pdf",
+      "size": 8572596
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\018.pdf",
+      "name": "018.pdf",
+      "ext": ".pdf",
+      "size": 12973975
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\019.pdf",
+      "name": "019.pdf",
+      "ext": ".pdf",
+      "size": 15326760
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\020.pdf",
+      "name": "020.pdf",
+      "ext": ".pdf",
+      "size": 6239697
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\021.pdf",
+      "name": "021.pdf",
+      "ext": ".pdf",
+      "size": 6386015
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\022.pdf",
+      "name": "022.pdf",
+      "ext": ".pdf",
+      "size": 6299143
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\023.pdf",
+      "name": "023.pdf",
+      "ext": ".pdf",
+      "size": 5891684
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\024.pdf",
+      "name": "024.pdf",
+      "ext": ".pdf",
+      "size": 5389220
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\025.pdf",
+      "name": "025.pdf",
+      "ext": ".pdf",
+      "size": 5548674
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\026.pdf",
+      "name": "026.pdf",
+      "ext": ".pdf",
+      "size": 5328073
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\027.pdf",
+      "name": "027.pdf",
+      "ext": ".pdf",
+      "size": 5051420
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\028.pdf",
+      "name": "028.pdf",
+      "ext": ".pdf",
+      "size": 5600102
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\029.pdf",
+      "name": "029.pdf",
+      "ext": ".pdf",
+      "size": 5094571
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\030.pdf",
+      "name": "030.pdf",
+      "ext": ".pdf",
+      "size": 6879106
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\031.pdf",
+      "name": "031.pdf",
+      "ext": ".pdf",
+      "size": 6408773
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\032.pdf",
+      "name": "032.pdf",
+      "ext": ".pdf",
+      "size": 4466394
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\033.pdf",
+      "name": "033.pdf",
+      "ext": ".pdf",
+      "size": 4229833
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\034.pdf",
+      "name": "034.pdf",
+      "ext": ".pdf",
+      "size": 4127958
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\035.pdf",
+      "name": "035.pdf",
+      "ext": ".pdf",
+      "size": 6118933
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\036.pdf",
+      "name": "036.pdf",
+      "ext": ".pdf",
+      "size": 7208671
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\037.pdf",
+      "name": "037.pdf",
+      "ext": ".pdf",
+      "size": 8513125
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\038.pdf",
+      "name": "038.pdf",
+      "ext": ".pdf",
+      "size": 8649808
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\039.pdf",
+      "name": "039.pdf",
+      "ext": ".pdf",
+      "size": 5321055
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\040.pdf",
+      "name": "040.pdf",
+      "ext": ".pdf",
+      "size": 6671418
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\041.pdf",
+      "name": "041.pdf",
+      "ext": ".pdf",
+      "size": 4392970
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\042.pdf",
+      "name": "042.pdf",
+      "ext": ".pdf",
+      "size": 7418766
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\043.pdf",
+      "name": "043.pdf",
+      "ext": ".pdf",
+      "size": 3632667
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\044.pdf",
+      "name": "044.pdf",
+      "ext": ".pdf",
+      "size": 4207614
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\045.pdf",
+      "name": "045.pdf",
+      "ext": ".pdf",
+      "size": 3584636
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\046.pdf",
+      "name": "046.pdf",
+      "ext": ".pdf",
+      "size": 3639142
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\047.pdf",
+      "name": "047.pdf",
+      "ext": ".pdf",
+      "size": 4428328
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\048.pdf",
+      "name": "048.pdf",
+      "ext": ".pdf",
+      "size": 3783359
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\049.pdf",
+      "name": "049.pdf",
+      "ext": ".pdf",
+      "size": 4063822
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\050.pdf",
+      "name": "050.pdf",
+      "ext": ".pdf",
+      "size": 7097708
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\051.pdf",
+      "name": "051.pdf",
+      "ext": ".pdf",
+      "size": 7963503
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\052.pdf",
+      "name": "052.pdf",
+      "ext": ".pdf",
+      "size": 7144078
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\053.pdf",
+      "name": "053.pdf",
+      "ext": ".pdf",
+      "size": 3946918
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\054.pdf",
+      "name": "054.pdf",
+      "ext": ".pdf",
+      "size": 6543164
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\055.pdf",
+      "name": "055.pdf",
+      "ext": ".pdf",
+      "size": 6869129
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\056.pdf",
+      "name": "056.pdf",
+      "ext": ".pdf",
+      "size": 4125090
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\057.pdf",
+      "name": "057.pdf",
+      "ext": ".pdf",
+      "size": 3669148
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\058.pdf",
+      "name": "058.pdf",
+      "ext": ".pdf",
+      "size": 3225719
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\059.pdf",
+      "name": "059.pdf",
+      "ext": ".pdf",
+      "size": 8313780
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\060.pdf",
+      "name": "060.pdf",
+      "ext": ".pdf",
+      "size": 3907963
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\061.pdf",
+      "name": "061.pdf",
+      "ext": ".pdf",
+      "size": 5726303
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\062.pdf",
+      "name": "062.pdf",
+      "ext": ".pdf",
+      "size": 6228528
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\063.pdf",
+      "name": "063.pdf",
+      "ext": ".pdf",
+      "size": 3275419
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\064.pdf",
+      "name": "064.pdf",
+      "ext": ".pdf",
+      "size": 6664757
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\065.pdf",
+      "name": "065.pdf",
+      "ext": ".pdf",
+      "size": 3266494
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\066.pdf",
+      "name": "066.pdf",
+      "ext": ".pdf",
+      "size": 3889993
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\067.pdf",
+      "name": "067.pdf",
+      "ext": ".pdf",
+      "size": 3975107
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\068.pdf",
+      "name": "068.pdf",
+      "ext": ".pdf",
+      "size": 6244838
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\069.pdf",
+      "name": "069.pdf",
+      "ext": ".pdf",
+      "size": 4584229
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\070.pdf",
+      "name": "070.pdf",
+      "ext": ".pdf",
+      "size": 2647526
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\071.pdf",
+      "name": "071.pdf",
+      "ext": ".pdf",
+      "size": 6468256
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\072.pdf",
+      "name": "072.pdf",
+      "ext": ".pdf",
+      "size": 3058371
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\073.pdf",
+      "name": "073.pdf",
+      "ext": ".pdf",
+      "size": 3921357
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\074 .pdf",
+      "name": "074 .pdf",
+      "ext": ".pdf",
+      "size": 7352086
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\075 .pdf",
+      "name": "075 .pdf",
+      "ext": ".pdf",
+      "size": 6900226
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\076 .pdf",
+      "name": "076 .pdf",
+      "ext": ".pdf",
+      "size": 59895010
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\077 .pdf",
+      "name": "077 .pdf",
+      "ext": ".pdf",
+      "size": 82598192
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\078 .pdf",
+      "name": "078 .pdf",
+      "ext": ".pdf",
+      "size": 63756188
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\079.pdf",
+      "name": "079.pdf",
+      "ext": ".pdf",
+      "size": 3681200
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\080 .pdf",
+      "name": "080 .pdf",
+      "ext": ".pdf",
+      "size": 61985535
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\081 .pdf",
+      "name": "081 .pdf",
+      "ext": ".pdf",
+      "size": 60239665
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\082 .pdf",
+      "name": "082 .pdf",
+      "ext": ".pdf",
+      "size": 69859082
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\083.pdf",
+      "name": "083.pdf",
+      "ext": ".pdf",
+      "size": 3790742
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\084.pdf",
+      "name": "084.pdf",
+      "ext": ".pdf",
+      "size": 67805943
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\085.pdf",
+      "name": "085.pdf",
+      "ext": ".pdf",
+      "size": 6546225
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\086.pdf",
+      "name": "086.pdf",
+      "ext": ".pdf",
+      "size": 6718705
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\087.pdf",
+      "name": "087.pdf",
+      "ext": ".pdf",
+      "size": 6156465
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\088.pdf",
+      "name": "088.pdf",
+      "ext": ".pdf",
+      "size": 13841928
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\089.pdf",
+      "name": "089.pdf",
+      "ext": ".pdf",
+      "size": 5333860
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\090.pdf",
+      "name": "090.pdf",
+      "ext": ".pdf",
+      "size": 4946472
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\091.pdf",
+      "name": "091.pdf",
+      "ext": ".pdf",
+      "size": 5086187
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\092.pdf",
+      "name": "092.pdf",
+      "ext": ".pdf",
+      "size": 5417501
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\093.pdf",
+      "name": "093.pdf",
+      "ext": ".pdf",
+      "size": 4538182
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\094.pdf",
+      "name": "094.pdf",
+      "ext": ".pdf",
+      "size": 4523944
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\095.pdf",
+      "name": "095.pdf",
+      "ext": ".pdf",
+      "size": 6452414
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\096.pdf",
+      "name": "096.pdf",
+      "ext": ".pdf",
+      "size": 38694716
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\097.pdf",
+      "name": "097.pdf",
+      "ext": ".pdf",
+      "size": 33826069
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\098.pdf",
+      "name": "098.pdf",
+      "ext": ".pdf",
+      "size": 27102848
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\099.pdf",
+      "name": "099.pdf",
+      "ext": ".pdf",
+      "size": 27393689
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\100.pdf",
+      "name": "100.pdf",
+      "ext": ".pdf",
+      "size": 24088921
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\101.pdf",
+      "name": "101.pdf",
+      "ext": ".pdf",
+      "size": 25744686
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\102.pdf",
+      "name": "102.pdf",
+      "ext": ".pdf",
+      "size": 14543774
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\103.pdf",
+      "name": "103.pdf",
+      "ext": ".pdf",
+      "size": 15734982
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\104.pdf",
+      "name": "104.pdf",
+      "ext": ".pdf",
+      "size": 15911512
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\105.pdf",
+      "name": "105.pdf",
+      "ext": ".pdf",
+      "size": 14164979
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\106.pdf",
+      "name": "106.pdf",
+      "ext": ".pdf",
+      "size": 6917895
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\107.pdf",
+      "name": "107.pdf",
+      "ext": ".pdf",
+      "size": 8215170
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\108.pdf",
+      "name": "108.pdf",
+      "ext": ".pdf",
+      "size": 8331833
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\109.pdf",
+      "name": "109.pdf",
+      "ext": ".pdf",
+      "size": 6867360
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\110.pdf",
+      "name": "110.pdf",
+      "ext": ".pdf",
+      "size": 22155781
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\111.pdf",
+      "name": "111.pdf",
+      "ext": ".pdf",
+      "size": 5553812
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\112.5.pdf",
+      "name": "112.5.pdf",
+      "ext": ".pdf",
+      "size": 24801132
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\112.pdf",
+      "name": "112.pdf",
+      "ext": ".pdf",
+      "size": 22347132
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\113.pdf",
+      "name": "113.pdf",
+      "ext": ".pdf",
+      "size": 23210378
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\114.pdf",
+      "name": "114.pdf",
+      "ext": ".pdf",
+      "size": 22012460
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\116.pdf",
+      "name": "116.pdf",
+      "ext": ".pdf",
+      "size": 27861909
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\117.pdf",
+      "name": "117.pdf",
+      "ext": ".pdf",
+      "size": 26144562
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\118.pdf",
+      "name": "118.pdf",
+      "ext": ".pdf",
+      "size": 23970443
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\11机翻.pdf",
+      "name": "11机翻.pdf",
+      "ext": ".pdf",
+      "size": 98534327
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\12卷45-49.pdf",
+      "name": "12卷45-49.pdf",
+      "ext": ".pdf",
+      "size": 128233512
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\12卷45-49_1.pdf",
+      "name": "12卷45-49_1.pdf",
+      "ext": ".pdf",
+      "size": 128233512
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\164-166（前半部分）.pdf",
+      "name": "164-166（前半部分）.pdf",
+      "ext": ".pdf",
+      "size": 31687104
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\164-166（后半部分）.pdf",
+      "name": "164-166（后半部分）.pdf",
+      "ext": ".pdf",
+      "size": 28789292
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\167.pdf",
+      "name": "167.pdf",
+      "ext": ".pdf",
+      "size": 23276563
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\168.pdf",
+      "name": "168.pdf",
+      "ext": ".pdf",
+      "size": 24548816
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\169.pdf",
+      "name": "169.pdf",
+      "ext": ".pdf",
+      "size": 24136885
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\170.pdf",
+      "name": "170.pdf",
+      "ext": ".pdf",
+      "size": 25987374
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\171.pdf",
+      "name": "171.pdf",
+      "ext": ".pdf",
+      "size": 4756886
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\172.pdf",
+      "name": "172.pdf",
+      "ext": ".pdf",
+      "size": 25348951
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\173.pdf",
+      "name": "173.pdf",
+      "ext": ".pdf",
+      "size": 105766122
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\174.pdf",
+      "name": "174.pdf",
+      "ext": ".pdf",
+      "size": 22818738
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\175.pdf",
+      "name": "175.pdf",
+      "ext": ".pdf",
+      "size": 19619004
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\176.pdf",
+      "name": "176.pdf",
+      "ext": ".pdf",
+      "size": 2466309
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\177.pdf",
+      "name": "177.pdf",
+      "ext": ".pdf",
+      "size": 3317388
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\178.pdf",
+      "name": "178.pdf",
+      "ext": ".pdf",
+      "size": 16032628
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\179.pdf",
+      "name": "179.pdf",
+      "ext": ".pdf",
+      "size": 13625528
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\180.pdf",
+      "name": "180.pdf",
+      "ext": ".pdf",
+      "size": 11029885
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\181.pdf",
+      "name": "181.pdf",
+      "ext": ".pdf",
+      "size": 10864892
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\182.pdf",
+      "name": "182.pdf",
+      "ext": ".pdf",
+      "size": 11506052
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\185.pdf",
+      "name": "185.pdf",
+      "ext": ".pdf",
+      "size": 13599892
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\186.pdf",
+      "name": "186.pdf",
+      "ext": ".pdf",
+      "size": 16277130
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\187.pdf",
+      "name": "187.pdf",
+      "ext": ".pdf",
+      "size": 15873688
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\188.pdf",
+      "name": "188.pdf",
+      "ext": ".pdf",
+      "size": 12160046
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\189.pdf",
+      "name": "189.pdf",
+      "ext": ".pdf",
+      "size": 12504487
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\194.pdf",
+      "name": "194.pdf",
+      "ext": ".pdf",
+      "size": 35578051
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\195.pdf",
+      "name": "195.pdf",
+      "ext": ".pdf",
+      "size": 69001095
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\196.pdf",
+      "name": "196.pdf",
+      "ext": ".pdf",
+      "size": 66367099
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\197.pdf",
+      "name": "197.pdf",
+      "ext": ".pdf",
+      "size": 41800118
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\198.pdf",
+      "name": "198.pdf",
+      "ext": ".pdf",
+      "size": 40735557
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\199.pdf",
+      "name": "199.pdf",
+      "ext": ".pdf",
+      "size": 14442692
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\200.pdf",
+      "name": "200.pdf",
+      "ext": ".pdf",
+      "size": 11955892
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\201.pdf",
+      "name": "201.pdf",
+      "ext": ".pdf",
+      "size": 12870073
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\202.pdf",
+      "name": "202.pdf",
+      "ext": ".pdf",
+      "size": 12906744
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\203.pdf",
+      "name": "203.pdf",
+      "ext": ".pdf",
+      "size": 19921333
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\204.pdf",
+      "name": "204.pdf",
+      "ext": ".pdf",
+      "size": 12256755
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\205.pdf",
+      "name": "205.pdf",
+      "ext": ".pdf",
+      "size": 11804184
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\206.pdf",
+      "name": "206.pdf",
+      "ext": ".pdf",
+      "size": 11324270
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\207.pdf",
+      "name": "207.pdf",
+      "ext": ".pdf",
+      "size": 11779255
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\208.pdf",
+      "name": "208.pdf",
+      "ext": ".pdf",
+      "size": 12072050
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\209.pdf",
+      "name": "209.pdf",
+      "ext": ".pdf",
+      "size": 59016380
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\210.pdf",
+      "name": "210.pdf",
+      "ext": ".pdf",
+      "size": 10358349
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\211.pdf",
+      "name": "211.pdf",
+      "ext": ".pdf",
+      "size": 10957441
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\212.pdf",
+      "name": "212.pdf",
+      "ext": ".pdf",
+      "size": 10495051
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\213.pdf",
+      "name": "213.pdf",
+      "ext": ".pdf",
+      "size": 9837782
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\214.pdf",
+      "name": "214.pdf",
+      "ext": ".pdf",
+      "size": 40637991
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\215.pdf",
+      "name": "215.pdf",
+      "ext": ".pdf",
+      "size": 11786712
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\216.pdf",
+      "name": "216.pdf",
+      "ext": ".pdf",
+      "size": 13012681
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\217.pdf",
+      "name": "217.pdf",
+      "ext": ".pdf",
+      "size": 13381082
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\218.pdf",
+      "name": "218.pdf",
+      "ext": ".pdf",
+      "size": 14948615
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\219.pdf",
+      "name": "219.pdf",
+      "ext": ".pdf",
+      "size": 12620389
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\220.pdf",
+      "name": "220.pdf",
+      "ext": ".pdf",
+      "size": 9487675
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\221.pdf",
+      "name": "221.pdf",
+      "ext": ".pdf",
+      "size": 11765011
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\222.pdf",
+      "name": "222.pdf",
+      "ext": ".pdf",
+      "size": 12247220
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\223.pdf",
+      "name": "223.pdf",
+      "ext": ".pdf",
+      "size": 13348656
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\224.pdf",
+      "name": "224.pdf",
+      "ext": ".pdf",
+      "size": 46369101
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\225.pdf",
+      "name": "225.pdf",
+      "ext": ".pdf",
+      "size": 13128062
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\226.pdf",
+      "name": "226.pdf",
+      "ext": ".pdf",
+      "size": 43542029
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\227.pdf",
+      "name": "227.pdf",
+      "ext": ".pdf",
+      "size": 40893939
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\228.pdf",
+      "name": "228.pdf",
+      "ext": ".pdf",
+      "size": 40144151
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\229.pdf",
+      "name": "229.pdf",
+      "ext": ".pdf",
+      "size": 41987218
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\230.pdf",
+      "name": "230.pdf",
+      "ext": ".pdf",
+      "size": 42853521
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\231.pdf",
+      "name": "231.pdf",
+      "ext": ".pdf",
+      "size": 44945399
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]Darkness, Descending.pdf",
+      "name": "[COC模组翻译]Darkness, Descending.pdf",
+      "ext": ".pdf",
+      "size": 1809068
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]吴老爷娶亲-Master Wu's Marriage.pdf",
+      "name": "[COC模组翻译]吴老爷娶亲-Master Wu's Marriage.pdf",
+      "ext": ".pdf",
+      "size": 2143393
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]周而复始-Time After Time.pdf",
+      "name": "[COC模组翻译]周而复始-Time After Time.pdf",
+      "ext": ".pdf",
+      "size": 1922515
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]拟像再现-The Simulacrum Unbound.pdf",
+      "name": "[COC模组翻译]拟像再现-The Simulacrum Unbound.pdf",
+      "ext": ".pdf",
+      "size": 2214399
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]挖掘死去之神-Digging for a Dead God.pdf",
+      "name": "[COC模组翻译]挖掘死去之神-Digging for a Dead God.pdf",
+      "ext": ".pdf",
+      "size": 2109621
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]星空之子-Children of a Starry Heaven.pdf",
+      "name": "[COC模组翻译]星空之子-Children of a Starry Heaven.pdf",
+      "ext": ".pdf",
+      "size": 1458118
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]王之降临-Adventus Regis.pdf",
+      "name": "[COC模组翻译]王之降临-Adventus Regis.pdf",
+      "ext": ".pdf",
+      "size": 2552220
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]留地不留头-To Hell or Connaught.pdf",
+      "name": "[COC模组翻译]留地不留头-To Hell or Connaught.pdf",
+      "ext": ".pdf",
+      "size": 1230395
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]艰辛旅途-A Hard Road to Travel.pdf",
+      "name": "[COC模组翻译]艰辛旅途-A Hard Road to Travel.pdf",
+      "ext": ".pdf",
+      "size": 1394907
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]血月-Blood Moon.pdf",
+      "name": "[COC模组翻译]血月-Blood Moon.pdf",
+      "ext": ".pdf",
+      "size": 2023199
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]音乐节与触手的爱-Three Days of Peace,Music and Tentacle Love.pdf",
+      "name": "[COC模组翻译]音乐节与触手的爱-Three Days of Peace,Music and Tentacle Love.pdf",
+      "ext": ".pdf",
+      "size": 1477833
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\[COC模组翻译]黑水溪-Blackwater Creek.pdf",
+      "name": "[COC模组翻译]黑水溪-Blackwater Creek.pdf",
+      "ext": ".pdf",
+      "size": 7595393
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Apostles of the Burnt Augur_Mothership_V01-smaller.pdf",
+      "name": "Apostles of the Burnt Augur_Mothership_V01-smaller.pdf",
+      "ext": ".pdf",
+      "size": 11427409
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_01.pdf",
+      "name": "CzrwzDDD-CHS_01.pdf",
+      "ext": ".pdf",
+      "size": 236297703
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_01_1.pdf",
+      "name": "CzrwzDDD-CHS_01_1.pdf",
+      "ext": ".pdf",
+      "size": 236253955
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_02.pdf",
+      "name": "CzrwzDDD-CHS_02.pdf",
+      "ext": ".pdf",
+      "size": 232433355
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_02_1.pdf",
+      "name": "CzrwzDDD-CHS_02_1.pdf",
+      "ext": ".pdf",
+      "size": 232391297
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_03.pdf",
+      "name": "CzrwzDDD-CHS_03.pdf",
+      "ext": ".pdf",
+      "size": 281648445
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_03_1.pdf",
+      "name": "CzrwzDDD-CHS_03_1.pdf",
+      "ext": ".pdf",
+      "size": 281604701
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_04.pdf",
+      "name": "CzrwzDDD-CHS_04.pdf",
+      "ext": ".pdf",
+      "size": 247144734
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_04_1.pdf",
+      "name": "CzrwzDDD-CHS_04_1.pdf",
+      "ext": ".pdf",
+      "size": 247102704
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_05.pdf",
+      "name": "CzrwzDDD-CHS_05.pdf",
+      "ext": ".pdf",
+      "size": 233415092
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_05_1.pdf",
+      "name": "CzrwzDDD-CHS_05_1.pdf",
+      "ext": ".pdf",
+      "size": 233378963
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_06.pdf",
+      "name": "CzrwzDDD-CHS_06.pdf",
+      "ext": ".pdf",
+      "size": 270705399
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_06_1.pdf",
+      "name": "CzrwzDDD-CHS_06_1.pdf",
+      "ext": ".pdf",
+      "size": 270665470
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_07.pdf",
+      "name": "CzrwzDDD-CHS_07.pdf",
+      "ext": ".pdf",
+      "size": 247922494
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_07_1.pdf",
+      "name": "CzrwzDDD-CHS_07_1.pdf",
+      "ext": ".pdf",
+      "size": 247882957
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_08.pdf",
+      "name": "CzrwzDDD-CHS_08.pdf",
+      "ext": ".pdf",
+      "size": 257453987
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_08_1.pdf",
+      "name": "CzrwzDDD-CHS_08_1.pdf",
+      "ext": ".pdf",
+      "size": 257414474
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_09.pdf",
+      "name": "CzrwzDDD-CHS_09.pdf",
+      "ext": ".pdf",
+      "size": 264123412
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_09_1.pdf",
+      "name": "CzrwzDDD-CHS_09_1.pdf",
+      "ext": ".pdf",
+      "size": 264083888
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_10.pdf",
+      "name": "CzrwzDDD-CHS_10.pdf",
+      "ext": ".pdf",
+      "size": 242335390
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_10_1.pdf",
+      "name": "CzrwzDDD-CHS_10_1.pdf",
+      "ext": ".pdf",
+      "size": 242295617
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_11.pdf",
+      "name": "CzrwzDDD-CHS_11.pdf",
+      "ext": ".pdf",
+      "size": 200346527
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_11_1.pdf",
+      "name": "CzrwzDDD-CHS_11_1.pdf",
+      "ext": ".pdf",
+      "size": 200310959
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_12.pdf",
+      "name": "CzrwzDDD-CHS_12.pdf",
+      "ext": ".pdf",
+      "size": 257970483
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_12_1.pdf",
+      "name": "CzrwzDDD-CHS_12_1.pdf",
+      "ext": ".pdf",
+      "size": 257929958
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_13.pdf",
+      "name": "CzrwzDDD-CHS_13.pdf",
+      "ext": ".pdf",
+      "size": 287448644
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\CzrwzDDD-CHS_13_1.pdf",
+      "name": "CzrwzDDD-CHS_13_1.pdf",
+      "ext": ".pdf",
+      "size": 287405957
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Daggerheart_Core_Rulebook_战役框架_暗影纪元.md.pdf",
+      "name": "Daggerheart_Core_Rulebook_战役框架_暗影纪元.md.pdf",
+      "ext": ".pdf",
+      "size": 2445030
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Daggerheart_Core_Rulebook_游玩指南.pdf",
+      "name": "Daggerheart_Core_Rulebook_游玩指南.pdf",
+      "ext": ".pdf",
+      "size": 750416
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\DND 5E2024角色卡 飞龙汉化修改版v1.1（新增证件照区域）.pdf",
+      "name": "DND 5E2024角色卡 飞龙汉化修改版v1.1（新增证件照区域）.pdf",
+      "ext": ".pdf",
+      "size": 460529
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership - The Drain (Spreads)[v1][OEF][2021-06-03].pdf",
+      "name": "Mothership - The Drain (Spreads)[v1][OEF][2021-06-03].pdf",
+      "ext": ".pdf",
+      "size": 5242011
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership - The Drain - Pre-Gens [OEF][2021-06-13].pdf",
+      "name": "Mothership - The Drain - Pre-Gens [OEF][2021-06-13].pdf",
+      "ext": ".pdf",
+      "size": 1623433
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership - The Drain [v1][OEF][2021-06-03].pdf",
+      "name": "Mothership - The Drain [v1][OEF][2021-06-03].pdf",
+      "ext": ".pdf",
+      "size": 5153201
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership - Wrath Of God [B&W][v1][OEF][2021-09-23].pdf",
+      "name": "Mothership - Wrath Of God [B&W][v1][OEF][2021-09-23].pdf",
+      "ext": ".pdf",
+      "size": 349362
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership - Wrath Of God [Colour][v1][OEF][2021-09-21].pdf",
+      "name": "Mothership - Wrath Of God [Colour][v1][OEF][2021-09-21].pdf",
+      "ext": ".pdf",
+      "size": 754085
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership 1E - Players Survival Guide (Tuesday Knight Games) .pdf",
+      "name": "Mothership 1E - Players Survival Guide (Tuesday Knight Games) .pdf",
+      "ext": ".pdf",
+      "size": 10888029
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership 1E - ShipBreakers Toolkit (Tuesday Knight Games) .pdf",
+      "name": "Mothership 1E - ShipBreakers Toolkit (Tuesday Knight Games) .pdf",
+      "ext": ".pdf",
+      "size": 25435742
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership a pound of flesh (Sean McCay) (Z-Library).pdf",
+      "name": "Mothership a pound of flesh (Sean McCay) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 9760973
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership Dead planet (Sean McCay) (Z-Library).pdf",
+      "name": "Mothership Dead planet (Sean McCay) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 9695460
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership RPG - Meat Grinder-DIGITAL.pdf",
+      "name": "Mothership RPG - Meat Grinder-DIGITAL.pdf",
+      "ext": ".pdf",
+      "size": 21609279
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership_The_Drain_Blank_Character_Sheets_OEF2021_06_01.pdf",
+      "name": "Mothership_The_Drain_Blank_Character_Sheets_OEF2021_06_01.pdf",
+      "ext": ".pdf",
+      "size": 1597072
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Mothership_Wrath_Of_God_Player_Handouts_OEF2021_09_22.pdf",
+      "name": "Mothership_Wrath_Of_God_Player_Handouts_OEF2021_09_22.pdf",
+      "ext": ".pdf",
+      "size": 263716
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Vol_01.pdf",
+      "name": "Vol_01.pdf",
+      "ext": ".pdf",
+      "size": 81284064
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Vol_02.pdf",
+      "name": "Vol_02.pdf",
+      "ext": ".pdf",
+      "size": 83290034
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Vol_03.pdf",
+      "name": "Vol_03.pdf",
+      "ext": ".pdf",
+      "size": 70805963
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Vol_04.pdf",
+      "name": "Vol_04.pdf",
+      "ext": ".pdf",
+      "size": 82558260
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\Vol_05.pdf",
+      "name": "Vol_05.pdf",
+      "ext": ".pdf",
+      "size": 70757254
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\《赛博朋克 2077》官方艺术设定集 (CD PROJEKT RED) (Z-Library).pdf",
+      "name": "《赛博朋克 2077》官方艺术设定集 (CD PROJEKT RED) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 36404909
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷1.pdf",
+      "name": "卷1.pdf",
+      "ext": ".pdf",
+      "size": 173649873
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷10.pdf",
+      "name": "卷10.pdf",
+      "ext": ".pdf",
+      "size": 128645307
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷2.pdf",
+      "name": "卷2.pdf",
+      "ext": ".pdf",
+      "size": 142604231
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷5.pdf",
+      "name": "卷5.pdf",
+      "ext": ".pdf",
+      "size": 138356669
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷6.pdf",
+      "name": "卷6.pdf",
+      "ext": ".pdf",
+      "size": 144157925
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷7.pdf",
+      "name": "卷7.pdf",
+      "ext": ".pdf",
+      "size": 141850697
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷8.pdf",
+      "name": "卷8.pdf",
+      "ext": ".pdf",
+      "size": 135568786
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\卷9.pdf",
+      "name": "卷9.pdf",
+      "ext": ".pdf",
+      "size": 150489798
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\奈亚拉托提普的面具 预设调查员.pdf",
+      "name": "奈亚拉托提普的面具 预设调查员.pdf",
+      "ext": ".pdf",
+      "size": 1628194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\模组《拂晓攻击》（Rabid Dawn）中文版.pdf",
+      "name": "模组《拂晓攻击》（Rabid Dawn）中文版.pdf",
+      "ext": ".pdf",
+      "size": 2695588
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\留地不留头-玩家手册.pdf",
+      "name": "留地不留头-玩家手册.pdf",
+      "ext": ".pdf",
+      "size": 737243
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\番外.pdf",
+      "name": "番外.pdf",
+      "ext": ".pdf",
+      "size": 1089869
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\番外_1.pdf",
+      "name": "番外_1.pdf",
+      "ext": ".pdf",
+      "size": 177377
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克 红 Easy Mode 试阅.pdf",
+      "name": "赛博朋克 红 Easy Mode 试阅.pdf",
+      "ext": ".pdf",
+      "size": 42484868
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克GM帷幕1.5.0.pdf",
+      "name": "赛博朋克GM帷幕1.5.0.pdf",
+      "ext": ".pdf",
+      "size": 37284865
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克GM帷幕1.5.0_1.pdf",
+      "name": "赛博朋克GM帷幕1.5.0_1.pdf",
+      "ext": ".pdf",
+      "size": 37284865
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克红 人物卡20260324.pdf",
+      "name": "赛博朋克红 人物卡20260324.pdf",
+      "ext": ".pdf",
+      "size": 1472575
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克红 人物卡纸质卡可打印20250813.pdf",
+      "name": "赛博朋克红 人物卡纸质卡可打印20250813.pdf",
+      "ext": ".pdf",
+      "size": 1467684
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\赛博朋克红 人物卡纸质卡可打印20250813_1.pdf",
+      "name": "赛博朋克红 人物卡纸质卡可打印20250813_1.pdf",
+      "ext": ".pdf",
+      "size": 1467684
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\龙与地下城 5e-银月城的理发师 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 5e-银月城的理发师 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 5987886
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\龙与地下城 [中文模组] 十镇冬日 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 [中文模组] 十镇冬日 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 2368201
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\龙与地下城 [中文模组]黑暗风暴骑士 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 [中文模组]黑暗风暴骑士 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 760213
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\龙与地下城 死亡魔方 (Wizards of the coast) (Z-Library).pdf",
+      "name": "龙与地下城 死亡魔方 (Wizards of the coast) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 6175960
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\TRPG规则书\\龙与地下城3R扩展规则大全.pdf",
+      "name": "龙与地下城3R扩展规则大全.pdf",
+      "ext": ".pdf",
+      "size": 323236
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\0111纠察线探戈.pdf",
+      "name": "0111纠察线探戈.pdf",
+      "ext": ".pdf",
+      "size": 6265119
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\10.1515_revce-2017-0059.pdf",
+      "name": "10.1515_revce-2017-0059.pdf",
+      "ext": ".pdf",
+      "size": 5225075
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\20260422_Wild-Flesh_A.pdf",
+      "name": "20260422_Wild-Flesh_A.pdf",
+      "ext": ".pdf",
+      "size": 2037861
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\2077RED摸组 常红之厢_211213_222106.pdf",
+      "name": "2077RED摸组 常红之厢_211213_222106.pdf",
+      "ext": ".pdf",
+      "size": 15425234
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\301请愿书（翻译）.pdf",
+      "name": "301请愿书（翻译）.pdf",
+      "ext": ".pdf",
+      "size": 1707109
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\4-ä¸ªäººå¥åº·ä¿¡æ¯æ‰¿è¯ºä¹¦.pdf",
+      "name": "4-ä¸ªäººå¥åº·ä¿¡æ¯æ‰¿è¯ºä¹¦.pdf",
+      "ext": ".pdf",
+      "size": 148223
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\44037877.pdf",
+      "name": "44037877.pdf",
+      "ext": ".pdf",
+      "size": 2197960
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\[最终幻想IV钢琴谱集]Final.Fantasy.IV.Piano.Collections (Square Enix) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "[最终幻想IV钢琴谱集]Final.Fantasy.IV.Piano.Collections (Square Enix) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 3798851
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\acs.accounts.2c00592.pdf",
+      "name": "acs.accounts.2c00592.pdf",
+      "ext": ".pdf",
+      "size": 12980121
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Alien RPG - Dead Space.pdf",
+      "name": "Alien RPG - Dead Space.pdf",
+      "ext": ".pdf",
+      "size": 5812588
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Anatomy How to Draw Heads (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "Anatomy How to Draw Heads (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 15308448
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Anatomy how to draw the Upper body by Mitch Leeuwe (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "Anatomy how to draw the Upper body by Mitch Leeuwe (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 24479189
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\AutoCAD全套机械图纸绘制自学手册 (CADCAMCAE自学手册) (刘平安  槐创锋) (Z-Library).mobi",
+      "name": "AutoCAD全套机械图纸绘制自学手册 (CADCAMCAE自学手册) (刘平安  槐创锋) (Z-Library).mobi",
+      "ext": ".mobi",
+      "size": 26338950
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Bioshock Art Book Breaking the Mold (Take-Two Interactive Software) (Z-Library).pdf",
+      "name": "Bioshock Art Book Breaking the Mold (Take-Two Interactive Software) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 76757728
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\BMR-1-游荡者-械灵-精灵-地下之民-LV().pdf",
+      "name": "BMR-1-游荡者-械灵-精灵-地下之民-LV().pdf",
+      "ext": ".pdf",
+      "size": 12120545
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\BMR-1_AAA-回收小B-游荡者-械灵-精灵-地下之民-LV().pdf",
+      "name": "BMR-1_AAA-回收小B-游荡者-械灵-精灵-地下之民-LV().pdf",
+      "ext": ".pdf",
+      "size": 12129239
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\BMR-1_AAA-回收小B-游荡者-械灵-精灵-地下之民-LV1.pdf",
+      "name": "BMR-1_AAA-回收小B-游荡者-械灵-精灵-地下之民-LV1.pdf",
+      "ext": ".pdf",
+      "size": 12129414
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\BMR-1_AAA-回收小睦-游荡者-械灵-精灵-地下之民-LV1.pdf",
+      "name": "BMR-1_AAA-回收小睦-游荡者-械灵-精灵-地下之民-LV1.pdf",
+      "ext": ".pdf",
+      "size": 12175197
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\BMR-1_AAA-回收小睦-游荡者-械灵-精灵-地下之民-LV2.pdf",
+      "name": "BMR-1_AAA-回收小睦-游荡者-械灵-精灵-地下之民-LV2.pdf",
+      "ext": ".pdf",
+      "size": 13601178
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\c077-200212051.pdf",
+      "name": "c077-200212051.pdf",
+      "ext": ".pdf",
+      "size": 859445
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\cbpk-red严重伤势重建-木头鱼.pdf",
+      "name": "cbpk-red严重伤势重建-木头鱼.pdf",
+      "ext": ".pdf",
+      "size": 97936
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\CEMK 《那件夹克》初校对1.02.pdf",
+      "name": "CEMK 《那件夹克》初校对1.02.pdf",
+      "ext": ".pdf",
+      "size": 15398061
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Crown of Salt_Spreads.pdf",
+      "name": "Crown of Salt_Spreads.pdf",
+      "ext": ".pdf",
+      "size": 132184165
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Decagone_MoroiVend.pdf",
+      "name": "Decagone_MoroiVend.pdf",
+      "ext": ".pdf",
+      "size": 2764677
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Decagone_SynthoSmooth.pdf",
+      "name": "Decagone_SynthoSmooth.pdf",
+      "ext": ".pdf",
+      "size": 3008801
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Dynamic Characters (3Dtotal.com Ltd) (Z-Library) (1).pdf",
+      "name": "Dynamic Characters (3Dtotal.com Ltd) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 43520546
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Dynamic Characters (3Dtotal.com Ltd) (Z-Library).pdf",
+      "name": "Dynamic Characters (3Dtotal.com Ltd) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 43520546
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Ecdysis v1.pdf",
+      "name": "Ecdysis v1.pdf",
+      "ext": ".pdf",
+      "size": 15925183
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\george2010 (1).pdf",
+      "name": "george2010 (1).pdf",
+      "ext": ".pdf",
+      "size": 2792189
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\george2010.pdf",
+      "name": "george2010.pdf",
+      "ext": ".pdf",
+      "size": 2792189
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 1 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 1 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 3568946
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 2 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 2 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 4626210
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 3 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 3 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 5560677
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 4 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 4 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 3043660
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 5 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 5 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 3531753
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 6 (Pearson Scott Foresman [Foresman etc.) (Z-Library) (1).pdf",
+      "name": "Grammar  Writing Handbook Grade 6 (Pearson Scott Foresman [Foresman etc.) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 4351339
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Grammar  Writing Handbook Grade 6 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "name": "Grammar  Writing Handbook Grade 6 (Pearson Scott Foresman [Foresman etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 4351339
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\He_Who_Dwells_in_the_Black_Sun_v1e.pdf",
+      "name": "He_Who_Dwells_in_the_Black_Sun_v1e.pdf",
+      "ext": ".pdf",
+      "size": 65277346
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\How to Draw in Perspective (Mitch Leeuwe) (Z-Library).pdf",
+      "name": "How to Draw in Perspective (Mitch Leeuwe) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 28535162
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\ImagineFX Presents Sketchbooks (ImagineFX) (Z-Library).pdf",
+      "name": "ImagineFX Presents Sketchbooks (ImagineFX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 66739918
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\ImagineFX Presents Sketchbooks Vol. 2 (Rob Carney, Claire Howlett) (Z-Library).pdf",
+      "name": "ImagineFX Presents Sketchbooks Vol. 2 (Rob Carney, Claire Howlett) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 47070646
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\ImagineFX – Christmas 2015 (Imagine FX) (Z-Library).pdf",
+      "name": "ImagineFX – Christmas 2015 (Imagine FX) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 53787083
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\LabSpec5 User's Manual.pdf",
+      "name": "LabSpec5 User's Manual.pdf",
+      "ext": ".pdf",
+      "size": 2151799
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\LabSpec_5_Activex-VBS_documentation.pdf",
+      "name": "LabSpec_5_Activex-VBS_documentation.pdf",
+      "ext": ".pdf",
+      "size": 149440
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Mythomorphosis Spreads Final (digital).pdf",
+      "name": "Mythomorphosis Spreads Final (digital).pdf",
+      "ext": ".pdf",
+      "size": 45466469
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\NEMESISVol#1-1.pdf",
+      "name": "NEMESISVol#1-1.pdf",
+      "ext": ".pdf",
+      "size": 11251118
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\night_of_the_walking_dead（行尸诡夜）.pdf",
+      "name": "night_of_the_walking_dead（行尸诡夜）.pdf",
+      "ext": ".pdf",
+      "size": 3160984
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\nikolaev1999.pdf",
+      "name": "nikolaev1999.pdf",
+      "ext": ".pdf",
+      "size": 1226941
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Personalities+of+the+Discontent+v+JOP+Final.pdf",
+      "name": "Personalities+of+the+Discontent+v+JOP+Final.pdf",
+      "ext": ".pdf",
+      "size": 381338
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\red补充规则-机器鱼（部位血量规则）V1.4.5.pdf",
+      "name": "red补充规则-机器鱼（部位血量规则）V1.4.5.pdf",
+      "ext": ".pdf",
+      "size": 399651
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Ron_Unz_The_Assassination_of_Charlie_Kirk.pdf",
+      "name": "Ron_Unz_The_Assassination_of_Charlie_Kirk.pdf",
+      "ext": ".pdf",
+      "size": 830865
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Simple_Sabotage_Bilingual_EN-ZH(1).pdf",
+      "name": "Simple_Sabotage_Bilingual_EN-ZH(1).pdf",
+      "ext": ".pdf",
+      "size": 901841
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Sketching from the Imagination Characters (Even Mehl Amundsen) (Z-Library).pdf",
+      "name": "Sketching from the Imagination Characters (Even Mehl Amundsen) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 27434496
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\SRD怪物总览目录.pdf",
+      "name": "SRD怪物总览目录.pdf",
+      "ext": ".pdf",
+      "size": 1574133
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\takagi2006.pdf",
+      "name": "takagi2006.pdf",
+      "ext": ".pdf",
+      "size": 443726
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Tau Sigma 7 惊魂.pdf",
+      "name": "Tau Sigma 7 惊魂.pdf",
+      "ext": ".pdf",
+      "size": 2749066
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Tau Sigma 7 惊魂_1.pdf",
+      "name": "Tau Sigma 7 惊魂_1.pdf",
+      "ext": ".pdf",
+      "size": 2749066
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\tessonnier2011 (1).pdf",
+      "name": "tessonnier2011 (1).pdf",
+      "ext": ".pdf",
+      "size": 2633055
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\tessonnier2011.pdf",
+      "name": "tessonnier2011.pdf",
+      "ext": ".pdf",
+      "size": 2812301
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\The Iran War’s Real Lessons for China _ Foreign Affairs.pdf",
+      "name": "The Iran War’s Real Lessons for China _ Foreign Affairs.pdf",
+      "ext": ".pdf",
+      "size": 2958867
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\The Iran War’s Real Lessons for China _ Foreign Affairs_1.pdf",
+      "name": "The Iran War’s Real Lessons for China _ Foreign Affairs_1.pdf",
+      "ext": ".pdf",
+      "size": 2958867
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\The Omens October Brings.pdf",
+      "name": "The Omens October Brings.pdf",
+      "ext": ".pdf",
+      "size": 194813189
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\trieschnigg2009.pdf",
+      "name": "trieschnigg2009.pdf",
+      "ext": ".pdf",
+      "size": 121352
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\ustr report（翻译）.pdf",
+      "name": "ustr report（翻译）.pdf",
+      "ext": ".pdf",
+      "size": 15261402
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Venusian Opposum - printer friendly.pdf",
+      "name": "Venusian Opposum - printer friendly.pdf",
+      "ext": ".pdf",
+      "size": 3842276
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\Venusian Opposum.pdf",
+      "name": "Venusian Opposum.pdf",
+      "ext": ".pdf",
+      "size": 821474
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\XT-489-守护者-械灵-械灵-结社之民-LV2 (2).pdf",
+      "name": "XT-489-守护者-械灵-械灵-结社之民-LV2 (2).pdf",
+      "ext": ".pdf",
+      "size": 10716029
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【专家】【第三方】费奥里的恐怖工厂.pdf",
+      "name": "【专家】【第三方】费奥里的恐怖工厂.pdf",
+      "ext": ".pdf",
+      "size": 4686839
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【专家】白雪茫茫.pdf",
+      "name": "【专家】白雪茫茫.pdf",
+      "ext": ".pdf",
+      "size": 925533
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【入门】一切为爱Anything For Love (1).pdf",
+      "name": "【入门】一切为爱Anything For Love (1).pdf",
+      "ext": ".pdf",
+      "size": 61450201
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【入门】一切为爱Anything For Love.pdf",
+      "name": "【入门】一切为爱Anything For Love.pdf",
+      "ext": ".pdf",
+      "size": 61450201
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【入门】手中之刃 Knife in Your Hand.pdf",
+      "name": "【入门】手中之刃 Knife in Your Hand.pdf",
+      "ext": ".pdf",
+      "size": 4261398
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【入门】淳朴乡民 Fine Countryfolk.pdf",
+      "name": "【入门】淳朴乡民 Fine Countryfolk.pdf",
+      "ext": ".pdf",
+      "size": 2680204
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【大师】最后一声尖叫WIth My Last Scream.pdf",
+      "name": "【大师】最后一声尖叫WIth My Last Scream.pdf",
+      "ext": ".pdf",
+      "size": 13020426
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【新手】好运相伴，一路顺风Good Luck and Bon Voyage.pdf",
+      "name": "【新手】好运相伴，一路顺风Good Luck and Bon Voyage.pdf",
+      "ext": ".pdf",
+      "size": 5293381
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【新手】杀出个黎明 Dead by Dawn（官中）.pdf",
+      "name": "【新手】杀出个黎明 Dead by Dawn（官中）.pdf",
+      "ext": ".pdf",
+      "size": 9193553
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\【新手】适者生存Survival of the Fittest.pdf",
+      "name": "【新手】适者生存Survival of the Fittest.pdf",
+      "ext": ".pdf",
+      "size": 11532484
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\一捧孢子荚.pdf",
+      "name": "一捧孢子荚.pdf",
+      "ext": ".pdf",
+      "size": 27297671
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\九三阅兵观看指南 (1).pdf",
+      "name": "九三阅兵观看指南 (1).pdf",
+      "ext": ".pdf",
+      "size": 14886547
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\企鹅经典：小黑书（中英双语·共五辑） (荷马  巴尔扎克  尼采  马克思  普希金  歌德  等) (Z-Library).epub",
+      "name": "企鹅经典：小黑书（中英双语·共五辑） (荷马  巴尔扎克  尼采  马克思  普希金  歌德  等) (Z-Library).epub",
+      "ext": ".epub",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\伊坂幸太郎21册合集 (伊坂幸太郎) (Z-Library).mobi",
+      "name": "伊坂幸太郎21册合集 (伊坂幸太郎) (Z-Library).mobi",
+      "ext": ".mobi",
+      "size": 12649789
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\克苏鲁黑暗时代DEMO3.0.pdf",
+      "name": "克苏鲁黑暗时代DEMO3.0.pdf",
+      "ext": ".pdf",
+      "size": 64544616
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library) (1).pdf",
+      "name": "全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 78460526
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library).pdf",
+      "name": "全球顶尖数码艺术大师技法宝典 (（英）3DTOTAL.COM公司编著, (英)3D Totalcom编著 , 赵金慧, 谢金秀 etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 78460526
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\关于red的个人补充  v1.43.pdf",
+      "name": "关于red的个人补充  v1.43.pdf",
+      "ext": ".pdf",
+      "size": 402926
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\化学反应器的流动模型 (韩其勇编著) (Z-Library) (1).pdf",
+      "name": "化学反应器的流动模型 (韩其勇编著) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 1918008
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\化学反应器的流动模型 (韩其勇编著) (Z-Library).pdf",
+      "name": "化学反应器的流动模型 (韩其勇编著) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 1918008
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\化整为零.pdf",
+      "name": "化整为零.pdf",
+      "ext": ".pdf",
+      "size": 6314676
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\化整为零_1.pdf",
+      "name": "化整为零_1.pdf",
+      "ext": ".pdf",
+      "size": 6314676
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\十面往复（压缩）.pdf",
+      "name": "十面往复（压缩）.pdf",
+      "ext": ".pdf",
+      "size": 5465339
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\博弈论 (朱·弗登博格,让·梯若尔著姚洋校黄涛,郭凯,王一鸣等译 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "博弈论 (朱·弗登博格,让·梯若尔著姚洋校黄涛,郭凯,王一鸣等译 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 128663873
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\双重视觉（在新朝鲜刺杀英国佬是否合理） 机翻.pdf",
+      "name": "双重视觉（在新朝鲜刺杀英国佬是否合理） 机翻.pdf",
+      "ext": ".pdf",
+      "size": 1571834
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\发明专利申请说明书CN201811447415.8.pdf",
+      "name": "发明专利申请说明书CN201811447415.8.pdf",
+      "ext": ".pdf",
+      "size": 824032
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\发明专利申请说明书CN201910621994.1.pdf",
+      "name": "发明专利申请说明书CN201910621994.1.pdf",
+      "ext": ".pdf",
+      "size": 818044
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\发明专利申请说明书CN201911185897.9.pdf",
+      "name": "发明专利申请说明书CN201911185897.9.pdf",
+      "ext": ".pdf",
+      "size": 889132
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\哈农钢琴练指法 (Hanon) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "哈农钢琴练指法 (Hanon) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 3191178
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\子鼠之年.pdf",
+      "name": "子鼠之年.pdf",
+      "ext": ".pdf",
+      "size": 5535981
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\孤儿_Orphans_v1.1.pdf",
+      "name": "孤儿_Orphans_v1.1.pdf",
+      "ext": ".pdf",
+      "size": 62740493
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\孤儿_Orphans_v1.1_1.pdf",
+      "name": "孤儿_Orphans_v1.1_1.pdf",
+      "ext": ".pdf",
+      "size": 62740493
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\孤儿_v1.0.pdf",
+      "name": "孤儿_v1.0.pdf",
+      "ext": ".pdf",
+      "size": 62587524
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\宇普西龙 14 号疑云.pdf",
+      "name": "宇普西龙 14 号疑云.pdf",
+      "ext": ".pdf",
+      "size": 4422859
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\宇普西龙 14 号疑云_1.pdf",
+      "name": "宇普西龙 14 号疑云_1.pdf",
+      "ext": ".pdf",
+      "size": 4422859
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\安娜丽涅庭院的永久延误.pdf",
+      "name": "安娜丽涅庭院的永久延误.pdf",
+      "ext": ".pdf",
+      "size": 25159249
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\寻迹油价——30+篇文献综述.pdf",
+      "name": "寻迹油价——30+篇文献综述.pdf",
+      "ext": ".pdf",
+      "size": 1320317
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\小塔之役（密码jialin）.pdf",
+      "name": "小塔之役（密码jialin）.pdf",
+      "ext": ".pdf",
+      "size": 535611
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\布格缪勒钢琴进阶练习曲25首 (（德）布格缪勒（Burgmuller）著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "布格缪勒钢琴进阶练习曲25首 (（德）布格缪勒（Burgmuller）著) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 10804167
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\建築永恆（密码jialin）.pdf",
+      "name": "建築永恆（密码jialin）.pdf",
+      "ext": ".pdf",
+      "size": 1620940
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\彗星蓝调.pdf",
+      "name": "彗星蓝调.pdf",
+      "ext": ".pdf",
+      "size": 10931383
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\戲法師（密码jialin）.pdf",
+      "name": "戲法師（密码jialin）.pdf",
+      "ext": ".pdf",
+      "size": 262570
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\新教材：普通高中教科书历史必修上.pdf",
+      "name": "新教材：普通高中教科书历史必修上.pdf",
+      "ext": ".pdf",
+      "size": 20846353
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\星际迷航 (（美）海因莱因（Heinlein，R.A.）著；张筱膺，丁亚雷译 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "星际迷航 (（美）海因莱因（Heinlein，R.A.）著；张筱膺，丁亚雷译 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 14156008
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\星际迷航 4 (（美）迈克·约翰逊著；（美）史蒂夫·莫纳尔等绘；杨芳姝译, 约翰逊 (Johnson etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "星际迷航 4 (（美）迈克·约翰逊著；（美）史蒂夫·莫纳尔等绘；杨芳姝译, 约翰逊 (Johnson etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 78482124
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\母舰1E - 箭在弦上.pdf",
+      "name": "母舰1E - 箭在弦上.pdf",
+      "ext": ".pdf",
+      "size": 14088657
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\母舰1E - 箭在弦上_1.pdf",
+      "name": "母舰1E - 箭在弦上_1.pdf",
+      "ext": ".pdf",
+      "size": 14088657
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\母舰1E - 箭在弦上v1.0.pdf",
+      "name": "母舰1E - 箭在弦上v1.0.pdf",
+      "ext": ".pdf",
+      "size": 1954358
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\气固两相流动与数值模拟 (袁竹林，朱立平，耿凡等编著, Zhulin Yuan) (Z-Library).pdf",
+      "name": "气固两相流动与数值模拟 (袁竹林，朱立平，耿凡等编著, Zhulin Yuan) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 105943248
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\水平突变管内流动形态的数值模拟.pdf (1).pdf",
+      "name": "水平突变管内流动形态的数值模拟.pdf (1).pdf",
+      "ext": ".pdf",
+      "size": 995929
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\水平突变管内流动形态的数值模拟.pdf.pdf",
+      "name": "水平突变管内流动形态的数值模拟.pdf.pdf",
+      "ext": ".pdf",
+      "size": 995929
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\求救 The Plea.pdf",
+      "name": "求救 The Plea.pdf",
+      "ext": ".pdf",
+      "size": 1932279
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\浩劫残阳世界地图 Dark Sun World Map.pdf",
+      "name": "浩劫残阳世界地图 Dark Sun World Map.pdf",
+      "ext": ".pdf",
+      "size": 5594912
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\漫漫长路.pdf",
+      "name": "漫漫长路.pdf",
+      "ext": ".pdf",
+      "size": 3232115
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\漫漫长路_1.pdf",
+      "name": "漫漫长路_1.pdf",
+      "ext": ".pdf",
+      "size": 3232115
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\百变王牌[七] ：亡者之手 (【美】乔治·R.R.马丁,加德纳·多佐伊) (z-library.sk, 1lib.sk, z-lib.sk).mobi",
+      "name": "百变王牌[七] ：亡者之手 (【美】乔治·R.R.马丁,加德纳·多佐伊) (z-library.sk, 1lib.sk, z-lib.sk).mobi",
+      "ext": ".mobi",
+      "size": 912388
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\秀夫的世界（优化）.pdf",
+      "name": "秀夫的世界（优化）.pdf",
+      "ext": ".pdf",
+      "size": 1974701
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\秀夫的世界（优化）_1.pdf",
+      "name": "秀夫的世界（优化）_1.pdf",
+      "ext": ".pdf",
+      "size": 1974701
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\纠察线探戈[0401].pdf",
+      "name": "纠察线探戈[0401].pdf",
+      "ext": ".pdf",
+      "size": 4986340
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\纯艺术：恐怖电影 释放人类的原始情感冲动：欲望与恐惧 (汪影编著, 汪影著, 汪影) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "纯艺术：恐怖电影 释放人类的原始情感冲动：欲望与恐惧 (汪影编著, 汪影著, 汪影) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 50187813
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\草木皆兵.pdf",
+      "name": "草木皆兵.pdf",
+      "ext": ".pdf",
+      "size": 2128656
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\落水狗 v1.2.pdf",
+      "name": "落水狗 v1.2.pdf",
+      "ext": ".pdf",
+      "size": 1052695
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\落水狗 v1.4.pdf",
+      "name": "落水狗 v1.4.pdf",
+      "ext": ".pdf",
+      "size": 1111449
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\虎胆龙威·强光空间站.pdf",
+      "name": "虎胆龙威·强光空间站.pdf",
+      "ext": ".pdf",
+      "size": 32072224
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\虎胆龙威·强光空间站_1.pdf",
+      "name": "虎胆龙威·强光空间站_1.pdf",
+      "ext": ".pdf",
+      "size": 32072224
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\蛰于肤下.pdf",
+      "name": "蛰于肤下.pdf",
+      "ext": ".pdf",
+      "size": 18519595
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\身体.pdf",
+      "name": "身体.pdf",
+      "ext": ".pdf",
+      "size": 517159
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\重启：夜之城 12.19.pdf",
+      "name": "重启：夜之城 12.19.pdf",
+      "ext": ".pdf",
+      "size": 21296948
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\阈限恐怖调查员角色卡 (1).pdf",
+      "name": "阈限恐怖调查员角色卡 (1).pdf",
+      "ext": ".pdf",
+      "size": 210053
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\阈限恐怖调查员角色卡.pdf",
+      "name": "阈限恐怖调查员角色卡.pdf",
+      "ext": ".pdf",
+      "size": 210053
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\其他\\露法特.pdf",
+      "name": "露法特.pdf",
+      "ext": ".pdf",
+      "size": 1094296
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\23560-Article Text-46626-1-10-20240818.pdf",
+      "name": "23560-Article Text-46626-1-10-20240818.pdf",
+      "ext": ".pdf",
+      "size": 1266294
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\56R.JAP_Review (1).pdf",
+      "name": "56R.JAP_Review (1).pdf",
+      "ext": ".pdf",
+      "size": 6430605
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\56R.JAP_Review.pdf",
+      "name": "56R.JAP_Review.pdf",
+      "ext": ".pdf",
+      "size": 6430606
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\BLANCO-AGUILERA et al_Revised Manuscript (1).pdf",
+      "name": "BLANCO-AGUILERA et al_Revised Manuscript (1).pdf",
+      "ext": ".pdf",
+      "size": 2702462
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\BLANCO-AGUILERA et al_Revised Manuscript (1)_1.pdf",
+      "name": "BLANCO-AGUILERA et al_Revised Manuscript (1)_1.pdf",
+      "ext": ".pdf",
+      "size": 2702462
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\BLANCO-AGUILERA et al_Revised Manuscript.pdf",
+      "name": "BLANCO-AGUILERA et al_Revised Manuscript.pdf",
+      "ext": ".pdf",
+      "size": 2702462
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\BLANCO-AGUILERA et al_Revised Manuscript_1.pdf",
+      "name": "BLANCO-AGUILERA et al_Revised Manuscript_1.pdf",
+      "ext": ".pdf",
+      "size": 2702462
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\Characterization_of_dynamic_gas_solid_di.pdf",
+      "name": "Characterization_of_dynamic_gas_solid_di.pdf",
+      "ext": ".pdf",
+      "size": 505057
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode.pdf",
+      "name": "Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode.pdf",
+      "ext": ".pdf",
+      "size": 742575
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\霍尔木兹海峡：西特里尼实地考察——西特里尼研究.pdf",
+      "name": "霍尔木兹海峡：西特里尼实地考察——西特里尼研究.pdf",
+      "ext": ".pdf",
+      "size": 19557634
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\学术论文\\青科大研字〔2023〕01 号-青岛科技大学专业学位硕士研究生专业实践管理办法（试行）.pdf",
+      "name": "青科大研字〔2023〕01 号-青岛科技大学专业学位硕士研究生专业实践管理办法（试行）.pdf",
+      "ext": ".pdf",
+      "size": 354185
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\09476_魔域传奇_当黑玫瑰盛开的时候.pdf",
+      "name": "09476_魔域传奇_当黑玫瑰盛开的时候.pdf",
+      "ext": ".pdf",
+      "size": 7906216
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\斯蒂芬·金的王牌惊悚套装（《肖申克的救赎》《闪灵》等共17本超值套装，美国惊悚小说永恒的王者，全球累计销量超过3.5亿册） (斯蒂芬·金) (Z-Library).mobi",
+      "name": "斯蒂芬·金的王牌惊悚套装（《肖申克的救赎》《闪灵》等共17本超值套装，美国惊悚小说永恒的王者，全球累计销量超过3.5亿册） (斯蒂芬·金) (Z-Library).mobi",
+      "ext": ".mobi",
+      "size": 21291499
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\特別短篇.pdf",
+      "name": "特別短篇.pdf",
+      "ext": ".pdf",
+      "size": 9496383
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library) (1).pdf",
+      "name": "科幻速写 全球50位概念艺术家的私房创作手稿 (（英）3DTotal.com公司编著) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 168352968
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\被遗忘的国度-变迁三部曲 (R·A·萨尔瓦多) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "被遗忘的国度-变迁三部曲 (R·A·萨尔瓦多) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 11557220
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\小说\\文学\\被遗忘的国度-变迁三部曲 (R·A·萨尔瓦多) (z-library.sk, 1lib.sk, z.pdf",
+      "name": "被遗忘的国度-变迁三部曲 (R·A·萨尔瓦多) (z-library.sk, 1lib.sk, z.pdf",
+      "ext": ".pdf",
+      "size": 11557220
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\CFD_based_analysis_of_the_wall_effect_on.pdf",
+      "name": "CFD_based_analysis_of_the_wall_effect_on.pdf",
+      "ext": ".pdf",
+      "size": 602779
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\CFD_based_analysis_of_the_wall_effect_on_1.pdf",
+      "name": "CFD_based_analysis_of_the_wall_effect_on_1.pdf",
+      "ext": ".pdf",
+      "size": 602779
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Interpolation4.pdf",
+      "name": "Interpolation4.pdf",
+      "ext": ".pdf",
+      "size": 193950
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\James-Munkres-Topology-Prentice-Hall_-Inc-_2000_.pdf",
+      "name": "James-Munkres-Topology-Prentice-Hall_-Inc-_2000_.pdf",
+      "ext": ".pdf",
+      "size": 196886733
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Janich-Topology-_-Armstrong-Basic-Topology.pdf",
+      "name": "Janich-Topology-_-Armstrong-Basic-Topology.pdf",
+      "ext": ".pdf",
+      "size": 128204535
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Janich-Topology-_-Armstrong-Basic-Topology_1.pdf",
+      "name": "Janich-Topology-_-Armstrong-Basic-Topology_1.pdf",
+      "ext": ".pdf",
+      "size": 128204535
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Linear Algebra Done Right (Sheldon Axler) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "name": "Linear Algebra Done Right (Sheldon Axler) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "ext": ".pdf",
+      "size": 1177700
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\math2.pdf",
+      "name": "math2.pdf",
+      "ext": ".pdf",
+      "size": 1031305
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Milnor J. - Differential topology-Lectures in Princeton (1958).pdf",
+      "name": "Milnor J. - Differential topology-Lectures in Princeton (1958).pdf",
+      "ext": ".pdf",
+      "size": 994936
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Nathan-Jacobson-Basic-Algebra-I.-Bk.-1-W-H-Freeman-_-Co-_Sd_-_1985_.pdf",
+      "name": "Nathan-Jacobson-Basic-Algebra-I.-Bk.-1-W-H-Freeman-_-Co-_Sd_-_1985_.pdf",
+      "ext": ".pdf",
+      "size": 91832843
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Nathan-Jacobson-Basic-Algebra-II_-Second-Edition-Dover-Publications-_2009_.pdf",
+      "name": "Nathan-Jacobson-Basic-Algebra-II_-Second-Edition-Dover-Publications-_2009_.pdf",
+      "ext": ".pdf",
+      "size": 335602285
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\of-pure-mathematics-kessinger-publishing.pdf.pdf",
+      "name": "of-pure-mathematics-kessinger-publishing.pdf.pdf",
+      "ext": ".pdf",
+      "size": 80584283
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\ples-of-mathematical-analysis-mcgraw-hill--281-29-1.pdf",
+      "name": "ples-of-mathematical-analysis-mcgraw-hill--281-29-1.pdf",
+      "ext": ".pdf",
+      "size": 15602863
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\ples-of-mathematical-analysis-mcgraw-hill--281-29.pdf",
+      "name": "ples-of-mathematical-analysis-mcgraw-hill--281-29.pdf",
+      "ext": ".pdf",
+      "size": 13549818
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Rudin W. - Real and complex analysis-MGH (1986).pdf",
+      "name": "Rudin W. - Real and complex analysis-MGH (1986).pdf",
+      "ext": ".pdf",
+      "size": 27000476
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\Undergraduate-Texts-in-Mathematics_-K.-Jänich_-S.-Levy-Topology-Springer-_1994_.pdf",
+      "name": "Undergraduate-Texts-in-Mathematics_-K.-Jänich_-S.-Levy-Topology-Springer-_1994_.pdf",
+      "ext": ".pdf",
+      "size": 32280664
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\信息论基础 (Thomas M. Cover, Joy A. Thomas) (Z-Library) (1).pdf",
+      "name": "信息论基础 (Thomas M. Cover, Joy A. Thomas) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\信息论基础 (Thomas M. Cover, Joy A. Thomas) (Z-Library) (1)_1.pdf",
+      "name": "信息论基础 (Thomas M. Cover, Joy A. Thomas) (Z-Library) (1)_1.pdf",
+      "ext": ".pdf",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\实变函数与泛函分析基础（第四版）学习指导与习题解答 (胡善文) (Z-Library).pdf",
+      "name": "实变函数与泛函分析基础（第四版）学习指导与习题解答 (胡善文) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 28577426
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\控制论 信息论 系统科学与哲学 (王雨田) (Z-Library).pdf",
+      "name": "控制论 信息论 系统科学与哲学 (王雨田) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 13486142
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\数学分析原理 (Walter Rudin) (Z-Library).pdf",
+      "name": "数学分析原理 (Walter Rudin) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\数学分析原理 (Walter Rudin) (Z-Library)_1.pdf",
+      "name": "数学分析原理 (Walter Rudin) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\数学分析原理 (Walter Rudin) (Z-Library)_2.pdf",
+      "name": "数学分析原理 (Walter Rudin) (Z-Library)_2.pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\数学分析原理 (卢丁 (作者), 赵慈庚 (译者)) (Z-Library).pdf",
+      "name": "数学分析原理 (卢丁 (作者), 赵慈庚 (译者)) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\数学\\数学分析原理 (卢丁 (作者), 赵慈庚 (译者)) (Z-Library)_1.pdf",
+      "name": "数学分析原理 (卢丁 (作者), 赵慈庚 (译者)) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 19410194
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\2007_AE_CFD_ABL_simulation_Preprint.pdf",
+      "name": "2007_AE_CFD_ABL_simulation_Preprint.pdf",
+      "ext": ".pdf",
+      "size": 326916
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\2007_AE_CFD_ABL_simulation_Preprint_1.pdf",
+      "name": "2007_AE_CFD_ABL_simulation_Preprint_1.pdf",
+      "ext": ".pdf",
+      "size": 326916
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\ANSYS Fluent 实例详解 (胡坤) (Z-Library).pdf",
+      "name": "ANSYS Fluent 实例详解 (胡坤) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 64570385
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\ANSYS Fluent 实例详解 (胡坤) (Z-Library)_1.pdf",
+      "name": "ANSYS Fluent 实例详解 (胡坤) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 64570385
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\ANSYS WORKBENCH设计、仿真与优化 (李兵) (Z-Library).pdf",
+      "name": "ANSYS WORKBENCH设计、仿真与优化 (李兵) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 13722925
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\ANSYS WORKBENCH设计、仿真与优化 (李兵) (Z-Library)_1.pdf",
+      "name": "ANSYS WORKBENCH设计、仿真与优化 (李兵) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 13722925
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_carbon_nanotubes_by.pdf",
+      "name": "Characterization_of_carbon_nanotubes_by.pdf",
+      "ext": ".pdf",
+      "size": 1682702
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_carbon_nanotubes_by_1.pdf",
+      "name": "Characterization_of_carbon_nanotubes_by_1.pdf",
+      "ext": ".pdf",
+      "size": 1682702
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_carbon_nanotubes_by_2.pdf",
+      "name": "Characterization_of_carbon_nanotubes_by_2.pdf",
+      "ext": ".pdf",
+      "size": 1682702
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_carbon_nanotubes_by_3.pdf",
+      "name": "Characterization_of_carbon_nanotubes_by_3.pdf",
+      "ext": ".pdf",
+      "size": 1682702
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_dynamic_gas_solid_di.pdf",
+      "name": "Characterization_of_dynamic_gas_solid_di.pdf",
+      "ext": ".pdf",
+      "size": 505057
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Characterization_of_dynamic_gas_solid_di_1.pdf",
+      "name": "Characterization_of_dynamic_gas_solid_di_1.pdf",
+      "ext": ".pdf",
+      "size": 505057
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode.pdf",
+      "name": "Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode.pdf",
+      "ext": ".pdf",
+      "size": 742575
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode_1.pdf",
+      "name": "Determination-of-SWCNT-diameters-from-the-Raman-response-of-the-radial-breathing-mode_1.pdf",
+      "ext": ".pdf",
+      "size": 742575
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\FLUENT 流体工程仿真计算实例与应用 (韩占忠，王敬，兰小平编, Zhanzhong Han, Jing Wang etc.) (Z-Library).pdf",
+      "name": "FLUENT 流体工程仿真计算实例与应用 (韩占忠，王敬，兰小平编, Zhanzhong Han, Jing Wang etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 102940501
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\FLUENT 流体工程仿真计算实例与应用 (韩占忠，王敬，兰小平编, Zhanzhong Han, Jing Wang etc.) (Z-Library)_1.pdf",
+      "name": "FLUENT 流体工程仿真计算实例与应用 (韩占忠，王敬，兰小平编, Zhanzhong Han, Jing Wang etc.) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 102940501
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Fluent高级应用与实例分析 (江帆，黄鹏编著, 江帆, 黄鹏编著, 江帆, 黄鹏) (Z-Library).pdf",
+      "name": "Fluent高级应用与实例分析 (江帆，黄鹏编著, 江帆, 黄鹏编著, 江帆, 黄鹏) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 100578042
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Fluent高级应用与实例分析 (江帆，黄鹏编著, 江帆, 黄鹏编著, 江帆, 黄鹏) (Z-Library)_1.pdf",
+      "name": "Fluent高级应用与实例分析 (江帆，黄鹏编著, 江帆, 黄鹏编著, 江帆, 黄鹏) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 100578042
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes.pdf",
+      "name": "J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes.pdf",
+      "ext": ".pdf",
+      "size": 390742
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes_1.pdf",
+      "name": "J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes_1.pdf",
+      "ext": ".pdf",
+      "size": 390742
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes_2.pdf",
+      "name": "J Raman Spectroscopy - 2007 - Graupner - Raman spectroscopy of covalently functionalized single‐wall carbon nanotubes_2.pdf",
+      "ext": ".pdf",
+      "size": 390742
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\Nucleation and Growth of Metals. From Thin Films to Nanoparticles (Paul-Henri Haumesser) (Z-Library).pdf",
+      "name": "Nucleation and Growth of Metals. From Thin Films to Nanoparticles (Paul-Henri Haumesser) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 19204780
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\tsuji-et-al-2021-role-of-hydrogen-in-catalyst-activation-for-plasma-based-synthesis-of-carbon-nanotubes.pdf",
+      "name": "tsuji-et-al-2021-role-of-hydrogen-in-catalyst-activation-for-plasma-based-synthesis-of-carbon-nanotubes.pdf",
+      "ext": ".pdf",
+      "size": 2856623
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\传递现象 (（美）R.B.博德（R.Byron Bird）等著；戴干策等译（华东理工大学） etc.) (Z-Library).pdf",
+      "name": "传递现象 (（美）R.B.博德（R.Byron Bird）等著；戴干策等译（华东理工大学） etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 76670199
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\传递现象 (（美）R.B.博德（R.Byron Bird）等著；戴干策等译（华东理工大学） etc.) (Z-Library)_1.pdf",
+      "name": "传递现象 (（美）R.B.博德（R.Byron Bird）等著；戴干策等译（华东理工大学） etc.) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 76670199
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\我所理解的流体力学 (王洪伟) (Z-Library).pdf",
+      "name": "我所理解的流体力学 (王洪伟) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 63716573
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\我所理解的流体力学 (王洪伟) (Z-Library)_1.pdf",
+      "name": "我所理解的流体力学 (王洪伟) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 63716573
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\控制论：或关于在动物和机器中控制和通信的科学 ([美]维纳) (Z-Library).pdf",
+      "name": "控制论：或关于在动物和机器中控制和通信的科学 ([美]维纳) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\气固两相流动与数值模拟 (袁竹林，朱立平，耿凡等编著, Zhulin Yuan) (Z-Library).pdf",
+      "name": "气固两相流动与数值模拟 (袁竹林，朱立平，耿凡等编著, Zhulin Yuan) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 105943248
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\计算流体力学网格生成技术 (张来平著, 张来平[等]著, 张来平) (Z-Library).pdf",
+      "name": "计算流体力学网格生成技术 (张来平著, 张来平[等]著, 张来平) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 60096719
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\钱学森力学手稿 1 (钱学森著, 钱学森, (1911-2009), Qian Xuesen) (Z-Library).pdf",
+      "name": "钱学森力学手稿 1 (钱学森著, 钱学森, (1911-2009), Qian Xuesen) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 100262580
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library) (1).pdf",
+      "name": "非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 39041558
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library).pdf",
+      "name": "非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 39041558
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library)_1.pdf",
+      "name": "非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 39041558
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\物理\\工程\\非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library)_2.pdf",
+      "name": "非线性动力学与混沌 (史蒂芬 H.斯托加茨) (Z-Library)_2.pdf",
+      "ext": ".pdf",
+      "size": 39041558
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\A类勘误.pdf",
+      "name": "A类勘误.pdf",
+      "ext": ".pdf",
+      "size": 50141
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C4T1.pdf",
+      "name": "C4T1.pdf",
+      "ext": ".pdf",
+      "size": 281131
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C6.pdf",
+      "name": "C6.pdf",
+      "ext": ".pdf",
+      "size": 21967415
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C7.pdf",
+      "name": "C7.pdf",
+      "ext": ".pdf",
+      "size": 21112468
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9 Answers.pdf",
+      "name": "C9 Answers.pdf",
+      "ext": ".pdf",
+      "size": 12600455
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9G.pdf",
+      "name": "C9G.pdf",
+      "ext": ".pdf",
+      "size": 968292
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9T1.pdf",
+      "name": "C9T1.pdf",
+      "ext": ".pdf",
+      "size": 1662797
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9T2.pdf",
+      "name": "C9T2.pdf",
+      "ext": ".pdf",
+      "size": 1701649
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9T3.pdf",
+      "name": "C9T3.pdf",
+      "ext": ".pdf",
+      "size": 1598773
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\C9T4.pdf",
+      "name": "C9T4.pdf",
+      "ext": ".pdf",
+      "size": 1769815
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\Cambridge IELTS 16 - Academic (Cambridge ESOL) (Z-Library).pdf",
+      "name": "Cambridge IELTS 16 - Academic (Cambridge ESOL) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 40992219
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\The Official Cambridge Guide to IELTS - For Academic and General Training (Pauline Cullen, Amanda French, Vanessa Jakeman) (Z-Library).pdf",
+      "name": "The Official Cambridge Guide to IELTS - For Academic and General Training (Pauline Cullen, Amanda French, Vanessa Jakeman) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 66066557
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\Webster’s New World Essential Vocabulary for SAT and GRE (David Alan Herzog) (Z-Library).pdf",
+      "name": "Webster’s New World Essential Vocabulary for SAT and GRE (David Alan Herzog) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 1677659
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\企鹅口袋书系列·伟大的思想系列（中英双语版）（全6辑·共48册）Chinese + English Version (Penguin Great Ideas Series Box Set 48 Books) (马可·波罗,泰戈尔,米歇尔·... (Z-Library).epub",
+      "name": "企鹅口袋书系列·伟大的思想系列（中英双语版）（全6辑·共48册）Chinese + English Version (Penguin Great Ideas Series Box Set 48 Books) (马可·波罗,泰戈尔,米歇尔·... (Z-Library).epub",
+      "ext": ".epub",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\写作这回事：创作生涯回忆录（畅销作家斯蒂芬·金的小说课） (经典写作课) (斯蒂芬·金) (Z-Library).mobi",
+      "name": "写作这回事：创作生涯回忆录（畅销作家斯蒂芬·金的小说课） (经典写作课) (斯蒂芬·金) (Z-Library).mobi",
+      "ext": ".mobi",
+      "size": 523810
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\剑12.pdf",
+      "name": "剑12.pdf",
+      "ext": ".pdf",
+      "size": 41536988
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\剑桥雅思10.pdf",
+      "name": "剑桥雅思10.pdf",
+      "ext": ".pdf",
+      "size": 93183663
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\剑桥雅思真题14 音频 喜马拉雅上面有.pdf",
+      "name": "剑桥雅思真题14 音频 喜马拉雅上面有.pdf",
+      "ext": ".pdf",
+      "size": 69343994
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library) (1).pdf",
+      "name": "学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 22552749
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library).pdf",
+      "name": "学术英语写作教程 (李宏德, 赵鸿雁, 雷秀云) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 22552749
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\当代大学德语 学生用书 一 (梁敏，（德）聂黎曦（MichaelNerlich）主编) (Z-Library).pdf",
+      "name": "当代大学德语 学生用书 一 (梁敏，（德）聂黎曦（MichaelNerlich）主编) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 39104626
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\德福作文高分突破 (德福作文高分突破) (Z-Library) (1).pdf",
+      "name": "德福作文高分突破 (德福作文高分突破) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 20598713
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\德福作文高分突破 (德福作文高分突破) (Z-Library).pdf",
+      "name": "德福作文高分突破 (德福作文高分突破) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 20598713
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\德福考试全真试题 (（德）Gabriele Kniffka，（德）Barbel Gutzat编著 etc.) (Z-Library).pdf",
+      "name": "德福考试全真试题 (（德）Gabriele Kniffka，（德）Barbel Gutzat编著 etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 66712410
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library) (1).pdf",
+      "name": "德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library) (1).pdf",
+      "ext": ".pdf",
+      "size": 141545066
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\英语\\外语\\德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library).pdf",
+      "name": "德语论文写作 (孔德明，（德）宾德，张辛仪著, 孔德明, Kristina Binder, 张辛仪编著 etc.) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 141545066
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\计算机\\(Texts and Monographs in Computer Science) Anil Nerode, Richard A. Shore - Logic for Applications-Springer (1993).pdf",
+      "name": "(Texts and Monographs in Computer Science) Anil Nerode, Richard A. Shore - Logic for Applications-Springer (1993).pdf",
+      "ext": ".pdf",
+      "size": 10770245
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\计算机\\(Texts and Monographs in Computer Science) Anil Nerode, Richard A. Shore - Logic for Applications-Springer (1993)_1.pdf",
+      "name": "(Texts and Monographs in Computer Science) Anil Nerode, Richard A. Shore - Logic for Applications-Springer (1993)_1.pdf",
+      "ext": ".pdf",
+      "size": 10770245
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\计算机\\GitHub入门与实践 (大塚弘记) (Z-Library).pdf",
+      "name": "GitHub入门与实践 (大塚弘记) (Z-Library).pdf",
+      "ext": ".pdf",
+      "size": 98
+    },
+    {
+      "path": "<DRIVE>\\看书\\整理后\\计算机\\GitHub入门与实践 (大塚弘记) (Z-Library)_1.pdf",
+      "name": "GitHub入门与实践 (大塚弘记) (Z-Library)_1.pdf",
+      "ext": ".pdf",
+      "size": 98
+    }
+  ]
+}

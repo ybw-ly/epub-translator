@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>译书 · 目录制作</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">
+      <div class="logo">目</div>
+      <span class="brand-name">译书 · 目录制作</span>
+    </div>
+    <span class="dim tagline">给没有原始目录的书，用本地 AI 抓取标题生成导航目录</span>
+    <span class="spacer"></span>
+    <button id="btn-import" class="btn small">＋ 导入</button>
+    <button id="btn-settings" class="btn small" title="目录生成引擎设置">⚙ 设置</button>
+    <select id="project-select" title="选择项目">
+      <option value="">选择项目…</option>
+    </select>
+  </header>
+
+  <!-- 设置弹窗 -->
+  <div class="drawer-backdrop" id="settings-backdrop" hidden>
+    <div class="drawer small">
+      <div class="drawer-head">
+        <span>目录生成设置</span>
+        <button class="close" data-close="settings">✕</button>
+      </div>
+      <div class="settings-body">
+        <div class="field">
+          <label>生成引擎</label>
+          <div class="radio-row">
+            <label><input type="radio" name="nav-provider" value="deepseek"/> DeepSeek API（快，推荐）</label>
+            <label><input type="radio" name="nav-provider" value="ollama"/> Ollama 本地（免费，慢）</label>
+          </div>
+        </div>
+        <div class="field">
+          <label>每批候选数 <span class="dim">（API 建议 100，本地建议 40）</span></label>
+          <select id="nav-batch">
+            <option value="40">40</option>
+            <option value="60">60</option>
+            <option value="100">100</option>
+            <option value="200">200</option>
+          </select>
+        </div>
+        <div class="field" id="fld-deepseek">
+          <label>DeepSeek API Key <span class="dim" id="key-source"></span></label>
+          <div class="row">
+            <input type="password" id="set-api-key" placeholder="sk-…（留空保留现有）"/>
+            <button id="btn-test-key" class="btn small">测试</button>
+          </div>
+          <label>模型</label>
+          <input id="set-model" placeholder="deepseek-chat"/>
+        </div>
+        <div class="field" id="fld-ollama" hidden>
+          <label>Ollama 地址 / 模型</label>
+          <div class="row">
+            <input id="set-ollama-url" placeholder="http://127.0.0.1:11434"/>
+            <input id="set-ollama-model" placeholder="qwen3-vl:8b"/>
+            <button id="btn-test-ollama" class="btn small">测试</button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="dim" id="settings-msg"></span>
+        </div>
+      </div>
+      <div class="import-actions">
+        <span class="spacer"></span>
+        <button id="btn-settings-save" class="btn primary">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 导入抽屉 -->
+  <div class="drawer-backdrop" id="import-backdrop" hidden>
+    <div class="drawer">
+      <div class="drawer-head">
+        <span>导入电子书</span>
+        <button class="close" data-close="import">✕</button>
+      </div>
+      <div class="import-ways">
+        <label><input type="radio" name="way" value="library" checked/> 从书库选择</label>
+        <label><input type="radio" name="way" value="upload"/> 上传文件</label>
+      </div>
+      <div id="way-library">
+        <div class="import-search">
+          <input id="lib-search" placeholder="搜索书名（epub/pdf/azw3/mobi）…"/>
+          <button id="btn-lib-refresh" class="btn small" title="重新扫描书库（新增/移动书籍后点这里）">↻ 重新扫描</button>
+        </div>
+        <div class="dim lib-dirs" id="lib-dirs"></div>
+        <div id="lib-list" class="lib-list"></div>
+      </div>
+      <div id="way-upload" hidden>
+        <input type="file" id="file-input" accept=".epub,.pdf,.azw3,.mobi"/>
+      </div>
+      <div class="import-actions">
+        <span class="dim" id="import-msg"></span>
+        <span class="spacer"></span>
+        <button id="btn-import-confirm" class="btn primary">开始导入</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="page">
+    <aside class="nav-panel">
+      <div class="panel-head">
+        <span>目录导航 <span id="src-badge" class="badge" hidden></span></span>
+        <span>
+          <button id="btn-ai" class="btn small primary" title="用本地 AI 抓取标题生成目录">AI 生成</button>
+        </span>
+      </div>
+      <div class="ai-status" id="ai-status" hidden></div>
+      <div id="nav-list" class="nav-list"></div>
+    </aside>
+    <section class="detail-panel">
+      <div class="detail-head">
+        <span id="detail-title" class="dim">选择项目，点左侧目录条目查看定位内容</span>
+        <span class="spacer"></span>
+        <button id="btn-export" class="btn small" hidden title="下载当前目录（JSON）">导出目录</button>
+      </div>
+      <div id="detail-blocks" class="detail-blocks"></div>
+    </section>
+  </main>
+
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

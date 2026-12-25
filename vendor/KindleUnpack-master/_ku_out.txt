@@ -1,0 +1,388 @@
+KindleUnpack is using the built-in python imghdr module
+KindleUnpack v0.83
+   Based on initial mobipocket version Copyright © 2009 Charles M. Hannum <<EMAIL>>
+   Extensive Extensions and Improvements Copyright © 2009-2020 
+       by:  P. Durrant, K. Hendricks, S. Siebert, fandrieu, DiapDealer, nickredding, tkeo.
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, version 3.
+Unpacking Book...
+Palm DB type: BOOKMOBI, 1158 sections.
+Warning: Bad key, size, value combination detected in EXTH  406 16 0000000000000000
+Unpacking a KF8 book...
+Processing K8 section of book...
+Mobi Version: 8
+Codec: utf-8
+Title: 飓光志（卷三）渡誓
+EXTH Title: 飓光志（卷三）渡誓
+Huffdic compression
+Unpacking images, resources, fonts, etc
+Extracting image: image00791.jpeg from section 791
+Extracting image: image00792.jpeg from section 792
+Extracting image: image00793.jpeg from section 793
+Extracting image: image00794.jpeg from section 794
+Extracting image: image00795.jpeg from section 795
+Extracting image: image00796.jpeg from section 796
+Extracting image: image00797.jpeg from section 797
+Extracting image: image00798.jpeg from section 798
+Extracting image: image00799.jpeg from section 799
+Extracting image: image00800.jpeg from section 800
+Extracting image: image00801.jpeg from section 801
+Extracting image: image00802.jpeg from section 802
+Extracting image: image00803.jpeg from section 803
+Extracting image: image00804.jpeg from section 804
+Extracting image: image00805.jpeg from section 805
+Extracting image: image00806.jpeg from section 806
+Extracting image: image00807.jpeg from section 807
+Extracting image: image00808.jpeg from section 808
+Extracting image: image00809.jpeg from section 809
+Extracting image: image00810.jpeg from section 810
+Extracting image: image00811.jpeg from section 811
+Extracting image: image00812.jpeg from section 812
+Extracting image: image00813.jpeg from section 813
+Extracting image: image00814.jpeg from section 814
+Extracting image: image00815.jpeg from section 815
+Extracting image: image00816.jpeg from section 816
+Extracting image: image00817.jpeg from section 817
+Extracting image: image00818.jpeg from section 818
+Extracting image: image00819.jpeg from section 819
+Extracting image: image00820.jpeg from section 820
+Extracting image: image00821.jpeg from section 821
+Extracting image: image00822.jpeg from section 822
+Extracting image: image00823.jpeg from section 823
+Extracting image: image00824.jpeg from section 824
+Extracting image: image00825.jpeg from section 825
+Extracting image: image00826.jpeg from section 826
+Extracting image: image00827.jpeg from section 827
+Extracting image: image00828.jpeg from section 828
+Extracting image: image00829.jpeg from section 829
+Extracting image: image00830.jpeg from section 830
+Extracting image: image00831.jpeg from section 831
+Extracting image: image00832.jpeg from section 832
+Extracting image: image00833.jpeg from section 833
+Extracting image: image00834.jpeg from section 834
+Extracting image: image00835.jpeg from section 835
+Extracting image: image00836.jpeg from section 836
+Extracting image: image00837.jpeg from section 837
+Extracting image: image00838.jpeg from section 838
+Extracting image: image00839.jpeg from section 839
+Extracting image: image00840.jpeg from section 840
+Extracting image: image00841.jpeg from section 841
+Extracting image: image00842.jpeg from section 842
+Extracting image: image00843.jpeg from section 843
+Extracting image: image00844.jpeg from section 844
+Extracting image: image00845.jpeg from section 845
+Extracting image: image00846.jpeg from section 846
+Extracting image: image00847.jpeg from section 847
+Extracting image: image00848.jpeg from section 848
+Extracting image: image00849.jpeg from section 849
+Extracting image: image00850.jpeg from section 850
+Extracting image: image00851.jpeg from section 851
+Extracting image: image00852.jpeg from section 852
+Extracting image: image00853.jpeg from section 853
+Extracting image: image00854.jpeg from section 854
+Extracting image: image00855.jpeg from section 855
+Extracting image: image00856.jpeg from section 856
+Extracting image: image00857.jpeg from section 857
+Extracting image: image00858.jpeg from section 858
+Extracting image: image00859.jpeg from section 859
+Extracting image: image00860.jpeg from section 860
+Extracting image: image00861.jpeg from section 861
+Extracting image: image00862.jpeg from section 862
+Extracting image: image00863.jpeg from section 863
+Extracting image: image00864.jpeg from section 864
+Extracting image: image00865.jpeg from section 865
+Extracting image: image00866.jpeg from section 866
+Extracting image: image00867.jpeg from section 867
+Extracting image: image00868.jpeg from section 868
+Extracting image: image00869.jpeg from section 869
+Extracting image: image00870.jpeg from section 870
+Extracting image: image00871.jpeg from section 871
+Extracting image: image00872.jpeg from section 872
+Extracting image: image00873.jpeg from section 873
+Extracting image: image00874.jpeg from section 874
+Extracting image: image00875.jpeg from section 875
+Extracting image: image00876.jpeg from section 876
+Extracting image: image00877.jpeg from section 877
+Extracting image: image00878.jpeg from section 878
+Extracting image: image00879.jpeg from section 879
+Extracting image: image00880.jpeg from section 880
+Extracting image: image00881.jpeg from section 881
+Extracting image: image00882.jpeg from section 882
+Extracting image: image00883.jpeg from section 883
+Extracting image: image00884.jpeg from section 884
+Extracting image: image00885.jpeg from section 885
+Extracting image: image00886.jpeg from section 886
+Extracting image: image00887.jpeg from section 887
+Extracting image: image00888.jpeg from section 888
+Extracting image: image00889.jpeg from section 889
+Extracting image: image00890.jpeg from section 890
+Extracting image: image00891.jpeg from section 891
+Extracting image: image00892.jpeg from section 892
+Extracting image: image00893.jpeg from section 893
+Extracting image: image00894.jpeg from section 894
+Extracting image: image00895.jpeg from section 895
+Extracting image: image00896.jpeg from section 896
+Extracting image: image00897.jpeg from section 897
+Extracting image: image00898.jpeg from section 898
+Extracting image: image00899.jpeg from section 899
+Extracting image: image00900.jpeg from section 900
+Extracting image: image00901.jpeg from section 901
+Extracting image: image00902.jpeg from section 902
+Extracting image: image00903.jpeg from section 903
+Extracting image: image00904.jpeg from section 904
+Extracting image: image00905.jpeg from section 905
+Extracting image: image00906.jpeg from section 906
+Extracting image: image00907.jpeg from section 907
+Extracting image: image00908.jpeg from section 908
+Extracting image: image00909.jpeg from section 909
+Extracting image: image00910.jpeg from section 910
+Extracting image: image00911.jpeg from section 911
+Extracting image: image00912.jpeg from section 912
+Extracting image: image00913.jpeg from section 913
+Extracting image: image00914.jpeg from section 914
+Extracting image: image00915.jpeg from section 915
+Extracting image: image00916.jpeg from section 916
+Extracting image: image00917.jpeg from section 917
+Extracting image: image00918.jpeg from section 918
+Extracting image: image00919.jpeg from section 919
+Extracting image: image00920.jpeg from section 920
+Extracting image: image00921.jpeg from section 921
+Extracting image: image00922.jpeg from section 922
+Extracting image: image00923.jpeg from section 923
+Extracting image: image00924.jpeg from section 924
+Extracting image: image00925.jpeg from section 925
+Extracting image: image00926.jpeg from section 926
+Extracting image: image00927.jpeg from section 927
+Extracting image: image00928.jpeg from section 928
+Extracting image: image00929.jpeg from section 929
+Extracting image: image00930.jpeg from section 930
+Extracting image: image00931.jpeg from section 931
+Extracting image: image00932.jpeg from section 932
+Extracting image: image00933.jpeg from section 933
+Extracting image: image00934.jpeg from section 934
+Extracting image: image00935.jpeg from section 935
+Extracting image: image00936.jpeg from section 936
+Extracting image: image00937.jpeg from section 937
+Extracting image: image00938.jpeg from section 938
+Extracting image: image00939.jpeg from section 939
+Extracting image: image00940.jpeg from section 940
+Extracting image: image00941.jpeg from section 941
+Extracting image: image00942.jpeg from section 942
+Extracting image: image00943.jpeg from section 943
+Extracting image: image00944.jpeg from section 944
+Extracting image: image00945.jpeg from section 945
+Extracting image: image00946.jpeg from section 946
+Extracting image: image00947.jpeg from section 947
+Extracting image: image00948.jpeg from section 948
+Extracting image: image00949.jpeg from section 949
+Extracting image: image00950.jpeg from section 950
+Extracting image: image00951.jpeg from section 951
+Extracting image: image00952.jpeg from section 952
+Extracting image: image00953.jpeg from section 953
+Extracting image: image00954.jpeg from section 954
+Extracting image: image00955.jpeg from section 955
+Extracting image: image00956.jpeg from section 956
+Extracting image: image00957.jpeg from section 957
+Extracting image: image00958.jpeg from section 958
+Extracting image: image00959.jpeg from section 959
+Extracting image: image00960.jpeg from section 960
+Extracting image: image00961.jpeg from section 961
+Extracting image: image00962.jpeg from section 962
+Extracting image: image00963.jpeg from section 963
+Extracting image: image00964.jpeg from section 964
+Extracting image: image00965.jpeg from section 965
+Extracting image: image00966.jpeg from section 966
+Extracting image: image00967.jpeg from section 967
+Extracting image: image00968.jpeg from section 968
+Extracting image: image00969.jpeg from section 969
+Extracting image: image00970.jpeg from section 970
+Extracting image: image00971.jpeg from section 971
+Extracting image: image00972.jpeg from section 972
+Extracting image: image00973.jpeg from section 973
+Extracting image: image00974.jpeg from section 974
+Extracting image: image00975.jpeg from section 975
+Extracting image: image00976.jpeg from section 976
+Extracting image: image00977.jpeg from section 977
+Extracting image: image00978.jpeg from section 978
+Extracting image: image00979.jpeg from section 979
+Extracting image: image00980.jpeg from section 980
+Extracting image: image00981.jpeg from section 981
+Extracting image: image00982.jpeg from section 982
+Extracting image: image00983.jpeg from section 983
+Extracting image: image00984.jpeg from section 984
+Extracting image: image00985.jpeg from section 985
+Extracting image: image00986.jpeg from section 986
+Extracting image: image00987.jpeg from section 987
+Extracting image: image00988.jpeg from section 988
+Extracting image: image00989.jpeg from section 989
+Extracting image: image00990.jpeg from section 990
+Extracting image: image00991.jpeg from section 991
+Extracting image: image00992.jpeg from section 992
+Extracting image: image00993.jpeg from section 993
+Extracting image: image00994.jpeg from section 994
+Extracting image: image00995.jpeg from section 995
+Extracting image: image00996.jpeg from section 996
+Extracting image: image00997.jpeg from section 997
+Extracting image: image00998.jpeg from section 998
+Extracting image: image00999.jpeg from section 999
+Extracting image: image01000.jpeg from section 1000
+Extracting image: image01001.jpeg from section 1001
+Extracting image: image01002.jpeg from section 1002
+Extracting image: image01003.jpeg from section 1003
+Extracting image: image01004.jpeg from section 1004
+Extracting image: image01005.jpeg from section 1005
+Extracting image: image01006.jpeg from section 1006
+Extracting image: image01007.jpeg from section 1007
+Extracting image: image01008.jpeg from section 1008
+Extracting image: image01009.jpeg from section 1009
+Extracting image: image01010.jpeg from section 1010
+Extracting image: image01011.jpeg from section 1011
+Extracting image: image01012.jpeg from section 1012
+Extracting image: image01013.jpeg from section 1013
+Extracting image: image01014.jpeg from section 1014
+Extracting image: image01015.jpeg from section 1015
+Extracting image: image01016.jpeg from section 1016
+Extracting image: image01017.jpeg from section 1017
+Extracting image: image01018.jpeg from section 1018
+Extracting image: image01019.jpeg from section 1019
+Extracting image: image01020.jpeg from section 1020
+Extracting image: image01021.jpeg from section 1021
+Extracting image: image01022.jpeg from section 1022
+Extracting image: image01023.jpeg from section 1023
+Extracting image: image01024.jpeg from section 1024
+Extracting image: image01025.jpeg from section 1025
+Extracting image: image01026.jpeg from section 1026
+Extracting image: image01027.jpeg from section 1027
+Extracting image: image01028.jpeg from section 1028
+Extracting image: image01029.jpeg from section 1029
+Extracting image: image01030.jpeg from section 1030
+Extracting image: image01031.jpeg from section 1031
+Extracting image: image01032.jpeg from section 1032
+Extracting image: image01033.jpeg from section 1033
+Extracting image: image01034.jpeg from section 1034
+Extracting image: image01035.jpeg from section 1035
+Extracting image: image01036.jpeg from section 1036
+Extracting image: image01037.jpeg from section 1037
+Extracting image: image01038.jpeg from section 1038
+Extracting image: image01039.jpeg from section 1039
+Extracting image: image01040.jpeg from section 1040
+Extracting image: image01041.jpeg from section 1041
+Extracting image: image01042.jpeg from section 1042
+Extracting image: image01043.jpeg from section 1043
+Extracting image: image01044.jpeg from section 1044
+Extracting image: image01045.jpeg from section 1045
+Extracting image: image01046.jpeg from section 1046
+Extracting image: image01047.jpeg from section 1047
+Extracting image: image01048.jpeg from section 1048
+Extracting image: image01049.jpeg from section 1049
+Extracting image: image01050.jpeg from section 1050
+Extracting image: image01051.jpeg from section 1051
+Extracting image: image01052.jpeg from section 1052
+Extracting image: image01053.jpeg from section 1053
+Extracting image: image01054.jpeg from section 1054
+Extracting image: image01055.jpeg from section 1055
+Extracting image: image01056.jpeg from section 1056
+Extracting image: image01057.jpeg from section 1057
+Extracting image: image01058.jpeg from section 1058
+Extracting image: image01059.jpeg from section 1059
+Extracting image: image01060.jpeg from section 1060
+Extracting image: image01061.jpeg from section 1061
+Extracting image: image01062.jpeg from section 1062
+Extracting image: image01063.jpeg from section 1063
+Extracting image: image01064.jpeg from section 1064
+Extracting image: image01065.jpeg from section 1065
+Extracting image: image01066.jpeg from section 1066
+Extracting image: image01067.jpeg from section 1067
+Extracting image: image01068.jpeg from section 1068
+Extracting image: image01069.jpeg from section 1069
+Extracting image: image01070.jpeg from section 1070
+Extracting image: image01071.jpeg from section 1071
+Extracting image: image01072.jpeg from section 1072
+Extracting image: image01073.jpeg from section 1073
+Extracting image: image01074.jpeg from section 1074
+Extracting image: image01075.jpeg from section 1075
+Extracting image: image01076.jpeg from section 1076
+Extracting image: image01077.jpeg from section 1077
+Extracting image: image01078.jpeg from section 1078
+Extracting image: image01079.jpeg from section 1079
+Extracting image: image01080.jpeg from section 1080
+Extracting image: image01081.jpeg from section 1081
+Extracting image: image01082.jpeg from section 1082
+Extracting image: image01083.jpeg from section 1083
+Extracting image: image01084.jpeg from section 1084
+Extracting image: image01085.jpeg from section 1085
+Extracting image: image01086.jpeg from section 1086
+Extracting image: image01087.jpeg from section 1087
+Extracting image: image01088.jpeg from section 1088
+Extracting image: image01089.jpeg from section 1089
+Extracting image: image01090.jpeg from section 1090
+Extracting image: image01091.jpeg from section 1091
+Extracting image: image01092.jpeg from section 1092
+Extracting image: image01093.jpeg from section 1093
+Extracting image: image01094.jpeg from section 1094
+Extracting image: image01095.jpeg from section 1095
+Extracting image: image01096.jpeg from section 1096
+Extracting image: image01097.jpeg from section 1097
+Extracting image: image01098.jpeg from section 1098
+Extracting image: image01099.jpeg from section 1099
+Extracting image: image01100.jpeg from section 1100
+Extracting image: image01101.jpeg from section 1101
+Extracting image: image01102.jpeg from section 1102
+Extracting image: image01103.jpeg from section 1103
+Extracting image: image01104.jpeg from section 1104
+Extracting image: image01105.jpeg from section 1105
+Extracting image: image01106.jpeg from section 1106
+Extracting image: image01107.jpeg from section 1107
+Extracting image: image01108.jpeg from section 1108
+Extracting image: image01109.jpeg from section 1109
+Extracting image: image01110.jpeg from section 1110
+Extracting image: image01111.jpeg from section 1111
+Extracting image: image01112.jpeg from section 1112
+Extracting image: image01113.jpeg from section 1113
+Extracting image: image01114.jpeg from section 1114
+Extracting image: image01115.jpeg from section 1115
+Extracting image: image01116.jpeg from section 1116
+Extracting image: image01117.jpeg from section 1117
+Extracting image: image01118.jpeg from section 1118
+Extracting image: image01119.jpeg from section 1119
+Extracting image: image01120.jpeg from section 1120
+Extracting image: image01121.jpeg from section 1121
+Extracting image: image01122.jpeg from section 1122
+Extracting image: image01123.jpeg from section 1123
+Extracting image: image01124.jpeg from section 1124
+Extracting image: image01125.jpeg from section 1125
+Extracting image: image01126.jpeg from section 1126
+Extracting image: image01127.jpeg from section 1127
+Extracting image: image01128.jpeg from section 1128
+Extracting image: image01129.jpeg from section 1129
+Extracting image: image01130.jpeg from section 1130
+Extracting image: image01131.jpeg from section 1131
+Extracting image: image01132.jpeg from section 1132
+Extracting image: cover01133.jpeg from section 1133
+Extracting image: thumb01135.jpeg from section 1135
+Warning: Section 1138 does not contain a recognised resource
+Warning: Section 1139 does not contain a recognised resource
+Warning: Section 1140 does not contain a recognised resource
+Warning: Section 1141 does not contain a recognised resource
+Warning: Section 1142 does not contain a recognised resource
+Warning: Section 1143 does not contain a recognised resource
+Warning: Section 1144 does not contain a recognised resource
+Warning: Section 1145 does not contain a recognised resource
+Warning: Section 1146 does not contain a recognised resource
+Warning: Section 1147 does not contain a recognised resource
+Warning: Section 1148 does not contain a recognised resource
+Warning: Section 1149 does not contain a recognised resource
+Warning: Section 1150 does not contain a recognised resource
+Warning: Section 1151 does not contain a recognised resource
+Warning: Section 1152 does not contain a recognised resource
+Warning: Section 1153 does not contain a recognised resource
+Unpacking raw markup language
+Processing ncx / toc
+Building an epub-like structure
+Building proper xhtml for each file
+Building a cover page.
+Building an opf for mobi8 using epub version:  2
+Write K8 ncx
+Creating an epub-like file
+Completed

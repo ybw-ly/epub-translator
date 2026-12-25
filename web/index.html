@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>译书 · EPUB 翻译工作台</title>
+<link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+<header id="topbar">
+  <div class="brand" id="brand-btn"><span class="logo">译</span><span class="brand-name">译书</span></div>
+  <div class="top-actions" id="top-actions">
+    <button id="btn-import" class="btn primary">＋ 导入电子书</button>
+    <button id="btn-unload-vram" class="btn" title="卸载 Lumina 本地模型，释放显存（下次翻译自动重新加载）">释放显存</button>
+    <button id="btn-settings" class="btn">设置</button>
+  </div>
+</header>
+
+<main id="app">
+  <!-- 项目列表页 -->
+  <section id="page-home">
+    <div class="projects-grid" id="projects-grid"></div>
+    <div class="empty-state" id="empty-state" hidden>
+      <p>还没有翻译项目</p>
+      <p class="dim">点击右上角「＋ 导入电子书」开始</p>
+    </div>
+  </section>
+
+  <!-- 工作台页 -->
+  <section id="page-project" hidden>
+    <div class="workspace">
+      <aside class="toc-panel" id="toc-panel" hidden>
+        <div class="panel-head">
+          <span>目录导航 <span class="dim" id="toc-source"></span></span>
+          <span>
+            <button id="btn-nav-ai" class="btn small" title="用本地 AI 抓取标题生成目录">AI 生成</button>
+            <button class="btn small" id="btn-toc-toggle">收起</button>
+          </span>
+        </div>
+        <div class="toc-list" id="toc-list"></div>
+      </aside>
+      <aside class="file-panel">
+        <div class="panel-head">
+          <span><button class="btn small" id="btn-toc-open" title="显示原文件目录导航">☰ 目录</button>
+            章节</span>
+          <span class="file-count" id="file-count"></span>
+        </div>
+        <div class="filter-chips" id="filter-chips">
+          <button data-status="" data-kind="" class="chip active">全部</button>
+          <button data-status="pending" data-kind="img" class="chip">待识别</button>
+          <button data-status="ocr_done" data-kind="" class="chip">已识别</button>
+          <button data-status="pending" data-kind="elem" class="chip">待译</button>
+          <button data-status="done" data-kind="" class="chip">已译</button>
+          <button data-status="confirmed" data-kind="" class="chip">已确认</button>
+          <button data-status="failed" data-kind="" class="chip">失败</button>
+        </div>
+        <div class="file-search"><input id="file-search" placeholder="搜索章节…"/></div>
+        <div class="file-list" id="file-list"></div>
+      </aside>
+      <section class="block-panel">
+        <div class="block-toolbar">
+          <span class="block-title" id="block-title">全部段落</span>
+          <span class="dim" id="block-meta"></span>
+          <span class="spacer"></span>
+          <button id="btn-preview" class="btn small">预览整章</button>
+          <button id="btn-retranslate" class="btn small">重翻选中</button>
+        </div>
+        <div class="block-search"><input id="block-search" placeholder="搜索原文 / 译文…"/></div>
+        <div class="block-list" id="block-list"></div>
+        <div class="block-more" id="block-more"><button class="btn" id="btn-more">加载更多</button></div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<!-- 项目操作条（浮动在工作台顶部下方） -->
+<div id="project-bar" hidden>
+  <button id="btn-back" class="btn small">← 返回</button>
+  <div class="pbar-info">
+    <span class="pbar-title" id="pbar-title"></span>
+    <span class="badge" id="pbar-direction"></span>
+    <span class="dim" id="pbar-stats"></span>
+    <span class="dim" id="pbar-tokens"></span>
+  </div>
+  <span class="spacer"></span>
+  <button id="btn-glossary" class="btn small">术语表</button>
+  <button id="btn-ocr" class="btn small" hidden>识别图片</button>
+  <button id="btn-translate" class="btn primary">开始翻译</button>
+  <button id="btn-build" class="btn">合成 EPUB</button>
+  <a id="btn-download" class="btn" href="#" target="_blank" hidden>下载</a>
+  <span class="out-sep" id="out-sep" hidden></span>
+  <button id="btn-open-out" class="btn small" hidden>打开成品</button>
+  <button id="btn-reveal-out" class="btn small" hidden>定位文件</button>
+  <span class="out-path dim" id="out-path" hidden></span>
+</div>
+
+<!-- 导入抽屉 -->
+<div class="drawer-backdrop" id="import-backdrop" hidden>
+  <div class="drawer">
+    <div class="drawer-head">
+      <span>导入电子书</span>
+      <button class="btn small close" data-close="import">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="import-ways">
+        <label class="way-card">
+          <input type="radio" name="way" value="library" checked/>
+          <div><b>从书库选择</b><span class="dim">扫描设置中的书库目录</span></div>
+        </label>
+        <label class="way-card">
+          <input type="radio" name="way" value="upload"/>
+          <div><b>上传文件</b><span class="dim">直接上传本机 epub 文件</span></div>
+        </label>
+      </div>
+      <div class="way-panel" id="way-library">
+        <div class="import-search"><input id="lib-search" placeholder="搜索书名…"/></div>
+        <div class="lib-list" id="lib-list"></div>
+      </div>
+      <div class="way-panel" id="way-upload" hidden>
+        <input type="file" id="file-input" accept=".epub,.pdf,.azw3,.mobi"/>
+      </div>
+      <div class="import-opts" id="import-opts" hidden>
+        <label>目标语言
+          <select id="import-tgt">
+            <option value="auto">自动判定</option>
+            <option value="zh-CN">简体中文</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <span class="dim" id="import-detected"></span>
+      </div>
+      <div class="import-progress" id="import-progress" hidden>
+        <div class="bar"><div class="bar-fill" id="import-bar"></div></div>
+        <span class="dim" id="import-msg">导入中…</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 术语表 modal -->
+<div class="modal-backdrop" id="glossary-backdrop" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <span>术语表</span>
+      <span class="spacer"></span>
+      <a class="btn small" id="gl-export" href="#">导出 CSV</a>
+      <label class="btn small" for="gl-import">导入 CSV</label>
+      <input type="file" id="gl-import" accept=".csv" hidden/>
+      <button class="btn small close" data-close="glossary">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="gl-toolbar">
+        <input id="gl-search" placeholder="搜索术语…"/>
+        <span class="dim" id="gl-count"></span>
+      </div>
+      <div class="gl-form">
+        <input id="gl-term" placeholder="原文（如 Xeelee）"/>
+        <input id="gl-trans" placeholder="译文（如 奇利）"/>
+        <select id="gl-direction">
+          <option value="both">双向</option>
+          <option value="en2zh">英→中</option>
+          <option value="zh2en">中→英</option>
+        </select>
+        <button class="btn primary" id="gl-add">添加</button>
+      </div>
+      <table class="gl-table">
+        <thead><tr><th>原文</th><th>译文</th><th>方向</th><th>备注</th><th></th></tr></thead>
+        <tbody id="gl-body"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- 设置 modal -->
+<div class="modal-backdrop" id="settings-backdrop" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <span>设置</span>
+      <button class="btn small close" data-close="settings">✕</button>
+    </div>
+    <div class="modal-body settings-body" id="settings-body"></div>
+  </div>
+</div>
+
+<!-- 预览 modal -->
+<div class="modal-backdrop" id="preview-backdrop" hidden>
+  <div class="modal wide">
+    <div class="modal-head">
+      <span id="preview-title">章节预览</span>
+      <button class="btn small close" data-close="preview">✕</button>
+    </div>
+    <div class="modal-body preview-frame" id="preview-frame"></div>
+  </div>
+</div>
+
+<div id="toast" hidden></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
